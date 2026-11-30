@@ -798,7 +798,7 @@
         {
             "id": "achieve-i_card-hkne-3-000-03",
             "name": "아이돌로서의 새로운 나",
-            "description": "【메타모르포제】히와타리 카나에의 프로듀스로 평가 A+ 이상을 {threshold}회 획득"
+            "description": "【메타모르포제】히와타리 카나에의 프로듀스에서 평가 A+이상을\n{threshold}회 획득"
         },
         {
             "id": "achieve-i_card-hkne-3-000-04",
@@ -4447,8 +4447,8 @@
         },
         {
             "id": "achieve-p_idol-amao-037",
-            "name": "제가 일하는 모습을 봐 주세요",
-            "description": "아리무라 마오로 업무를 총 {threshold}시간"
+            "name": "제 일을 봐 주세요",
+            "description": "아리무라 마오로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-amao-038",
@@ -4637,8 +4637,8 @@
         },
         {
             "id": "achieve-p_idol-atbm-037",
-            "name": "어떤 일이든 반드시 해내겠어",
-            "description": "아마야 츠바메로 업무를 총 {threshold}시간"
+            "name": "어떤 일이든 해내 보이겠다",
+            "description": "아마야 츠바메로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-atbm-038",
@@ -5102,8 +5102,8 @@
         },
         {
             "id": "achieve-p_idol-fktn-037",
-            "name": "일하는 게 너~무 좋아♡",
-            "description": "후지타 코토네로 업무를 총 {threshold}시간"
+            "name": "일, 너~무 좋아♡",
+            "description": "후지타 코토네로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-fktn-038",
@@ -5117,13 +5117,13 @@
         },
         {
             "id": "achieve-p_idol-hkne-000",
-            "name": "두 가지 꿈",
-            "description": "히와타리 카나에로 True End를 보기"
+            "name": "두 개의 꿈",
+            "description": "히와타리 카나에로 True End를 본다"
         },
         {
             "id": "achieve-p_idol-hkne-001",
-            "name": "아이돌이라는 자각",
-            "description": "히와타리 카나에의 프로듀스로 스킬 카드를 {threshold}회 사용"
+            "name": "아이돌이라는 인식",
+            "description": "히와타리 카나에의 프로듀스에서 스킬카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-hkne-002",
@@ -5132,63 +5132,63 @@
         },
         {
             "id": "achieve-p_idol-hkne-003",
-            "name": "『매력』을 드러내는 움직임",
-            "description": "히와타리 카나에로 SP 레슨을 {threshold}회 클리어"
+            "name": "시선을 사로잡는 움직임",
+            "description": "히와타리 카나에로 SP레슨을 {threshold}회 클리어"
         },
         {
             "id": "achieve-p_idol-hkne-004",
-            "name": "모든 것은 아가씨를 위해",
+            "name": "모든것은 아가씨를 위해",
             "description": "히와타리 카나에로 최종시험에 합격하여 평가 B 이상을 {threshold}회 획득"
         },
         {
             "id": "achieve-p_idol-hkne-005",
             "name": "빛을 받은 나",
-            "description": "히와타리 카나에로 최종시험에 합격하여 평가 A 이상을 {threshold}회 획득"
+            "description": "히와타리 카나에로 최종시험에 합격하여 평가 A 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-006",
             "name": "새로운 여정의 시작",
-            "description": "히와타리 카나에로 최종시험에 합격하여 평가 S 이상을 {threshold}회 획득"
+            "description": "히와타리 카나에로 최종시험에 합격하여 평가 S 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-007",
-            "name": "그림자와 빛 사이에서",
+            "name": "그림자와 빛의 사이에서",
             "description": "히와타리 카나에의 프로듀스를 {threshold}회 완료"
         },
         {
             "id": "achieve-p_idol-hkne-008",
-            "name": "동경 그 너머로",
-            "description": "히와타리 카나에의 특훈 단계 {threshold} 달성"
+            "name": "동경의 너머로",
+            "description": "히와타리 카나에의 특훈단계를 {threshold}로 한다"
         },
         {
             "id": "achieve-p_idol-hkne-009",
             "name": "꿈을 향해",
-            "description": "히와타리 카나에의 프로듀스로 최종시험에 {threshold}회 합격"
+            "description": "히와타리 카나에의 프로듀스에서 최종시험에 {threshold}회 합격"
         },
         {
             "id": "achieve-p_idol-hkne-010",
             "name": "꿈과 마음을 품고",
-            "description": "히와타리 카나에의 팬 {threshold}명 획득"
+            "description": "히와타리 카나에의 팬을 {threshold}명 획득"
         },
         {
             "id": "achieve-p_idol-hkne-011",
             "name": "당신과 함께",
-            "description": "히와타리 카나에의 친애도 Lv {threshold} 달성"
+            "description": "히와타리 카나에의 친애도Lv을 {threshold}로 만든다"
         },
         {
             "id": "achieve-p_idol-hkne-012",
             "name": "아이돌의 자질",
-            "description": "히와타리 카나에로 프로듀스 평가 총 {threshold} 획득"
+            "description": "히와타리 카나에로 프로듀스 평가를 합계 {threshold}획득"
         },
         {
             "id": "achieve-p_idol-hkne-013",
             "name": "시종의 마음가짐",
-            "description": "히와타리 카나에의 프로듀스로 스킬 카드 {threshold}회 강화"
+            "description": "히와타리 카나에의 프로듀스에서 스킬카드를 {threshold}회 강화"
         },
         {
             "id": "achieve-p_idol-hkne-014",
-            "name": "메이드이자 아이돌",
-            "description": "히와타리 카나에의 비주얼을 1000 이상으로 육성하여 프로듀스를 완료하자"
+            "name": "메이드이자, 아이돌",
+            "description": "히와타리 카나에의 비주얼을 1000이상으로 육성하여 프로듀스를 완료"
         },
         {
             "id": "achieve-p_idol-hkne-015",
@@ -5197,13 +5197,13 @@
         },
         {
             "id": "achieve-p_idol-hkne-016",
-            "name": "빛나는 일도 모시는 일도 욕심내서",
-            "description": "히와타리 카나에로 최종시험에 합격하여 평가 S+ 이상을 {threshold}회 획득"
+            "name": "반짝임도 시종도 탐내며",
+            "description": "히와타리 카나에로 최종시험에 합격하여 평가 S+ 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-017",
             "name": "히와타리 카나에 마스터",
-            "description": "히와타리 카나에의 정기 공연 『하지메』 난이도: 마스터에서 최종시험 1위 획득"
+            "description": "히와타리 카나에의 정기공연 『하지메』난이도: 마스터로 최종시험 1위를 획득"
         },
         {
             "id": "achieve-p_idol-hkne-018",
@@ -5212,28 +5212,28 @@
         },
         {
             "id": "achieve-p_idol-hkne-020",
-            "name": "무대에서 전하는 환대",
-            "description": "히와타리 카나에로 최종시험에 합격하여 평가 SS 이상을 {threshold}회 획득"
+            "name": "스테이지 접대",
+            "description": "히와타리 카나에로 최종시험에 합격하여 평가 SS 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-021",
-            "name": "빛 아래에서, 피어나겠습니다",
-            "description": "히와타리 카나에로 최종시험에 합격하여 평가 SS+ 이상을 {threshold}회 획득"
+            "name": "빛의 아래에서, 피어납니다",
+            "description": "히와타리 카나에로 최종시험에 합격하여 평가 SS+ 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-023",
-            "name": "소문의 재원",
-            "description": "히와타리 카나에로 최종시험에 합격하여 평가 SSS 이상을 {threshold}회 획득"
+            "name": "소문의 재원(才媛)",
+            "description": "히와타리 카나에로 최종시험에 합격하여 평가 SSS 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-024",
             "name": "나라는 아이돌",
-            "description": "히와타리 카나에로 최종시험에 합격하여 평가 SSS+ 이상을 {threshold}회 획득"
+            "description": "히와타리 카나에로 최종시험에 합격하여 평가 SSS+ 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-027",
-            "name": "주인공의 마음가짐",
-            "description": "히와타리 카나에로 최종시험에 합격하여 평가 S4 이상을 {threshold}회 획득"
+            "name": "주역의 마음가짐",
+            "description": "히와타리 카나에로 최종시험에 합격하여 평가 S4 이상을 {threshold}회 획득 "
         },
         {
             "id": "achieve-p_idol-hkne-030",
@@ -5267,8 +5267,8 @@
         },
         {
             "id": "achieve-p_idol-hkne-037",
-            "name": "제 소임을 다하겠습니다",
-            "description": "히와타리 카나에로 업무를 총 {threshold}시간"
+            "name": "제 임무를 다하겠습니다",
+            "description": "히와타리 카나에로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-hkne-038",
@@ -5458,7 +5458,7 @@
         {
             "id": "achieve-p_idol-hmsz-037",
             "name": "일은 적당히",
-            "description": "하타야 미스즈로 업무를 총 {threshold}시간"
+            "description": "하타야 미스즈로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-hmsz-038",
@@ -5652,8 +5652,8 @@
         },
         {
             "id": "achieve-p_idol-hrnm-037",
-            "name": "일, 최선을 다할게",
-            "description": "히메사키 리나미로 업무를 총 {threshold}시간"
+            "name": "일, 있는 힘껏 힘낼게",
+            "description": "히메사키 리나미로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-hrnm-038",
@@ -5847,8 +5847,8 @@
         },
         {
             "id": "achieve-p_idol-hski-037",
-            "name": "어떤 일이든 맡겨!",
-            "description": "하나미 사키로 업무를 총 {threshold}시간"
+            "name": "어떤 일이든 맡겨줘!",
+            "description": "하나미 사키로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-hski-038",
@@ -6037,8 +6037,8 @@
         },
         {
             "id": "achieve-p_idol-hume-037",
-            "name": "일도 열심히 하자~!",
-            "description": "하나미 우메로 업무를 총 {threshold}시간"
+            "name": "일 열심히 해야지~!",
+            "description": "하나미 우메로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-hume-038",
@@ -6232,8 +6232,8 @@
         },
         {
             "id": "achieve-p_idol-jsna-037",
-            "name": "보람 있는 일이네",
-            "description": "주오 세나로 업무를 총 {threshold}시간"
+            "name": "보람이 있는 일이네",
+            "description": "주오 세나로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-jsna-038",
@@ -6422,8 +6422,8 @@
         },
         {
             "id": "achieve-p_idol-kcna-037",
-            "name": "일은 끝까지 해내겠어요!",
-            "description": "쿠라모토 치나로 업무를 총 {threshold}시간"
+            "name": "일은 꼭 해내겠어요!",
+            "description": "쿠라모토 치나로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-kcna-038",
@@ -6613,7 +6613,7 @@
         {
             "id": "achieve-p_idol-kllj-037",
             "name": "일, 열심히 할게요!",
-            "description": "카츠라기 릴리야로 업무를 총 {threshold}시간"
+            "description": "카츠라기 릴리야로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-kllj-038",
@@ -6807,8 +6807,8 @@
         },
         {
             "id": "achieve-p_idol-shro-037",
-            "name": "일하는 건 즐거워, 그치",
-            "description": "시노사와 히로로 업무를 총 {threshold}시간"
+            "name": "일은 즐겁, 네",
+            "description": "시노사와 히로로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-shro-038",
@@ -6998,7 +6998,7 @@
         {
             "id": "achieve-p_idol-ssmk-037",
             "name": "일도 즐기자~♪",
-            "description": "시운 스미카로 업무를 총 {threshold}시간"
+            "description": "시운 스미카로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-ssmk-038",
@@ -7192,8 +7192,8 @@
         },
         {
             "id": "achieve-p_idol-ttmr-037",
-            "name": "일 잘하고 왔어요",
-            "description": "츠키무라 테마리로 업무를 총 {threshold}시간"
+            "name": "좋은 일을 했어요",
+            "description": "츠키무라 테마리로 업무를 합계 {threshold}시간"
         },
         {
             "id": "achieve-p_idol-ttmr-038",
