@@ -5347,7 +5347,7 @@
         },
         {
             "id": "achieve-p_idol-hmsz-011",
-            "name": "역시, 프로듀-서-",
+            "name": "역시나네요, 프로듀서",
             "description": "하타야 미스즈의 친애도 Lv을 {threshold} 달성하자"
         },
         {
@@ -5397,7 +5397,7 @@
         },
         {
             "id": "achieve-p_idol-hmsz-021",
-            "name": "당신에게 분명히, 바쳐 보이겠습니다",
+            "name": "당신에게 반드시, 바쳐 보이겠습니다",
             "description": "하타야 미스즈로 최종 시험에서 평가 SS+ 이상으로 {threshold}회 합격"
         },
         {
@@ -5527,7 +5527,7 @@
         },
         {
             "id": "achieve-p_idol-hrnm-009",
-            "name": "누나랑 약속한거야",
+            "name": "누나와의 약속이야",
             "description": "히메사키 리나미의 프로듀스로 최종 시험 {threshold}회 합격"
         },
         {
@@ -5547,7 +5547,7 @@
         },
         {
             "id": "achieve-p_idol-hrnm-013",
-            "name": "진심을 담아 또박또박",
+            "name": "성실하게 꾸준히",
             "description": "히메사키 리나미의 프로듀스로 체력 총 {threshold} 소모"
         },
         {
