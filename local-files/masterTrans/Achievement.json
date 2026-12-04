@@ -317,7 +317,7 @@
         },
         {
             "id": "achieve-i_card-atbm-2-000-03",
-            "name": "네놈의 담당 아이돌이니까!",
+            "name": "네 녀석의 담당 아이돌이니까!",
             "description": "【초지일관】아마야 츠바메로 최종 시험에서 평가 A+ 이상으로 {threshold}회 합격"
         },
         {
@@ -4472,12 +4472,12 @@
         },
         {
             "id": "achieve-p_idol-atbm-000-2",
-            "name": "영원히 내 것이다",
+            "name": "미래영겁, 나의 것이다",
             "description": "아마야 츠바메로 True End : H.I.F 보기"
         },
         {
             "id": "achieve-p_idol-atbm-001",
-            "name": "네놈이 없으면, 나는",
+            "name": "네 녀석이 없으면, 나는",
             "description": "아마야 츠바메의 프로듀스에서 스킬 카드를 {threshold}회 사용함."
         },
         {
@@ -4527,7 +4527,7 @@
         },
         {
             "id": "achieve-p_idol-atbm-011",
-            "name": "네놈은 나를 지탱해라",
+            "name": "네 녀석은 나를 지탱해라",
             "description": "아마야 츠바메의 친애도 Lv을 {threshold} 달성하자"
         },
         {
