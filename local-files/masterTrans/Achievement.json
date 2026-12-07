@@ -337,7 +337,7 @@
         },
         {
             "id": "achieve-i_card-atbm-3-000-01",
-            "name": "저는, 결코",
+            "name": "나는, 결코",
             "description": "【이론무장하고】아마야 츠바메의 프로듀스로 최종 시험에 합격"
         },
         {
@@ -427,33 +427,33 @@
         },
         {
             "id": "achieve-i_card-atbm-3-018-01",
-            "name": "별을 흩어라",
-            "description": "【크라이아이】아마야 츠바메의 프로듀스로 최종시험에 합격"
+            "name": "별을 흩뜨려라",
+            "description": "【쿠라이아이】아마야 츠바메의 프로듀스로 최종시험에 합격"
         },
         {
             "id": "achieve-i_card-atbm-3-018-02",
-            "name": "크라이아이",
-            "description": "【크라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
+            "name": "쿠라이아이",
+            "description": "【쿠라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-atbm-3-018-03",
             "name": "기대에는 부응해 주지",
-            "description": "【크라이아이】아마야 츠바메의 프로듀스로 평가 A+ 이상을 {threshold}회 획득"
+            "description": "【쿠라이아이】아마야 츠바메의 프로듀스로 평가 A+ 이상을 {threshold}회 획득"
         },
         {
             "id": "achieve-i_card-atbm-3-018-04",
-            "name": "크라이아이+",
-            "description": "【크라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
+            "name": "쿠라이아이+",
+            "description": "【쿠라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-atbm-3-018-05",
-            "name": "크라이아이++",
-            "description": "【크라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
+            "name": "쿠라이아이++",
+            "description": "【쿠라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-atbm-3-018-06",
-            "name": "크라이아이+++",
-            "description": "【크라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
+            "name": "쿠라이아이+++",
+            "description": "【쿠라이아이】아마야 츠바메의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-atbm-3-020-01",
@@ -2317,7 +2317,7 @@
         },
         {
             "id": "achieve-i_card-jsna-3-020-01",
-            "name": "넋을 잃고 바라본 옆모습",
+            "name": "눈을 뗄 수 없는 옆모습",
             "description": "【「있잖아, 고백할게.」】주오 세나의 프로듀스로 최종 시험에 합격"
         },
         {
