@@ -886,6 +886,14 @@
             "arranger": "후지나가 류타로(Elements Garden)"
         },
         {
+            "id": "music-all-hrnm-015",
+            "title": "시루베",
+            "displayTitle": "시루베",
+            "lyrics": "주오 쿠니오",
+            "composer": "사토 타카후미",
+            "arranger": "카네마츠 슈"
+        },
+        {
             "id": "music-all-hrnm-016",
             "title": "가라쿠타로드",
             "displayTitle": "가라쿠타로드",
@@ -2084,6 +2092,14 @@
             "lyrics": "슈토 요시카츠",
             "composer": "슈토 요시카츠",
             "arranger": "후지나가 류타로(Elements Garden)"
+        },
+        {
+            "id": "music-all-ttmr-015",
+            "title": "시루베",
+            "displayTitle": "시루베",
+            "lyrics": "주오 쿠니오",
+            "composer": "사토 타카후미",
+            "arranger": "카네마츠 슈"
         },
         {
             "id": "music-all-ttmr-016",

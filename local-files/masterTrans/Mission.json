@@ -1402,6 +1402,10 @@
             "name": "「아이돌 길」으로 별을 획득"
         },
         {
+            "id": "hidden_mission-tower_hkne-clear_star_40",
+            "name": "「아이돌의 길」에서 별을 획득"
+        },
+        {
             "id": "hidden_mission-tower_hmsz-clear_star_40",
             "name": "「아이돌 길」으로 별을 획득"
         },
@@ -6902,6 +6906,38 @@
             "name": "스킬 카드 「매혹적인 퍼포먼스」를 획득하고 프로듀스를 클리어하자"
         },
         {
+            "id": "mission-research-event-011-mission_1",
+            "name": "{threshold}일 로그인하자"
+        },
+        {
+            "id": "mission-research-event-011-mission_10",
+            "name": "스킬 카드 「멋지게 지은 표정」을 획득하고 프로듀스를 클리어하자"
+        },
+        {
+            "id": "mission-research-event-011-mission_11",
+            "name": "스킬 카드 「이미지 체인지」를 획득하고 프로듀스를 클리어하자"
+        },
+        {
+            "id": "mission-research-event-011-mission_12",
+            "name": "SP 레슨을 {threshold}회 클리어하자"
+        },
+        {
+            "id": "mission-research-event-011-mission_2",
+            "name": "플랜: 센스 프로듀스 아이돌로 최종시험에 {threshold}회 합격하자"
+        },
+        {
+            "id": "mission-research-event-011-mission_3",
+            "name": "프로듀스 상담으로 {threshold}회 교환하자!"
+        },
+        {
+            "id": "mission-research-event-011-mission_8",
+            "name": "스킬 카드 「빛나는 너에게」를 획득하고 프로듀스를 클리어하자"
+        },
+        {
+            "id": "mission-research-event-011-mission_9",
+            "name": "스킬 카드 「닿아라!」를 획득하고 프로듀스를 클리어하자"
+        },
+        {
             "id": "mission-story-character-introduction-001-mission_11",
             "name": "AP를 {threshold} 소모하자"
         },
@@ -9266,6 +9302,30 @@
             "name": "【SUGAR FLAVOR】히메사키 리나미의 특훈 단계를 {threshold}로 만들기"
         },
         {
+            "id": "achieve-i_card-hrnm-3-019-01",
+            "name": "【시루베】히메사키 리나미의 프로듀스로 최종시험에 합격"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-02",
+            "name": "【시루베】히메사키 리나미의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-03",
+            "name": "【시루베】히메사키 리나미의 프로듀스로 평가 A+ 이상을 {threshold}회 획득"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-04",
+            "name": "【시루베】히메사키 리나미의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-05",
+            "name": "【시루베】히메사키 리나미의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-06",
+            "name": "【시루베】히메사키 리나미의 특훈 단계 {threshold} 달성"
+        },
+        {
             "id": "achieve-i_card-hski-2-000-04",
             "name": "【내가 최고!】 하나미 사키의 특훈 단계 {threshold} 달성"
         },
@@ -11256,6 +11316,30 @@
         {
             "id": "achieve-i_card-ttmr-3-018-06",
             "name": "【가라쿠타로드】츠키무라 테마리의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-01",
+            "name": "【시루베】츠키무라 테마리의 프로듀스로 최종시험에 합격"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-02",
+            "name": "【시루베】츠키무라 테마리의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-03",
+            "name": "【시루베】츠키무라 테마리의 프로듀스로 평가 A+ 이상을 {threshold}회 획득"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-04",
+            "name": "【시루베】츠키무라 테마리의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-05",
+            "name": "【시루베】츠키무라 테마리의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-06",
+            "name": "【시루베】츠키무라 테마리의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-ttmr-3-021-01",

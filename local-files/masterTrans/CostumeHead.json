@@ -511,6 +511,16 @@
             "description": "처음부터 소지"
         },
         {
+            "id": "costume_head_hkne-cstm-0072",
+            "name": "금빛의 빛(서빙 스타일)",
+            "description": "히도 카나에의 아이돌 길 스테이지 10 클리어"
+        },
+        {
+            "id": "costume_head_hkne-cstm-0073",
+            "name": "백금의 빛(서빙 스타일)",
+            "description": "히도 카나에의 아이돌 길 스테이지 15 클리어"
+        },
+        {
             "id": "costume_head_hkne-cstm-0108",
             "name": "메타모르포제",
             "description": "【메타모르포제】히와타리 카나에를 입수"
@@ -521,9 +531,19 @@
             "description": "【메타모르포제】히와타리 카나에의 재능 개화 4단계 달성"
         },
         {
+            "id": "costume_head_hkne-cstm-0110",
+            "name": "칠흑의 반짝임(서빙 스타일)",
+            "description": "히도 카나에의 아이돌 길 스테이지 25 클리어"
+        },
+        {
             "id": "costume_head_hkne-hair-0001",
             "name": "수국 머리 장식",
             "description": "수국 머리 장식(히와타리 카나에)을 구입"
+        },
+        {
+            "id": "costume_head_hkne-hair-0002",
+            "name": "공주님 티아라",
+            "description": "히도 카나에의 아이돌 길 스테이지 20 클리어"
         },
         {
             "id": "costume_head_hkne-hair-0003",
@@ -574,6 +594,21 @@
             "id": "costume_head_hkne-hair-0039",
             "name": "쫑긋 리본",
             "description": "프리미엄 미션 패스 2026년 12월에서 획득 가능"
+        },
+        {
+            "id": "costume_head_hkne-hair-0040",
+            "name": "금빛의 빛",
+            "description": "히도 카나에의 아이돌 길 스테이지 10 클리어"
+        },
+        {
+            "id": "costume_head_hkne-hair-0041",
+            "name": "백금의 빛",
+            "description": "히도 카나에의 아이돌 길 스테이지 15 클리어"
+        },
+        {
+            "id": "costume_head_hkne-hair-0042",
+            "name": "칠흑의 반짝임",
+            "description": "히도 카나에의 아이돌 길 스테이지 25 클리어"
         },
         {
             "id": "costume_head_hkne-othr-0004",

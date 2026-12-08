@@ -656,6 +656,16 @@
             "description": "차일드 스모크(히와타리 카나에)를 구입"
         },
         {
+            "id": "hkne-cstm-0072",
+            "name": "금빛의 빛",
+            "description": "히도 카나에의 아이돌 길 스테이지 10 클리어"
+        },
+        {
+            "id": "hkne-cstm-0073",
+            "name": "백금의 빛",
+            "description": "히도 카나에의 아이돌 길 스테이지 15 클리어"
+        },
+        {
             "id": "hkne-cstm-0108",
             "name": "메타모르포제",
             "description": "【메타모르포제】히와타리 카나에를 입수"
@@ -664,6 +674,11 @@
             "id": "hkne-cstm-0109",
             "name": "메타모르포제",
             "description": "【메타모르포제】히와타리 카나에의 재능 개화 4단계 달성"
+        },
+        {
+            "id": "hkne-cstm-0110",
+            "name": "칠흑의 반짝임",
+            "description": "히도 카나에의 아이돌 길 스테이지 25 클리어"
         },
         {
             "id": "hkne-cstm-0111",
@@ -1089,6 +1104,16 @@
             "id": "hrnm-cstm-0140",
             "name": "GO MY WAY!!",
             "description": "【clumsy trick】'26 GO MY WAY!! 히메사키 리나미 입수"
+        },
+        {
+            "id": "hrnm-cstm-0141",
+            "name": "시루베",
+            "description": "【시루베】히메사키 리나미 입수"
+        },
+        {
+            "id": "hrnm-cstm-0142",
+            "name": "시루베",
+            "description": "【시루베】히메사키 리나미의 재능 개화 4단계 달성"
         },
         {
             "id": "hrnm-cstm-0175",
@@ -2934,6 +2959,16 @@
             "id": "ttmr-cstm-0140",
             "name": "GO MY WAY!!",
             "description": "【Luna say maybe】'26 GO MY WAY!! 츠키무라 테마리 입수"
+        },
+        {
+            "id": "ttmr-cstm-0141",
+            "name": "시루베",
+            "description": "【시루베】츠키무라 테마리 입수"
+        },
+        {
+            "id": "ttmr-cstm-0142",
+            "name": "시루베",
+            "description": "【시루베】츠키무라 테마리의 재능 개화 4단계 달성"
         },
         {
             "id": "ttmr-cstm-0173",

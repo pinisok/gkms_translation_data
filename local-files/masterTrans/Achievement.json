@@ -1386,6 +1386,36 @@
             "description": "【SUGAR FLAVOR】히메사키 리나미의 특훈 단계를 {threshold}로 만들기"
         },
         {
+            "id": "achieve-i_card-hrnm-3-019-01",
+            "name": "내가 되고 싶은 모습",
+            "description": "【시루베】히메사키 리나미의 프로듀스로 최종시험에 합격"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-02",
+            "name": "시루베",
+            "description": "【시루베】히메사키 리나미의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-03",
+            "name": "세상에서 가장 행복한, 『샛별』",
+            "description": "【시루베】히메사키 리나미의 프로듀스로 평가 A+ 이상을 {threshold}회 획득"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-04",
+            "name": "시루베 +",
+            "description": "【시루베】히메사키 리나미의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-05",
+            "name": "시루베 ++",
+            "description": "【시루베】히메사키 리나미의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-hrnm-3-019-06",
+            "name": "시루베 +++",
+            "description": "【시루베】히메사키 리나미의 특훈 단계 {threshold} 달성"
+        },
+        {
             "id": "achieve-i_card-hski-2-000-04",
             "name": "내가 제일!+",
             "description": "【내가 최고!】 하나미 사키의 특훈 단계 {threshold} 달성"
@@ -3874,6 +3904,36 @@
             "id": "achieve-i_card-ttmr-3-018-06",
             "name": "가라쿠타로드 +++",
             "description": "【가라쿠타로드】츠키무라 테마리의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-01",
+            "name": "슈퍼스타의 빛",
+            "description": "【시루베】츠키무라 테마리의 프로듀스로 최종시험에 합격"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-02",
+            "name": "시루베",
+            "description": "【시루베】츠키무라 테마리의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-03",
+            "name": "안 불러 주실 거예요?",
+            "description": "【시루베】츠키무라 테마리의 프로듀스로 평가 A+ 이상을 {threshold}회 획득"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-04",
+            "name": "시루베 +",
+            "description": "【시루베】츠키무라 테마리의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-05",
+            "name": "시루베 ++",
+            "description": "【시루베】츠키무라 테마리의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-ttmr-3-019-06",
+            "name": "시루베 +++",
+            "description": "【시루베】츠키무라 테마리의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-ttmr-3-021-01",

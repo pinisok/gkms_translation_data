@@ -312,6 +312,24 @@
             "acquisitionRouteDescription": "프로듀스"
         },
         {
+            "id": "item-exchange-event-quiz-001-01-a",
+            "name": "Q1 답변 A「500만 회」",
+            "description": "「으쓱☆연말 하츠보시 퀴즈!」의 Q1 답변 아이템\n문제: 2026/12/21 생방송 시점에서 선발시험과 본선을 포함한 H.I.F의 총 프로듀스 도전 횟수에 가장 가까운 것은?",
+            "acquisitionRouteDescription": "교환소"
+        },
+        {
+            "id": "item-exchange-event-quiz-001-01-b",
+            "name": "Q1 답변 B「3,000만 회」",
+            "description": "「으쓱☆연말 하츠보시 퀴즈!」의 Q1 답변 아이템\n문제: 2026/12/21 생방송 시점에서 선발시험과 본선을 포함한 H.I.F의 총 프로듀스 도전 횟수에 가장 가까운 것은?",
+            "acquisitionRouteDescription": "교환소"
+        },
+        {
+            "id": "item-exchange-event-quiz-001-01-c",
+            "name": "Q1 답변 C「5,000만 회」",
+            "description": "「으쓱☆연말 하츠보시 퀴즈!」의 Q1 답변 아이템\n문제: 2026/12/21 생방송 시점에서 선발시험과 본선을 포함한 H.I.F의 총 프로듀스 도전 횟수에 가장 가까운 것은?",
+            "acquisitionRouteDescription": "교환소"
+        },
+        {
             "id": "item-friend_coin",
             "name": "프렌드 코인",
             "description": "프렌드 가챠에 사용하는 코인",
@@ -954,6 +972,12 @@
             "acquisitionRouteDescription": "프로듀스 등"
         },
         {
+            "id": "item-medal-research-event-011",
+            "name": "세미나 너구리",
+            "description": "이벤트 교환소에서 다양한 보상과 교환할 수 있는 아이템",
+            "acquisitionRouteDescription": "프로듀스 등"
+        },
+        {
             "id": "item-medal-story-character-introduction-001",
             "name": "함께 달려온 나날",
             "description": "이벤트 교환소에서 다양한 보상과 교환할 수 있는 아이템",
@@ -1442,6 +1466,12 @@
         {
             "id": "item-piece-idol_hrnm-3-018",
             "name": "[SUGAR FLAVOR]히메사키 리나미의 피스",
+            "description": "프로듀스 아이돌의 재능 개화나 해방에 사용하는 아이템",
+            "acquisitionRouteDescription": "가챠 등"
+        },
+        {
+            "id": "item-piece-idol_hrnm-3-019",
+            "name": "[시루베] 히메사키 리나미의 조각",
             "description": "프로듀스 아이돌의 재능 개화나 해방에 사용하는 아이템",
             "acquisitionRouteDescription": "가챠 등"
         },
@@ -2076,6 +2106,12 @@
             "acquisitionRouteDescription": "가챠 등"
         },
         {
+            "id": "item-piece-idol_ttmr-3-019",
+            "name": "[시루베] 츠키무라 테마리의 조각",
+            "description": "프로듀스 아이돌의 재능 개화나 해방에 사용하는 아이템",
+            "acquisitionRouteDescription": "가챠 등"
+        },
+        {
             "id": "item-piece-idol_ttmr-3-021",
             "name": "[「있잖아, 고백할게.」] 츠키무라 테마리의 조각",
             "description": "프로듀스 아이돌의 재능 개화나 해방에 사용하는 아이템",
@@ -2226,6 +2262,12 @@
             "acquisitionRouteDescription": "콘테스트"
         },
         {
+            "id": "item-quiz-01-event-001-exchange",
+            "name": "으쓱☆연말 하츠보시 퀴즈! Q1 답변권",
+            "description": "으쓱☆연말 하츠보시 퀴즈! Q1 교환소에서 답변 아이템과 교환할 수 있는 아이템",
+            "acquisitionRouteDescription": ""
+        },
+        {
             "id": "item-research-event-001",
             "name": "아사리 선생님 인감",
             "description": "아사리 선생님의 프로듀스 세미나 이벤트에서 메모리의 재추첨에 사용하는 아이템",
@@ -2281,6 +2323,12 @@
         },
         {
             "id": "item-research-event-010",
+            "name": "아사리 선생님 인감",
+            "description": "아사리 선생님의 프로듀스 세미나 이벤트에서 메모리의 어빌리티 재추첨에 사용하는 아이템",
+            "acquisitionRouteDescription": "프로듀스 등"
+        },
+        {
+            "id": "item-research-event-011",
             "name": "아사리 선생님 인감",
             "description": "아사리 선생님의 프로듀스 세미나 이벤트에서 메모리의 어빌리티 재추첨에 사용하는 아이템",
             "acquisitionRouteDescription": "프로듀스 등"
