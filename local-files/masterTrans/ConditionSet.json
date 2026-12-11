@@ -6598,6 +6598,10 @@
             "description": ""
         },
         {
+            "id": "cd_time_26_1211-1400",
+            "description": ""
+        },
+        {
             "id": "cd_time_26_1224_0000",
             "description": ""
         },
@@ -12584,6 +12588,10 @@
         {
             "id": "cd-hif_selection_produce-unlock_open",
             "description": "「H.I.F」에 도전할 수 있는\n아무 아이돌의 친애도 Lv 27로 해방"
+        },
+        {
+            "id": "cd-hif-easy_mode-open-26-1215",
+            "description": ""
         },
         {
             "id": "cd-highscore_event-ignore",
