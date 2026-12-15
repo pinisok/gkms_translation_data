@@ -42,13 +42,13 @@
         },
         {
             "id": "costume_head_amao-cstm-0061",
-            "name": "눈이 녹을 때에",
-            "description": "【눈이 녹을 때에】아리무라 마오를 입수"
+            "name": "눈 녹을 적에",
+            "description": "【눈 녹을 적에】아리무라 마오를 입수"
         },
         {
             "id": "costume_head_amao-cstm-0062",
-            "name": "눈이 녹을 때에",
-            "description": "【눈이 녹을 때에】아리무라 마오의 재능 개화 4단계 달성"
+            "name": "눈 녹을 적에",
+            "description": "【눈 녹을 적에】아리무라 마오의 재능 개화 4단계 달성"
         },
         {
             "id": "costume_head_amao-cstm-0063",
@@ -513,12 +513,12 @@
         {
             "id": "costume_head_hkne-cstm-0072",
             "name": "금빛의 빛(서빙 스타일)",
-            "description": "히도 카나에의 아이돌 길 스테이지 10 클리어"
+            "description": "히와타리 카나에의 아이돌 길 스테이지 10 클리어"
         },
         {
             "id": "costume_head_hkne-cstm-0073",
             "name": "백금의 빛(서빙 스타일)",
-            "description": "히도 카나에의 아이돌 길 스테이지 15 클리어"
+            "description": "히와타리 카나에의 아이돌 길 스테이지 15 클리어"
         },
         {
             "id": "costume_head_hkne-cstm-0108",
@@ -533,7 +533,7 @@
         {
             "id": "costume_head_hkne-cstm-0110",
             "name": "칠흑의 반짝임(서빙 스타일)",
-            "description": "히도 카나에의 아이돌 길 스테이지 25 클리어"
+            "description": "히와타리 카나에의 아이돌 길 스테이지 25 클리어"
         },
         {
             "id": "costume_head_hkne-hair-0001",
@@ -543,7 +543,7 @@
         {
             "id": "costume_head_hkne-hair-0002",
             "name": "공주님 티아라",
-            "description": "히도 카나에의 아이돌 길 스테이지 20 클리어"
+            "description": "히와타리 카나에의 아이돌 길 스테이지 20 클리어"
         },
         {
             "id": "costume_head_hkne-hair-0003",
@@ -598,17 +598,17 @@
         {
             "id": "costume_head_hkne-hair-0040",
             "name": "금빛의 빛",
-            "description": "히도 카나에의 아이돌 길 스테이지 10 클리어"
+            "description": "히와타리 카나에의 아이돌 길 스테이지 10 클리어"
         },
         {
             "id": "costume_head_hkne-hair-0041",
             "name": "백금의 빛",
-            "description": "히도 카나에의 아이돌 길 스테이지 15 클리어"
+            "description": "히와타리 카나에의 아이돌 길 스테이지 15 클리어"
         },
         {
             "id": "costume_head_hkne-hair-0042",
             "name": "칠흑의 반짝임",
-            "description": "히도 카나에의 아이돌 길 스테이지 25 클리어"
+            "description": "히와타리 카나에의 아이돌 길 스테이지 25 클리어"
         },
         {
             "id": "costume_head_hkne-othr-0004",
@@ -702,13 +702,13 @@
         },
         {
             "id": "costume_head_hmsz-cstm-0173",
-            "name": "「있잖아, 고백할게.」",
-            "description": "【「있잖아, 고백할게.」】하타야 미스즈 입수"
+            "name": "「있잖아, 말해버릴게.」",
+            "description": "【「있잖아, 말해버릴게.」】하타야 미스즈 입수"
         },
         {
             "id": "costume_head_hmsz-cstm-0174",
-            "name": "「있잖아, 고백할게.」",
-            "description": "【「있잖아, 고백할게.」】하타야 미스즈의 재능 개화 4단계 달성"
+            "name": "「있잖아, 말해버릴게.」",
+            "description": "【「있잖아, 말해버릴게.」】하타야 미스즈의 재능 개화 4단계 달성"
         },
         {
             "id": "costume_head_hmsz-cstm-0181",
@@ -1187,13 +1187,13 @@
         },
         {
             "id": "costume_head_hume-cstm-0100",
-            "name": "새하얀 페이지와 수채화 주인공",
-            "description": "【새하얀 페이지와 수채화 주인공】하나미 우메 입수"
+            "name": "새하얀 페이지와 수채화의 주인공",
+            "description": "【새하얀 페이지와 수채화의 주인공】하나미 우메 입수"
         },
         {
             "id": "costume_head_hume-cstm-0101",
-            "name": "새하얀 페이지와 수채화 주인공",
-            "description": "【새하얀 페이지와 수채화 주인공】하나미 우메의 재능 개화 4단계 달성"
+            "name": "새하얀 페이지와 수채화의 주인공",
+            "description": "【새하얀 페이지와 수채화의 주인공】하나미 우메의 재능 개화 4단계 달성"
         },
         {
             "id": "costume_head_hume-cstm-0110",
@@ -1277,8 +1277,8 @@
         },
         {
             "id": "costume_head_hume-hair-0020",
-            "name": "새하얀 페이지와 수채화 주인공 (심플 어레인지)",
-            "description": "【새하얀 페이지와 수채화 주인공】하나미 우메 입수"
+            "name": "새하얀 페이지와 수채화의 주인공 (심플 어레인지)",
+            "description": "【새하얀 페이지와 수채화의 주인공】하나미 우메 입수"
         },
         {
             "id": "costume_head_hume-hair-0023",
@@ -1287,8 +1287,8 @@
         },
         {
             "id": "costume_head_hume-hair-0028",
-            "name": "새하얀 페이지와 수채화 주인공 (포인트 컬러 어레인지)",
-            "description": "【새하얀 페이지와 수채화 주인공】하나미 우메 입수"
+            "name": "새하얀 페이지와 수채화의 주인공 (포인트 컬러 어레인지)",
+            "description": "【새하얀 페이지와 수채화의 주인공】하나미 우메 입수"
         },
         {
             "id": "costume_head_hume-hair-0038",
@@ -1507,13 +1507,13 @@
         },
         {
             "id": "costume_head_kcna-cstm-0061",
-            "name": "눈이 녹을 때에",
-            "description": "【눈이 녹을 때에】쿠라모토 치나를 입수"
+            "name": "눈 녹을 적에",
+            "description": "【눈 녹을 적에】쿠라모토 치나를 입수"
         },
         {
             "id": "costume_head_kcna-cstm-0062",
-            "name": "눈이 녹을 때에",
-            "description": "【눈이 녹을 때에】쿠라모토 치나의 재능 개화 4단계 달성"
+            "name": "눈 녹을 적에",
+            "description": "【눈 녹을 적에】쿠라모토 치나의 재능 개화 4단계 달성"
         },
         {
             "id": "costume_head_kcna-cstm-0063",
@@ -2227,13 +2227,13 @@
         },
         {
             "id": "costume_head_ttmr-cstm-0173",
-            "name": "「있잖아, 고백할게.」",
-            "description": "【「있잖아, 고백할게.」】츠키무라 테마리 입수"
+            "name": "「있잖아, 말해버릴게.」",
+            "description": "【「있잖아, 말해버릴게.」】츠키무라 테마리 입수"
         },
         {
             "id": "costume_head_ttmr-cstm-0174",
-            "name": "「있잖아, 고백할게.」",
-            "description": "【「있잖아, 고백할게.」】츠키무라 테마리의 재능 개화 4단계 달성"
+            "name": "「있잖아, 말해버릴게.」",
+            "description": "【「있잖아, 말해버릴게.」】츠키무라 테마리의 재능 개화 4단계 달성"
         },
         {
             "id": "costume_head_ttmr-cstm-0181",
