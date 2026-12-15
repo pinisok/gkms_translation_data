@@ -4831,7 +4831,7 @@
         },
         {
             "id": "mission-highscorerush-event-017-mission_32",
-            "name": "하타야 미스즈의 프로듀스로 최종시험에 {threshold}번 합격하자"
+            "name": "하타야 미스즈의 프로듀스로 최종시험에 {threshold}회 합격하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_33",
@@ -4851,7 +4851,7 @@
         },
         {
             "id": "mission-highscorerush-event-017-mission_42",
-            "name": "하타야 미스즈의 프로듀스로 최종시험에 {threshold}번 합격하자"
+            "name": "하타야 미스즈의 프로듀스로 최종시험에 {threshold}회 합격하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_43",
@@ -4871,7 +4871,7 @@
         },
         {
             "id": "mission-highscorerush-event-017-mission_52",
-            "name": "하타야 미스즈의 프로듀스로 최종시험에 {threshold}번 합격하자"
+            "name": "하타야 미스즈의 프로듀스로 최종시험에 {threshold}회 합격하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_53",
@@ -6519,27 +6519,27 @@
         },
         {
             "id": "mission-refine_plan1-001-002",
-            "name": "센스 시즌 0에서 스킬 카드 「표현력α」를 총 {threshold}개 획득하자"
+            "name": "센스 시즌 0에서 스킬카드 「표현력α」를 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-003",
-            "name": "센스 시즌 0에서 스킬 카드 「판단력α」를 총 {threshold}개 획득하자"
+            "name": "센스 시즌 0에서 스킬카드 「판단력α」를 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-004",
-            "name": "센스 시즌 0에서 스킬 카드 「응용력α」를 총 {threshold}개 획득하자"
+            "name": "센스 시즌 0에서 스킬카드 「응용력α」를 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-005",
-            "name": "센스 시즌 0에서 스킬 카드 「완성도α」를 총 {threshold}개 획득하자"
+            "name": "센스 시즌 0에서 스킬카드 「완성도α」를 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-006",
-            "name": "센스 시즌 0에서 스킬 카드 「숙련도α」를 총 {threshold}개 획득하자"
+            "name": "센스 시즌 0에서 스킬카드 「숙련도α」를 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-007",
-            "name": "센스 시즌 0에서 스킬 카드 「세련도α」를 총 {threshold}개 획득하자"
+            "name": "센스 시즌 0에서 스킬카드 「세련도α」를 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-008",
@@ -6547,19 +6547,19 @@
         },
         {
             "id": "mission-refine_plan1-001-009",
-            "name": "TOPS에서 스킬 카드를 {threshold}회 사용하자"
+            "name": "TOPS에서 스킬카드를 {threshold}회 사용하자"
         },
         {
             "id": "mission-refine_plan1-001-010",
-            "name": "TOPS에서 P드링크를 총 {threshold}개 획득하자"
+            "name": "TOPS에서 P드링크를 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-011",
-            "name": "TOPS에서 P아이템을 총 {threshold}개 획득하자"
+            "name": "TOPS에서 P아이템을 합계 {threshold} 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-012",
-            "name": "TOPS에서 스킬 카드를 {threshold}회 커스터마이징하자"
+            "name": "TOPS에서 스킬카드를 {threshold}회 커스터마이즈하자"
         },
         {
             "id": "mission-refine_plan1-001-013",

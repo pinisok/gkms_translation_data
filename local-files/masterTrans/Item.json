@@ -337,26 +337,26 @@
         },
         {
             "id": "item-exchange-event-quiz-001-02-a",
-            "name": "Q2 답변 A「츠바메」",
-            "description": "「으쓱☆연말 하츠보시 퀴즈!」의 Q2 답변 아이템\n문제: 스토리 이벤트 「연말의 하츠보시 학원 사건부」에서 획득할 수 있는 서포트 카드에 등장하는 아이돌은 누구일까요?",
+            "name": "Q2답변A「츠바메」",
+            "description": "「도야☆연말 하츠보시 퀴즈! 」의 Q2의 답변 아이템\n문제: 스토리 이벤트 「연말의 하츠보시 학원 사건부」에서 획득할 수 있는 서포트 카드에 등장하는 아이돌은 누구?",
             "acquisitionRouteDescription": "교환소"
         },
         {
             "id": "item-exchange-event-quiz-001-02-b",
-            "name": "Q2 답변 B「테마리」",
-            "description": "「으쓱☆연말 하츠보시 퀴즈!」의 Q2 답변 아이템\n문제: 스토리 이벤트 「연말의 하츠보시 학원 사건부」에서 획득할 수 있는 서포트 카드에 등장하는 아이돌은 누구일까요?",
+            "name": "Q2답변B「테마리」",
+            "description": "「도야☆연말 하츠보시 퀴즈! 」의 Q2의 답변 아이템\n문제: 스토리 이벤트 「연말의 하츠보시 학원 사건부」에서 획득할 수 있는 서포트 카드에 등장하는 아이돌은 누구?",
             "acquisitionRouteDescription": "교환소"
         },
         {
             "id": "item-exchange-event-quiz-001-02-c",
-            "name": "Q2 답변 C「코토네」",
-            "description": "「으쓱☆연말 하츠보시 퀴즈!」의 Q2 답변 아이템\n문제: 스토리 이벤트 「연말의 하츠보시 학원 사건부」에서 획득할 수 있는 서포트 카드에 등장하는 아이돌은 누구일까요?",
+            "name": "Q2답변C「코토네」",
+            "description": "「도야☆연말 하츠보시 퀴즈! 」의 Q2의 답변 아이템\n문제: 스토리 이벤트 「연말의 하츠보시 학원 사건부」에서 획득할 수 있는 서포트 카드에 등장하는 아이돌은 누구?",
             "acquisitionRouteDescription": "교환소"
         },
         {
             "id": "item-exchange-event-quiz-001-02-d",
-            "name": "Q2 답변 D「세나」",
-            "description": "「으쓱☆연말 하츠보시 퀴즈!」의 Q2 답변 아이템\n문제: 스토리 이벤트 「연말의 하츠보시 학원 사건부」에서 획득할 수 있는 서포트 카드에 등장하는 아이돌은 누구일까요?",
+            "name": "Q2답변D「세나」",
+            "description": "\"「도야☆연말 하츠보시 퀴즈! 」의 Q2의 답변 아이템\n문제: 스토리 이벤트 「연말의 하츠보시 학원 사건부」에서 획득할 수 있는 서포트 카드에 등장하는 아이돌은 누구?\"",
             "acquisitionRouteDescription": "교환소"
         },
         {
@@ -379,26 +379,26 @@
         },
         {
             "id": "item-exchange-event-quiz-001-04-a",
-            "name": "Q4 답변 A「12회」",
-            "description": "「으쓱☆연말 하츠보시 퀴즈!」의 Q4 답변 아이템\n문제: 게임 내 라이브 「가라쿠타로드」에서 「도야」라는 가사는 몇 번 나올까요?",
+            "name": "Q4답변A「12회」",
+            "description": "「도야☆연말 하츠보시 퀴즈!」의 Q4의 답변 아이템\n문제: 게임 내 라이브 「잡동사니 로드」의 안에서 「도야」하고 노래하는 횟수는?",
             "acquisitionRouteDescription": "교환소"
         },
         {
             "id": "item-exchange-event-quiz-001-04-b",
-            "name": "Q4 답변 B「16회」",
-            "description": "「으쓱☆연말 하츠보시 퀴즈!」의 Q4 답변 아이템\n문제: 게임 내 라이브 「가라쿠타로드」에서 「도야」라는 가사는 몇 번 나올까요?",
+            "name": "Q4답변B「16회」",
+            "description": "「도야☆연말 하츠보시 퀴즈!」의 Q4의 답변 아이템\n문제: 게임 내 라이브 「잡동사니 로드」의 안에서 「도야」하고 노래하는 횟수는?",
             "acquisitionRouteDescription": "교환소"
         },
         {
             "id": "item-exchange-event-quiz-001-04-c",
-            "name": "Q4 답변 C「24회」",
-            "description": "「으쓱☆연말 하츠보시 퀴즈!」의 Q4 답변 아이템\n문제: 게임 내 라이브 「가라쿠타로드」에서 「도야」라는 가사는 몇 번 나올까요?",
+            "name": "Q4답변C「24회」",
+            "description": "「도야☆연말 하츠보시 퀴즈!」의 Q4의 답변 아이템\n문제: 게임 내 라이브 「잡동사니 로드」의 안에서 「도야」하고 노래하는 횟수는?",
             "acquisitionRouteDescription": "교환소"
         },
         {
             "id": "item-exchange-event-quiz-001-04-d",
-            "name": "Q4 답변 D「32회」",
-            "description": "「으쓱☆연말 하츠보시 퀴즈!」의 Q4 답변 아이템\n문제: 게임 내 라이브 「가라쿠타로드」에서 「도야」라는 가사는 몇 번 나올까요?",
+            "name": "Q4답변D「32회」",
+            "description": "\"「도야☆연말 하츠보시 퀴즈!」의 Q4의 답변 아이템\n문제: 게임 내 라이브 「잡동사니 로드」의 안에서 「도야」하고 노래하는 횟수는?\"",
             "acquisitionRouteDescription": "교환소"
         },
         {
@@ -1471,7 +1471,7 @@
         },
         {
             "id": "item-piece-idol_hmsz-3-022",
-            "name": "[바다가 연주하는 자장가] 하타야 미스즈의 조각",
+            "name": "[바다 소리 럴러바이]하타야 미스즈의 피스",
             "description": "프로듀스 아이돌의 재능 개화나 해방에 사용하는 아이템",
             "acquisitionRouteDescription": "가챠 등"
         },
@@ -2353,26 +2353,26 @@
         },
         {
             "id": "item-quiz-02-event-001-exchange",
-            "name": "으쓱☆연말 하츠보시 퀴즈! Q2 답변권",
-            "description": "으쓱☆연말 하츠보시 퀴즈! Q2 교환소에서 답변 아이템으로 교환할 수 있는 아이템",
+            "name": "도야☆연말 하츠보시 퀴즈! Q2답변권",
+            "description": "도야☆연말 하츠보시 퀴즈! Q2교환소에서 답변 아이템과 교환할 수 있는 아이템",
             "acquisitionRouteDescription": ""
         },
         {
             "id": "item-quiz-03-event-001-exchange",
-            "name": "으쓱☆연말 하츠보시 퀴즈! Q3 답변권",
-            "description": "으쓱☆연말 하츠보시 퀴즈! Q3 교환소에서 답변 아이템으로 교환할 수 있는 아이템",
+            "name": "도야☆연말 하츠보시 퀴즈! Q3답변권",
+            "description": "도야☆연말 하츠보시 퀴즈! Q3교환소에서 답변 아이템과 교환할 수 있는 아이템",
             "acquisitionRouteDescription": ""
         },
         {
             "id": "item-quiz-04-event-001-exchange",
-            "name": "으쓱☆연말 하츠보시 퀴즈! Q4 답변권",
-            "description": "으쓱☆연말 하츠보시 퀴즈! Q4 교환소에서 답변 아이템으로 교환할 수 있는 아이템",
+            "name": "도야☆연말 하츠보시 퀴즈! Q4답변권",
+            "description": "도야☆연말 하츠보시 퀴즈! Q4교환소에서 답변 아이템과 교환할 수 있는 아이템",
             "acquisitionRouteDescription": ""
         },
         {
             "id": "item-refine_global-001",
-            "name": "TOPS 인증서",
-            "description": "TOPS 교환소에서 사용하는 아이템",
+            "name": "TOPS인증서",
+            "description": "TOPS교환소에서 사용할 수 있는 아이템",
             "acquisitionRouteDescription": "TOPS 미션"
         },
         {

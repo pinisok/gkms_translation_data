@@ -251,19 +251,19 @@
         },
         {
             "type": "ProduceExamEffectType_ExamReviewReduce",
-            "name": "호인상 소비"
+            "name": "호인상소비"
         },
         {
             "type": "ProduceExamEffectType_ExamAggressiveReduce",
-            "name": "의욕 소비"
+            "name": "의욕소비"
         },
         {
             "type": "ProduceExamEffectType_ExamLessonBuffReduce",
-            "name": "집중 소비"
+            "name": "집중소비"
         },
         {
             "type": "ProduceExamEffectType_ExamParameterBuffReduce",
-            "name": "호조 소비"
+            "name": "호조소비"
         },
         {
             "type": "ProduceExamEffectType_ExamLessonValueMultipleDown",
