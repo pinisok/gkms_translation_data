@@ -191,7 +191,7 @@
         },
         {
             "id": "produce_prepare.top.event_icon.high_score_rush.title",
-            "description": "주오 쿠니오의 아이돌 강화의 달"
+            "description": "주오 쿠니오의 아이돌 강화월간"
         },
         {
             "id": "produce_prepare.top.event_icon.research.description",
@@ -231,7 +231,7 @@
         },
         {
             "id": "produce.high_score_rush.gold.description",
-            "description": "「주오 쿠니오의 아이돌 강화의 달·개」에서 획득 할 수 있는 아이템. 이벤트 가챠에서 사용할 수 있습니다."
+            "description": "「주오 쿠니오의 아이돌 강화 월간~별들의 반짝임~」에서 획득 할 수 있는 아이템. 이벤트 가챠에서 사용할 수 있습니다."
         },
         {
             "id": "produce.interval.reroll_sheet.description",
