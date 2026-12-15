@@ -372,6 +372,18 @@
         {
             "type": "ProduceEffectType_ShopProduceCardPriceDiscountMultiplePermanent",
             "name": "상담에서 스킬 카드 할인"
+        },
+        {
+            "type": 135,
+            "name": "ボーカルスコア倍率上昇"
+        },
+        {
+            "type": 136,
+            "name": "ダンススコア倍率上昇"
+        },
+        {
+            "type": 137,
+            "name": "ビジュアルスコア倍率上昇"
         }
     ]
 }

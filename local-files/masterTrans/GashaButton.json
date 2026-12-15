@@ -433,6 +433,12 @@
             "description": "티켓으로 뽑기"
         },
         {
+            "id": "gasha_button-01110-wednesday-001-ticket-01",
+            "order": 1,
+            "name": "チケットで引く",
+            "description": "チケットで引く"
+        },
+        {
             "id": "gasha_button-640-fes",
             "order": 1,
             "name": "5회 가챠",

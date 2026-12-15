@@ -1875,6 +1875,97 @@
             "step": 1,
             "subStep": 1,
             "texts": []
+        },
+        {
+            "tutorialType": 400,
+            "idolCardId": "",
+            "step": 1,
+            "subStep": 1,
+            "texts": []
+        },
+        {
+            "tutorialType": 401,
+            "idolCardId": "",
+            "step": 1,
+            "subStep": 1,
+            "texts": []
+        },
+        {
+            "tutorialType": 402,
+            "idolCardId": "",
+            "step": 1,
+            "subStep": 1,
+            "texts": []
+        },
+        {
+            "tutorialType": 403,
+            "idolCardId": "",
+            "step": 1,
+            "subStep": 1,
+            "texts": []
+        },
+        {
+            "tutorialType": 404,
+            "idolCardId": "",
+            "step": 1,
+            "subStep": 1,
+            "texts": []
+        },
+        {
+            "tutorialType": 405,
+            "idolCardId": "",
+            "step": 1,
+            "subStep": 1,
+            "texts": []
+        },
+        {
+            "tutorialType": 406,
+            "idolCardId": "",
+            "step": 1,
+            "subStep": 1,
+            "texts": []
+        },
+        {
+            "tutorialType": 407,
+            "idolCardId": "",
+            "step": 1,
+            "subStep": 1,
+            "texts": []
+        },
+        {
+            "tutorialType": 408,
+            "idolCardId": "",
+            "step": 1,
+            "subStep": 1,
+            "texts": []
+        },
+        {
+            "tutorialType": 409,
+            "idolCardId": "",
+            "step": 1,
+            "subStep": 1,
+            "texts": []
+        },
+        {
+            "tutorialType": 410,
+            "idolCardId": "",
+            "step": 1,
+            "subStep": 1,
+            "texts": []
+        },
+        {
+            "tutorialType": 412,
+            "idolCardId": "",
+            "step": 1,
+            "subStep": 1,
+            "texts": []
+        },
+        {
+            "tutorialType": 413,
+            "idolCardId": "",
+            "step": 1,
+            "subStep": 1,
+            "texts": []
         }
     ]
 }

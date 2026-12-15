@@ -282,6 +282,18 @@
             "description": "#학마스2주년축하 #하츠보시학원통지표"
         },
         {
+            "id": "refine.retire.description",
+            "description": "TOPSをリタイアしてホームに戻りますか？\\n<color=#u:Negative>※進行中のTOPSのデータは削除されます\\n※「〇級を獲得しよう」のミッションは達成扱いになりません</color>"
+        },
+        {
+            "id": "refine.retire.description_home",
+            "description": "TOPSをリタイアしますか？\\n<color=#u:Negative>※進行中のTOPSのデータは削除されます\\n※「〇級を獲得しよう」のミッションは達成扱いになりません</color>"
+        },
+        {
+            "id": "refine.schedule.step.setup.description",
+            "description": "Pポイントを使って、スキルカードの強化・削除・チェンジ・カスタマイズ、Pドリンクの交換、体力の回復や最大値増加ができます。"
+        },
+        {
             "id": "research_event.target_idol_sheet.description",
             "description": "이벤트 모드 대상인 P아이돌만 이벤트 모드의 프로듀스에 도전할 수 있습니다"
         },
@@ -360,54 +372,6 @@
         {
             "id": "setting.produce.support_event_produce_card_upgrade",
             "description": "강화된 스킬 카드를 획득"
-        },
-        {
-            "id": "setting.refine.confirm",
-            "description": "준비 중"
-        },
-        {
-            "id": "setting.refine.confirm.card_sub_deck_change_confirm",
-            "description": "준비 중"
-        },
-        {
-            "id": "setting.refine.confirm.card_sub_deck_change_confirm.description",
-            "description": "준비 중"
-        },
-        {
-            "id": "setting.refine.confirm.card_sub_deck_change_skip_confirm",
-            "description": "준비 중"
-        },
-        {
-            "id": "setting.refine.confirm.card_sub_deck_change_skip_confirm.description",
-            "description": "준비 중"
-        },
-        {
-            "id": "setting.refine.confirm.reroll_confirm",
-            "description": "준비 중"
-        },
-        {
-            "id": "setting.refine.confirm.reroll_confirm.description",
-            "description": "준비 중"
-        },
-        {
-            "id": "setting.refine.confirm.setup_exit_confirm",
-            "description": "준비 중"
-        },
-        {
-            "id": "setting.refine.confirm.setup_exit_confirm.description",
-            "description": "준비 중"
-        },
-        {
-            "id": "setting.refine.confirm.setup_reroll_confirm",
-            "description": "준비 중"
-        },
-        {
-            "id": "setting.refine.confirm.setup_reroll_confirm.description",
-            "description": "준비 중"
-        },
-        {
-            "id": "setting.top.tab.refine",
-            "description": "준비 중"
         },
         {
             "id": "shop.need_init.description",

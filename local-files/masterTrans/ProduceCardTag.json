@@ -16,6 +16,10 @@
         {
             "id": "strike",
             "name": "레슨 메뉴"
+        },
+        {
+            "id": "support-unique",
+            "name": "サポートカード固有スキルカード"
         }
     ]
 }
