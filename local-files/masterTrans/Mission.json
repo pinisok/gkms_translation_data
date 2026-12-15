@@ -4787,103 +4787,103 @@
         },
         {
             "id": "mission-highscorerush-event-017-mission_11",
-            "name": "最終試験に{threshold}回合格しよう"
+            "name": "최종시험에 {threshold}번 합격하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_12",
-            "name": "秦谷 美鈴のボーカルを1000以上に育成してプロデュースを完了"
+            "name": "하타야 미스즈의 보컬을 1000 이상으로 육성하여 프로듀스를 완료"
         },
         {
             "id": "mission-highscorerush-event-017-mission_13",
-            "name": "秦谷 美鈴でプロデュース評価を合計{threshold}獲得しよう"
+            "name": "하타야 미스즈의 프로듀스 평가를 총 {threshold} 획득하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_14",
-            "name": "葛城 リーリヤでプロデュース評価を合計{threshold}獲得しよう"
+            "name": "카츠라기 릴리야의 프로듀스 평가를 총 {threshold} 획득하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_16",
-            "name": "1日目のミッションを全てクリア"
+            "name": "1일차 미션을 모두 클리어"
         },
         {
             "id": "mission-highscorerush-event-017-mission_21",
-            "name": "最終試験に{threshold}回合格しよう"
+            "name": "최종시험에 {threshold}번 합격하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_22",
-            "name": "葛城 リーリヤのビジュアルを1000以上に育成してプロデュースを完了"
+            "name": "카츠라기 릴리야의 비주얼을 1000 이상으로 육성하여 프로듀스를 완료하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_23",
-            "name": "秦谷 美鈴でプロデュース評価を合計{threshold}獲得しよう"
+            "name": "하타야 미스즈의 프로듀스 평가를 총 {threshold} 획득하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_24",
-            "name": "葛城 リーリヤでプロデュース評価を合計{threshold}獲得しよう"
+            "name": "카츠라기 릴리야의 프로듀스 평가를 총 {threshold} 획득하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_26",
-            "name": "2日目のミッションを全てクリア"
+            "name": "2일차 미션을 모두 클리어"
         },
         {
             "id": "mission-highscorerush-event-017-mission_31",
-            "name": "最終試験に{threshold}回合格しよう"
+            "name": "최종시험에 {threshold}번 합격하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_32",
-            "name": "秦谷 美鈴のプロデュースで最終試験に{threshold}回合格しよう"
+            "name": "하타야 미스즈의 프로듀스로 최종시험에 {threshold}번 합격하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_33",
-            "name": "秦谷 美鈴でプロデュース評価を合計{threshold}獲得しよう"
+            "name": "하타야 미스즈의 프로듀스 평가를 총 {threshold} 획득하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_34",
-            "name": "葛城 リーリヤでプロデュース評価を合計{threshold}獲得しよう"
+            "name": "카츠라기 릴리야의 프로듀스 평가를 총 {threshold} 획득하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_36",
-            "name": "3日目のミッションを全てクリア"
+            "name": "3일차 미션을 모두 클리어"
         },
         {
             "id": "mission-highscorerush-event-017-mission_41",
-            "name": "最終試験に{threshold}回合格しよう"
+            "name": "최종시험에 {threshold}번 합격하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_42",
-            "name": "秦谷 美鈴のプロデュースで最終試験に{threshold}回合格しよう"
+            "name": "하타야 미스즈의 프로듀스로 최종시험에 {threshold}번 합격하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_43",
-            "name": "秦谷 美鈴でプロデュース評価を合計{threshold}獲得しよう"
+            "name": "하타야 미스즈의 프로듀스 평가를 총 {threshold} 획득하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_44",
-            "name": "葛城 リーリヤでプロデュース評価を合計{threshold}獲得しよう"
+            "name": "카츠라기 릴리야의 프로듀스 평가를 총 {threshold} 획득하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_46",
-            "name": "4日目のミッションを全てクリア"
+            "name": "4일차 미션을 모두 클리어"
         },
         {
             "id": "mission-highscorerush-event-017-mission_51",
-            "name": "最終試験に{threshold}回合格しよう"
+            "name": "최종시험에 {threshold}번 합격하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_52",
-            "name": "秦谷 美鈴のプロデュースで最終試験に{threshold}回合格しよう"
+            "name": "하타야 미스즈의 프로듀스로 최종시험에 {threshold}번 합격하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_53",
-            "name": "秦谷 美鈴でプロデュース評価を合計{threshold}獲得しよう"
+            "name": "하타야 미스즈의 프로듀스 평가를 총 {threshold} 획득하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_54",
-            "name": "葛城 リーリヤでプロデュース評価を合計{threshold}獲得しよう"
+            "name": "카츠라기 릴리야의 프로듀스 평가를 총 {threshold} 획득하자"
         },
         {
             "id": "mission-highscorerush-event-017-mission_56",
-            "name": "5日目のミッションを全てクリア"
+            "name": "5일차 미션을 모두 클리어"
         },
         {
             "id": "mission-main-story-event-001-mission_11",
@@ -6515,167 +6515,167 @@
         },
         {
             "id": "mission-refine_plan1-001-001",
-            "name": "TOPSのセクションを{threshold}回突破しよう"
+            "name": "TOPS의 섹션을 {threshold}회 돌파하자"
         },
         {
             "id": "mission-refine_plan1-001-002",
-            "name": "センス シーズン0でスキルカード「表現力α」を合計{threshold}獲得しよう"
+            "name": "센스 시즌 0에서 스킬 카드 「표현력α」를 총 {threshold}개 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-003",
-            "name": "センス シーズン0でスキルカード「判断力α」を合計{threshold}獲得しよう"
+            "name": "센스 시즌 0에서 스킬 카드 「판단력α」를 총 {threshold}개 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-004",
-            "name": "センス シーズン0でスキルカード「応用力α」を合計{threshold}獲得しよう"
+            "name": "센스 시즌 0에서 스킬 카드 「응용력α」를 총 {threshold}개 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-005",
-            "name": "センス シーズン0でスキルカード「完成度α」を合計{threshold}獲得しよう"
+            "name": "센스 시즌 0에서 스킬 카드 「완성도α」를 총 {threshold}개 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-006",
-            "name": "センス シーズン0でスキルカード「習熟度α」を合計{threshold}獲得しよう"
+            "name": "센스 시즌 0에서 스킬 카드 「숙련도α」를 총 {threshold}개 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-007",
-            "name": "センス シーズン0でスキルカード「洗練度α」を合計{threshold}獲得しよう"
+            "name": "센스 시즌 0에서 스킬 카드 「세련도α」를 총 {threshold}개 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-008",
-            "name": "TOPSでPポイントを{threshold}使おう"
+            "name": "TOPS에서 P포인트를 {threshold} 사용하자"
         },
         {
             "id": "mission-refine_plan1-001-009",
-            "name": "TOPSでスキルカードを{threshold}回使おう"
+            "name": "TOPS에서 스킬 카드를 {threshold}회 사용하자"
         },
         {
             "id": "mission-refine_plan1-001-010",
-            "name": "TOPSでPドリンクを合計{threshold}獲得しよう"
+            "name": "TOPS에서 P드링크를 총 {threshold}개 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-011",
-            "name": "TOPSでPアイテムを合計{threshold}獲得しよう"
+            "name": "TOPS에서 P아이템을 총 {threshold}개 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-012",
-            "name": "TOPSでスキルカードを{threshold}回カスタマイズしよう"
+            "name": "TOPS에서 스킬 카드를 {threshold}회 커스터마이징하자"
         },
         {
             "id": "mission-refine_plan1-001-013",
-            "name": "TOPSでレッスン・試験中に出現するミッションを{threshold}個達成しよう"
+            "name": "TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-amao-001",
-            "name": "有村 麻央でTOPSセンス シーズン0のセクション4を突破し7級を獲得しよう"
+            "name": "아리무라 마오로 TOPS 센스 시즌0의 섹션4를 돌파하고 7급을 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-amao-002",
-            "name": "有村 麻央でTOPSのセクション6を突破し5級を獲得しよう\n【条件】プラン：センスのプロデュースアイドル"
+            "name": "아리무라 마오로 TOPS의 섹션6을 돌파하고 5급을 획득하자\n【조건】플랜: 센스의 프로듀스 아이돌"
         },
         {
             "id": "mission-refine_plan1-001-idol-atbm-001",
-            "name": "雨夜 燕でTOPSセンス シーズン0のセクション4を突破し7級を獲得しよう"
+            "name": "아마야 츠바메로 TOPS 센스 시즌0의 섹션4를 돌파하고 7급을 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-atbm-002",
-            "name": "雨夜 燕でTOPSのセクション6を突破し5級を獲得しよう\n【条件】プラン：センスのプロデュースアイドル"
+            "name": "아마야 츠바메로 TOPS의 섹션6을 돌파하고 5급을 획득하자\n【조건】플랜: 센스의 프로듀스 아이돌"
         },
         {
             "id": "mission-refine_plan1-001-idol-fktn-001",
-            "name": "藤田 ことねでTOPSセンス シーズン0のセクション4を突破し7級を獲得しよう"
+            "name": "후지타 코토네로 TOPS 센스 시즌0의 섹션4를 돌파하고 7급을 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-fktn-002",
-            "name": "藤田 ことねでTOPSのセクション6を突破し5級を獲得しよう\n【条件】プラン：センスのプロデュースアイドル"
+            "name": "후지타 코토네로 TOPS의 섹션6을 돌파하고 5급을 획득하자\n【조건】플랜: 센스의 프로듀스 아이돌"
         },
         {
             "id": "mission-refine_plan1-001-idol-hkne-001",
-            "name": "氷渡 香名江でTOPSセンス シーズン0のセクション4を突破し7級を獲得しよう"
+            "name": "히도 카나에로 TOPS 센스 시즌0의 섹션4를 돌파하고 7급을 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-hkne-002",
-            "name": "氷渡 香名江でTOPSのセクション6を突破し5級を獲得しよう\n【条件】プラン：センスのプロデュースアイドル"
+            "name": "히도 카나에로 TOPS의 섹션6을 돌파하고 5급을 획득하자\n【조건】플랜: 센스의 프로듀스 아이돌"
         },
         {
             "id": "mission-refine_plan1-001-idol-hmsz-001",
-            "name": "秦谷 美鈴でTOPSセンス シーズン0のセクション4を突破し7級を獲得しよう"
+            "name": "하타야 미스즈로 TOPS 센스 시즌0의 섹션4를 돌파하고 7급을 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-hmsz-002",
-            "name": "秦谷 美鈴でTOPSのセクション6を突破し5級を獲得しよう\n【条件】プラン：センスのプロデュースアイドル"
+            "name": "하타야 미스즈로 TOPS의 섹션6을 돌파하고 5급을 획득하자\n【조건】플랜: 센스의 프로듀스 아이돌"
         },
         {
             "id": "mission-refine_plan1-001-idol-hrnm-001",
-            "name": "姫崎 莉波でTOPSセンス シーズン0のセクション4を突破し7級を獲得しよう"
+            "name": "히메사키 리나미로 TOPS 센스 시즌0의 섹션4를 돌파하고 7급을 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-hrnm-002",
-            "name": "姫崎 莉波でTOPSのセクション6を突破し5級を獲得しよう\n【条件】プラン：センスのプロデュースアイドル"
+            "name": "히메사키 리나미로 TOPS의 섹션6을 돌파하고 5급을 획득하자\n【조건】플랜: 센스의 프로듀스 아이돌"
         },
         {
             "id": "mission-refine_plan1-001-idol-hski-001",
-            "name": "花海 咲季でTOPSセンス シーズン0のセクション4を突破し7級を獲得しよう"
+            "name": "하나미 사키로 TOPS 센스 시즌0의 섹션4를 돌파하고 7급을 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-hski-002",
-            "name": "花海 咲季でTOPSのセクション6を突破し5級を獲得しよう\n【条件】プラン：センスのプロデュースアイドル"
+            "name": "하나미 사키로 TOPS의 섹션6을 돌파하고 5급을 획득하자\n【조건】플랜: 센스의 프로듀스 아이돌"
         },
         {
             "id": "mission-refine_plan1-001-idol-hume-001",
-            "name": "花海 佑芽でTOPSセンス シーズン0のセクション4を突破し7級を獲得しよう"
+            "name": "하나미 우메로 TOPS 센스 시즌0의 섹션4를 돌파하고 7급을 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-hume-002",
-            "name": "花海 佑芽でTOPSのセクション6を突破し5級を獲得しよう\n【条件】プラン：センスのプロデュースアイドル"
+            "name": "하나미 우메로 TOPS의 섹션6을 돌파하고 5급을 획득하자\n【조건】플랜: 센스의 프로듀스 아이돌"
         },
         {
             "id": "mission-refine_plan1-001-idol-jsna-001",
-            "name": "十王 星南でTOPSセンス シーズン0のセクション4を突破し7級を獲得しよう"
+            "name": "주오 세나로 TOPS 센스 시즌0의 섹션4를 돌파하고 7급을 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-jsna-002",
-            "name": "十王 星南でTOPSのセクション6を突破し5級を獲得しよう\n【条件】プラン：センスのプロデュースアイドル"
+            "name": "주오 세나로 TOPS의 섹션6을 돌파하고 5급을 획득하자\n【조건】플랜: 센스의 프로듀스 아이돌"
         },
         {
             "id": "mission-refine_plan1-001-idol-kcna-001",
-            "name": "倉本 千奈でTOPSセンス シーズン0のセクション4を突破し7級を獲得しよう"
+            "name": "쿠라모토 치나로 TOPS 센스 시즌0의 섹션4를 돌파하고 7급을 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-kcna-002",
-            "name": "倉本 千奈でTOPSのセクション6を突破し5級を獲得しよう\n【条件】プラン：センスのプロデュースアイドル"
+            "name": "쿠라모토 치나로 TOPS의 섹션6을 돌파하고 5급을 획득하자\n【조건】플랜: 센스의 프로듀스 아이돌"
         },
         {
             "id": "mission-refine_plan1-001-idol-kllj-001",
-            "name": "葛城 リーリヤでTOPSセンス シーズン0のセクション4を突破し7級を獲得しよう"
+            "name": "카츠라기 릴리야로 TOPS 센스 시즌0의 섹션4를 돌파하고 7급을 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-kllj-002",
-            "name": "葛城 リーリヤでTOPSのセクション6を突破し5級を獲得しよう\n【条件】プラン：センスのプロデュースアイドル"
+            "name": "카츠라기 릴리야로 TOPS의 섹션6을 돌파하고 5급을 획득하자\n【조건】플랜: 센스의 프로듀스 아이돌"
         },
         {
             "id": "mission-refine_plan1-001-idol-shro-001",
-            "name": "篠澤 広でTOPSセンス シーズン0のセクション4を突破し7級を獲得しよう"
+            "name": "시노사와 히로로 TOPS 센스 시즌0의 섹션4를 돌파하고 7급을 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-shro-002",
-            "name": "篠澤 広でTOPSのセクション6を突破し5級を獲得しよう\n【条件】プラン：センスのプロデュースアイドル"
+            "name": "시노사와 히로로 TOPS의 섹션6을 돌파하고 5급을 획득하자\n【조건】플랜: 센스의 프로듀스 아이돌"
         },
         {
             "id": "mission-refine_plan1-001-idol-ssmk-001",
-            "name": "紫雲 清夏でTOPSセンス シーズン0のセクション4を突破し7級を獲得しよう"
+            "name": "시운 스미카로 TOPS 센스 시즌0의 섹션4를 돌파하고 7급을 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-ssmk-002",
-            "name": "紫雲 清夏でTOPSのセクション6を突破し5級を獲得しよう\n【条件】プラン：センスのプロデュースアイドル"
+            "name": "시운 스미카로 TOPS의 섹션6을 돌파하고 5급을 획득하자\n【조건】플랜: 센스의 프로듀스 아이돌"
         },
         {
             "id": "mission-refine_plan1-001-idol-ttmr-001",
-            "name": "月村 手毬でTOPSセンス シーズン0のセクション4を突破し7級を獲得しよう"
+            "name": "츠키무라 테마리로 TOPS 센스 시즌0의 섹션4를 돌파하고 7급을 획득하자"
         },
         {
             "id": "mission-refine_plan1-001-idol-ttmr-002",
-            "name": "月村 手毬でTOPSのセクション6を突破し5級を獲得しよう\n【条件】プラン：センスのプロデュースアイドル"
+            "name": "츠키무라 테마리로 TOPS의 섹션6을 돌파하고 5급을 획득하자\n【조건】플랜: 센스의 프로듀스 아이돌"
         },
         {
             "id": "mission-release_mission-1-1",
@@ -9327,27 +9327,27 @@
         },
         {
             "id": "achieve-i_card-hmsz-3-022-01",
-            "name": "【海奏ララバイ】秦谷 美鈴のプロデュースで最終試験に合格"
+            "name": "【바다 선율 라라바이】하타야 미스즈의 프로듀스로 최종시험에 합격"
         },
         {
             "id": "achieve-i_card-hmsz-3-022-02",
-            "name": "【海奏ララバイ】秦谷 美鈴の特訓段階を{threshold}にする"
+            "name": "【바다 선율 라라바이】하타야 미스즈의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-hmsz-3-022-03",
-            "name": "【海奏ララバイ】秦谷 美鈴のプロデュースで評価A+以上を{threshold}回獲得"
+            "name": "【바다 선율 라라바이】하타야 미스즈의 프로듀스로 평가 A+ 이상을 {threshold}회 획득"
         },
         {
             "id": "achieve-i_card-hmsz-3-022-04",
-            "name": "【海奏ララバイ】秦谷 美鈴の特訓段階を{threshold}にする"
+            "name": "【바다 선율 라라바이】하타야 미스즈의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-hmsz-3-022-05",
-            "name": "【海奏ララバイ】秦谷 美鈴の特訓段階を{threshold}にする"
+            "name": "【바다 선율 라라바이】하타야 미스즈의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-hmsz-3-022-06",
-            "name": "【海奏ララバイ】秦谷 美鈴の特訓段階を{threshold}にする"
+            "name": "【바다 선율 라라바이】하타야 미스즈의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-hrnm-2-000-04",
@@ -12099,35 +12099,35 @@
         },
         {
             "id": "achieve-p_idol-amao-refine-001",
-            "name": "有村 麻央のTOPSでセクションを{threshold}回突破"
+            "name": "아리무라 마오의 TOPS에서 섹션을 {threshold}회 돌파"
         },
         {
             "id": "achieve-p_idol-amao-refine-002",
-            "name": "有村 麻央のTOPSでPポイントを{threshold}使用"
+            "name": "아리무라 마오의 TOPS에서 P포인트를 {threshold} 사용"
         },
         {
             "id": "achieve-p_idol-amao-refine-003",
-            "name": "有村 麻央のTOPSでスキルカードを合計{threshold}獲得"
+            "name": "아리무라 마오의 TOPS에서 스킬 카드를 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-amao-refine-004",
-            "name": "有村 麻央のTOPSでスキルカードを{threshold}回使用"
+            "name": "아리무라 마오의 TOPS에서 스킬 카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-amao-refine-005",
-            "name": "有村 麻央のTOPSでPドリンクを{threshold}回使用"
+            "name": "아리무라 마오의 TOPS에서 P드링크를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-amao-refine-006",
-            "name": "有村 麻央のTOPSでPアイテムを合計{threshold}獲得"
+            "name": "아리무라 마오의 TOPS에서 P아이템을 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-amao-refine-007",
-            "name": "有村 麻央のTOPSでスキルカードを{threshold}回カスタマイズ"
+            "name": "아리무라 마오의 TOPS에서 스킬 카드를 {threshold}회 커스터마이징"
         },
         {
             "id": "achieve-p_idol-amao-refine-008",
-            "name": "有村 麻央のTOPSでレッスン・試験中に出現するミッションを{threshold}個達成"
+            "name": "아리무라 마오의 TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성"
         },
         {
             "id": "achieve-p_idol-atbm-000",
@@ -12283,35 +12283,35 @@
         },
         {
             "id": "achieve-p_idol-atbm-refine-001",
-            "name": "雨夜 燕のTOPSでセクションを{threshold}回突破"
+            "name": "아마야 츠바메의 TOPS에서 섹션을 {threshold}회 돌파"
         },
         {
             "id": "achieve-p_idol-atbm-refine-002",
-            "name": "雨夜 燕のTOPSでPポイントを{threshold}使用"
+            "name": "아마야 츠바메의 TOPS에서 P포인트를 {threshold} 사용"
         },
         {
             "id": "achieve-p_idol-atbm-refine-003",
-            "name": "雨夜 燕のTOPSでスキルカードを合計{threshold}獲得"
+            "name": "아마야 츠바메의 TOPS에서 스킬 카드를 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-atbm-refine-004",
-            "name": "雨夜 燕のTOPSでスキルカードを{threshold}回使用"
+            "name": "아마야 츠바메의 TOPS에서 스킬 카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-atbm-refine-005",
-            "name": "雨夜 燕のTOPSでPドリンクを{threshold}回使用"
+            "name": "아마야 츠바메의 TOPS에서 P드링크를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-atbm-refine-006",
-            "name": "雨夜 燕のTOPSでPアイテムを合計{threshold}獲得"
+            "name": "아마야 츠바메의 TOPS에서 P아이템을 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-atbm-refine-007",
-            "name": "雨夜 燕のTOPSでスキルカードを{threshold}回カスタマイズ"
+            "name": "아마야 츠바메의 TOPS에서 스킬 카드를 {threshold}회 커스터마이징"
         },
         {
             "id": "achieve-p_idol-atbm-refine-008",
-            "name": "雨夜 燕のTOPSでレッスン・試験中に出現するミッションを{threshold}個達成"
+            "name": "아마야 츠바메의 TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성"
         },
         {
             "id": "achieve-p_idol-card-amao-002-1",
@@ -12687,35 +12687,35 @@
         },
         {
             "id": "achieve-p_idol-fktn-refine-001",
-            "name": "藤田 ことねのTOPSでセクションを{threshold}回突破"
+            "name": "후지타 코토네의 TOPS에서 섹션을 {threshold}회 돌파"
         },
         {
             "id": "achieve-p_idol-fktn-refine-002",
-            "name": "藤田 ことねのTOPSでPポイントを{threshold}使用"
+            "name": "후지타 코토네의 TOPS에서 P포인트를 {threshold} 사용"
         },
         {
             "id": "achieve-p_idol-fktn-refine-003",
-            "name": "藤田 ことねのTOPSでスキルカードを合計{threshold}獲得"
+            "name": "후지타 코토네의 TOPS에서 스킬 카드를 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-fktn-refine-004",
-            "name": "藤田 ことねのTOPSでスキルカードを{threshold}回使用"
+            "name": "후지타 코토네의 TOPS에서 스킬 카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-fktn-refine-005",
-            "name": "藤田 ことねのTOPSでPドリンクを{threshold}回使用"
+            "name": "후지타 코토네의 TOPS에서 P드링크를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-fktn-refine-006",
-            "name": "藤田 ことねのTOPSでPアイテムを合計{threshold}獲得"
+            "name": "후지타 코토네의 TOPS에서 P아이템을 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-fktn-refine-007",
-            "name": "藤田 ことねのTOPSでスキルカードを{threshold}回カスタマイズ"
+            "name": "후지타 코토네의 TOPS에서 스킬 카드를 {threshold}회 커스터마이징"
         },
         {
             "id": "achieve-p_idol-fktn-refine-008",
-            "name": "藤田 ことねのTOPSでレッスン・試験中に出現するミッションを{threshold}個達成"
+            "name": "후지타 코토네의 TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성"
         },
         {
             "id": "achieve-p_idol-hkne-000",
@@ -12851,35 +12851,35 @@
         },
         {
             "id": "achieve-p_idol-hkne-refine-001",
-            "name": "氷渡 香名江のTOPSでセクションを{threshold}回突破"
+            "name": "히도 카나에의 TOPS에서 섹션을 {threshold}회 돌파"
         },
         {
             "id": "achieve-p_idol-hkne-refine-002",
-            "name": "氷渡 香名江のTOPSでPポイントを{threshold}使用"
+            "name": "히도 카나에의 TOPS에서 P포인트를 {threshold} 사용"
         },
         {
             "id": "achieve-p_idol-hkne-refine-003",
-            "name": "氷渡 香名江のTOPSでスキルカードを合計{threshold}獲得"
+            "name": "히도 카나에의 TOPS에서 스킬 카드를 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-hkne-refine-004",
-            "name": "氷渡 香名江のTOPSでスキルカードを{threshold}回使用"
+            "name": "히도 카나에의 TOPS에서 스킬 카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-hkne-refine-005",
-            "name": "氷渡 香名江のTOPSでPドリンクを{threshold}回使用"
+            "name": "히도 카나에의 TOPS에서 P드링크를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-hkne-refine-006",
-            "name": "氷渡 香名江のTOPSでPアイテムを合計{threshold}獲得"
+            "name": "히도 카나에의 TOPS에서 P아이템을 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-hkne-refine-007",
-            "name": "氷渡 香名江のTOPSでスキルカードを{threshold}回カスタマイズ"
+            "name": "히도 카나에의 TOPS에서 스킬 카드를 {threshold}회 커스터마이징"
         },
         {
             "id": "achieve-p_idol-hkne-refine-008",
-            "name": "氷渡 香名江のTOPSでレッスン・試験中に出現するミッションを{threshold}個達成"
+            "name": "히도 카나에의 TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성"
         },
         {
             "id": "achieve-p_idol-hmsz-000",
@@ -13035,35 +13035,35 @@
         },
         {
             "id": "achieve-p_idol-hmsz-refine-001",
-            "name": "秦谷 美鈴のTOPSでセクションを{threshold}回突破"
+            "name": "하타야 미스즈의 TOPS에서 섹션을 {threshold}회 돌파"
         },
         {
             "id": "achieve-p_idol-hmsz-refine-002",
-            "name": "秦谷 美鈴のTOPSでPポイントを{threshold}使用"
+            "name": "하타야 미스즈의 TOPS에서 P포인트를 {threshold} 사용"
         },
         {
             "id": "achieve-p_idol-hmsz-refine-003",
-            "name": "秦谷 美鈴のTOPSでスキルカードを合計{threshold}獲得"
+            "name": "하타야 미스즈의 TOPS에서 스킬 카드를 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-hmsz-refine-004",
-            "name": "秦谷 美鈴のTOPSでスキルカードを{threshold}回使用"
+            "name": "하타야 미스즈의 TOPS에서 스킬 카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-hmsz-refine-005",
-            "name": "秦谷 美鈴のTOPSでPドリンクを{threshold}回使用"
+            "name": "하타야 미스즈의 TOPS에서 P드링크를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-hmsz-refine-006",
-            "name": "秦谷 美鈴のTOPSでPアイテムを合計{threshold}獲得"
+            "name": "하타야 미스즈의 TOPS에서 P아이템을 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-hmsz-refine-007",
-            "name": "秦谷 美鈴のTOPSでスキルカードを{threshold}回カスタマイズ"
+            "name": "하타야 미스즈의 TOPS에서 스킬 카드를 {threshold}회 커스터마이징"
         },
         {
             "id": "achieve-p_idol-hmsz-refine-008",
-            "name": "秦谷 美鈴のTOPSでレッスン・試験中に出現するミッションを{threshold}個達成"
+            "name": "하타야 미스즈의 TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성"
         },
         {
             "id": "achieve-p_idol-hrnm-000",
@@ -13223,35 +13223,35 @@
         },
         {
             "id": "achieve-p_idol-hrnm-refine-001",
-            "name": "姫崎 莉波のTOPSでセクションを{threshold}回突破"
+            "name": "히메사키 리나미의 TOPS에서 섹션을 {threshold}회 돌파"
         },
         {
             "id": "achieve-p_idol-hrnm-refine-002",
-            "name": "姫崎 莉波のTOPSでPポイントを{threshold}使用"
+            "name": "히메사키 리나미의 TOPS에서 P포인트를 {threshold} 사용"
         },
         {
             "id": "achieve-p_idol-hrnm-refine-003",
-            "name": "姫崎 莉波のTOPSでスキルカードを合計{threshold}獲得"
+            "name": "히메사키 리나미의 TOPS에서 스킬 카드를 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-hrnm-refine-004",
-            "name": "姫崎 莉波のTOPSでスキルカードを{threshold}回使用"
+            "name": "히메사키 리나미의 TOPS에서 스킬 카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-hrnm-refine-005",
-            "name": "姫崎 莉波のTOPSでPドリンクを{threshold}回使用"
+            "name": "히메사키 리나미의 TOPS에서 P드링크를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-hrnm-refine-006",
-            "name": "姫崎 莉波のTOPSでPアイテムを合計{threshold}獲得"
+            "name": "히메사키 리나미의 TOPS에서 P아이템을 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-hrnm-refine-007",
-            "name": "姫崎 莉波のTOPSでスキルカードを{threshold}回カスタマイズ"
+            "name": "히메사키 리나미의 TOPS에서 스킬 카드를 {threshold}회 커스터마이징"
         },
         {
             "id": "achieve-p_idol-hrnm-refine-008",
-            "name": "姫崎 莉波のTOPSでレッスン・試験中に出現するミッションを{threshold}個達成"
+            "name": "히메사키 리나미의 TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성"
         },
         {
             "id": "achieve-p_idol-hski-000",
@@ -13411,35 +13411,35 @@
         },
         {
             "id": "achieve-p_idol-hski-refine-001",
-            "name": "花海 咲季のTOPSでセクションを{threshold}回突破"
+            "name": "하나미 사키의 TOPS에서 섹션을 {threshold}회 돌파"
         },
         {
             "id": "achieve-p_idol-hski-refine-002",
-            "name": "花海 咲季のTOPSでPポイントを{threshold}使用"
+            "name": "하나미 사키의 TOPS에서 P포인트를 {threshold} 사용"
         },
         {
             "id": "achieve-p_idol-hski-refine-003",
-            "name": "花海 咲季のTOPSでスキルカードを合計{threshold}獲得"
+            "name": "하나미 사키의 TOPS에서 스킬 카드를 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-hski-refine-004",
-            "name": "花海 咲季のTOPSでスキルカードを{threshold}回使用"
+            "name": "하나미 사키의 TOPS에서 스킬 카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-hski-refine-005",
-            "name": "花海 咲季のTOPSでPドリンクを{threshold}回使用"
+            "name": "하나미 사키의 TOPS에서 P드링크를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-hski-refine-006",
-            "name": "花海 咲季のTOPSでPアイテムを合計{threshold}獲得"
+            "name": "하나미 사키의 TOPS에서 P아이템을 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-hski-refine-007",
-            "name": "花海 咲季のTOPSでスキルカードを{threshold}回カスタマイズ"
+            "name": "하나미 사키의 TOPS에서 스킬 카드를 {threshold}회 커스터마이징"
         },
         {
             "id": "achieve-p_idol-hski-refine-008",
-            "name": "花海 咲季のTOPSでレッスン・試験中に出現するミッションを{threshold}個達成"
+            "name": "하나미 사키의 TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성"
         },
         {
             "id": "achieve-p_idol-hume-000",
@@ -13595,35 +13595,35 @@
         },
         {
             "id": "achieve-p_idol-hume-refine-001",
-            "name": "花海 佑芽のTOPSでセクションを{threshold}回突破"
+            "name": "하나미 우메의 TOPS에서 섹션을 {threshold}회 돌파"
         },
         {
             "id": "achieve-p_idol-hume-refine-002",
-            "name": "花海 佑芽のTOPSでPポイントを{threshold}使用"
+            "name": "하나미 우메의 TOPS에서 P포인트를 {threshold} 사용"
         },
         {
             "id": "achieve-p_idol-hume-refine-003",
-            "name": "花海 佑芽のTOPSでスキルカードを合計{threshold}獲得"
+            "name": "하나미 우메의 TOPS에서 스킬 카드를 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-hume-refine-004",
-            "name": "花海 佑芽のTOPSでスキルカードを{threshold}回使用"
+            "name": "하나미 우메의 TOPS에서 스킬 카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-hume-refine-005",
-            "name": "花海 佑芽のTOPSでPドリンクを{threshold}回使用"
+            "name": "하나미 우메의 TOPS에서 P드링크를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-hume-refine-006",
-            "name": "花海 佑芽のTOPSでPアイテムを合計{threshold}獲得"
+            "name": "하나미 우메의 TOPS에서 P아이템을 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-hume-refine-007",
-            "name": "花海 佑芽のTOPSでスキルカードを{threshold}回カスタマイズ"
+            "name": "하나미 우메의 TOPS에서 스킬 카드를 {threshold}회 커스터마이징"
         },
         {
             "id": "achieve-p_idol-hume-refine-008",
-            "name": "花海 佑芽のTOPSでレッスン・試験中に出現するミッションを{threshold}個達成"
+            "name": "하나미 우메의 TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성"
         },
         {
             "id": "achieve-p_idol-jsna-000",
@@ -13783,35 +13783,35 @@
         },
         {
             "id": "achieve-p_idol-jsna-refine-001",
-            "name": "十王 星南のTOPSでセクションを{threshold}回突破"
+            "name": "주오 세나의 TOPS에서 섹션을 {threshold}회 돌파"
         },
         {
             "id": "achieve-p_idol-jsna-refine-002",
-            "name": "十王 星南のTOPSでPポイントを{threshold}使用"
+            "name": "주오 세나의 TOPS에서 P포인트를 {threshold} 사용"
         },
         {
             "id": "achieve-p_idol-jsna-refine-003",
-            "name": "十王 星南のTOPSでスキルカードを合計{threshold}獲得"
+            "name": "주오 세나의 TOPS에서 스킬 카드를 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-jsna-refine-004",
-            "name": "十王 星南のTOPSでスキルカードを{threshold}回使用"
+            "name": "주오 세나의 TOPS에서 스킬 카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-jsna-refine-005",
-            "name": "十王 星南のTOPSでPドリンクを{threshold}回使用"
+            "name": "주오 세나의 TOPS에서 P드링크를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-jsna-refine-006",
-            "name": "十王 星南のTOPSでPアイテムを合計{threshold}獲得"
+            "name": "주오 세나의 TOPS에서 P아이템을 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-jsna-refine-007",
-            "name": "十王 星南のTOPSでスキルカードを{threshold}回カスタマイズ"
+            "name": "주오 세나의 TOPS에서 스킬 카드를 {threshold}회 커스터마이징"
         },
         {
             "id": "achieve-p_idol-jsna-refine-008",
-            "name": "十王 星南のTOPSでレッスン・試験中に出現するミッションを{threshold}個達成"
+            "name": "주오 세나의 TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성"
         },
         {
             "id": "achieve-p_idol-kcna-000",
@@ -13967,35 +13967,35 @@
         },
         {
             "id": "achieve-p_idol-kcna-refine-001",
-            "name": "倉本 千奈のTOPSでセクションを{threshold}回突破"
+            "name": "쿠라모토 치나의 TOPS에서 섹션을 {threshold}회 돌파"
         },
         {
             "id": "achieve-p_idol-kcna-refine-002",
-            "name": "倉本 千奈のTOPSでPポイントを{threshold}使用"
+            "name": "쿠라모토 치나의 TOPS에서 P포인트를 {threshold} 사용"
         },
         {
             "id": "achieve-p_idol-kcna-refine-003",
-            "name": "倉本 千奈のTOPSでスキルカードを合計{threshold}獲得"
+            "name": "쿠라모토 치나의 TOPS에서 스킬 카드를 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-kcna-refine-004",
-            "name": "倉本 千奈のTOPSでスキルカードを{threshold}回使用"
+            "name": "쿠라모토 치나의 TOPS에서 스킬 카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-kcna-refine-005",
-            "name": "倉本 千奈のTOPSでPドリンクを{threshold}回使用"
+            "name": "쿠라모토 치나의 TOPS에서 P드링크를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-kcna-refine-006",
-            "name": "倉本 千奈のTOPSでPアイテムを合計{threshold}獲得"
+            "name": "쿠라모토 치나의 TOPS에서 P아이템을 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-kcna-refine-007",
-            "name": "倉本 千奈のTOPSでスキルカードを{threshold}回カスタマイズ"
+            "name": "쿠라모토 치나의 TOPS에서 스킬 카드를 {threshold}회 커스터마이징"
         },
         {
             "id": "achieve-p_idol-kcna-refine-008",
-            "name": "倉本 千奈のTOPSでレッスン・試験中に出現するミッションを{threshold}個達成"
+            "name": "쿠라모토 치나의 TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성"
         },
         {
             "id": "achieve-p_idol-kllj-000",
@@ -14151,35 +14151,35 @@
         },
         {
             "id": "achieve-p_idol-kllj-refine-001",
-            "name": "葛城 リーリヤのTOPSでセクションを{threshold}回突破"
+            "name": "카츠라기 릴리야의 TOPS에서 섹션을 {threshold}회 돌파"
         },
         {
             "id": "achieve-p_idol-kllj-refine-002",
-            "name": "葛城 リーリヤのTOPSでPポイントを{threshold}使用"
+            "name": "카츠라기 릴리야의 TOPS에서 P포인트를 {threshold} 사용"
         },
         {
             "id": "achieve-p_idol-kllj-refine-003",
-            "name": "葛城 リーリヤのTOPSでスキルカードを合計{threshold}獲得"
+            "name": "카츠라기 릴리야의 TOPS에서 스킬 카드를 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-kllj-refine-004",
-            "name": "葛城 リーリヤのTOPSでスキルカードを{threshold}回使用"
+            "name": "카츠라기 릴리야의 TOPS에서 스킬 카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-kllj-refine-005",
-            "name": "葛城 リーリヤのTOPSでPドリンクを{threshold}回使用"
+            "name": "카츠라기 릴리야의 TOPS에서 P드링크를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-kllj-refine-006",
-            "name": "葛城 リーリヤのTOPSでPアイテムを合計{threshold}獲得"
+            "name": "카츠라기 릴리야의 TOPS에서 P아이템을 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-kllj-refine-007",
-            "name": "葛城 リーリヤのTOPSでスキルカードを{threshold}回カスタマイズ"
+            "name": "카츠라기 릴리야의 TOPS에서 스킬 카드를 {threshold}회 커스터마이징"
         },
         {
             "id": "achieve-p_idol-kllj-refine-008",
-            "name": "葛城 リーリヤのTOPSでレッスン・試験中に出現するミッションを{threshold}個達成"
+            "name": "카츠라기 릴리야의 TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성"
         },
         {
             "id": "achieve-p_idol-shro-000",
@@ -14339,35 +14339,35 @@
         },
         {
             "id": "achieve-p_idol-shro-refine-001",
-            "name": "篠澤 広のTOPSでセクションを{threshold}回突破"
+            "name": "시노사와 히로의 TOPS에서 섹션을 {threshold}회 돌파"
         },
         {
             "id": "achieve-p_idol-shro-refine-002",
-            "name": "篠澤 広のTOPSでPポイントを{threshold}使用"
+            "name": "시노사와 히로의 TOPS에서 P포인트를 {threshold} 사용"
         },
         {
             "id": "achieve-p_idol-shro-refine-003",
-            "name": "篠澤 広のTOPSでスキルカードを合計{threshold}獲得"
+            "name": "시노사와 히로의 TOPS에서 스킬 카드를 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-shro-refine-004",
-            "name": "篠澤 広のTOPSでスキルカードを{threshold}回使用"
+            "name": "시노사와 히로의 TOPS에서 스킬 카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-shro-refine-005",
-            "name": "篠澤 広のTOPSでPドリンクを{threshold}回使用"
+            "name": "시노사와 히로의 TOPS에서 P드링크를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-shro-refine-006",
-            "name": "篠澤 広のTOPSでPアイテムを合計{threshold}獲得"
+            "name": "시노사와 히로의 TOPS에서 P아이템을 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-shro-refine-007",
-            "name": "篠澤 広のTOPSでスキルカードを{threshold}回カスタマイズ"
+            "name": "시노사와 히로의 TOPS에서 스킬 카드를 {threshold}회 커스터마이징"
         },
         {
             "id": "achieve-p_idol-shro-refine-008",
-            "name": "篠澤 広のTOPSでレッスン・試験中に出現するミッションを{threshold}個達成"
+            "name": "시노사와 히로의 TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성"
         },
         {
             "id": "achieve-p_idol-ssmk-000",
@@ -14523,35 +14523,35 @@
         },
         {
             "id": "achieve-p_idol-ssmk-refine-001",
-            "name": "紫雲 清夏のTOPSでセクションを{threshold}回突破"
+            "name": "시운 스미카의 TOPS에서 섹션을 {threshold}회 돌파"
         },
         {
             "id": "achieve-p_idol-ssmk-refine-002",
-            "name": "紫雲 清夏のTOPSでPポイントを{threshold}使用"
+            "name": "시운 스미카의 TOPS에서 P포인트를 {threshold} 사용"
         },
         {
             "id": "achieve-p_idol-ssmk-refine-003",
-            "name": "紫雲 清夏のTOPSでスキルカードを合計{threshold}獲得"
+            "name": "시운 스미카의 TOPS에서 스킬 카드를 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-ssmk-refine-004",
-            "name": "紫雲 清夏のTOPSでスキルカードを{threshold}回使用"
+            "name": "시운 스미카의 TOPS에서 스킬 카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-ssmk-refine-005",
-            "name": "紫雲 清夏のTOPSでPドリンクを{threshold}回使用"
+            "name": "시운 스미카의 TOPS에서 P드링크를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-ssmk-refine-006",
-            "name": "紫雲 清夏のTOPSでPアイテムを合計{threshold}獲得"
+            "name": "시운 스미카의 TOPS에서 P아이템을 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-ssmk-refine-007",
-            "name": "紫雲 清夏のTOPSでスキルカードを{threshold}回カスタマイズ"
+            "name": "시운 스미카의 TOPS에서 스킬 카드를 {threshold}회 커스터마이징"
         },
         {
             "id": "achieve-p_idol-ssmk-refine-008",
-            "name": "紫雲 清夏のTOPSでレッスン・試験中に出現するミッションを{threshold}個達成"
+            "name": "시운 스미카의 TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성"
         },
         {
             "id": "achieve-p_idol-ttmr-000",
@@ -14711,35 +14711,35 @@
         },
         {
             "id": "achieve-p_idol-ttmr-refine-001",
-            "name": "月村 手毬のTOPSでセクションを{threshold}回突破"
+            "name": "츠키무라 테마리의 TOPS에서 섹션을 {threshold}회 돌파"
         },
         {
             "id": "achieve-p_idol-ttmr-refine-002",
-            "name": "月村 手毬のTOPSでPポイントを{threshold}使用"
+            "name": "츠키무라 테마리의 TOPS에서 P포인트를 {threshold} 사용"
         },
         {
             "id": "achieve-p_idol-ttmr-refine-003",
-            "name": "月村 手毬のTOPSでスキルカードを合計{threshold}獲得"
+            "name": "츠키무라 테마리의 TOPS에서 스킬 카드를 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-ttmr-refine-004",
-            "name": "月村 手毬のTOPSでスキルカードを{threshold}回使用"
+            "name": "츠키무라 테마리의 TOPS에서 스킬 카드를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-ttmr-refine-005",
-            "name": "月村 手毬のTOPSでPドリンクを{threshold}回使用"
+            "name": "츠키무라 테마리의 TOPS에서 P드링크를 {threshold}회 사용"
         },
         {
             "id": "achieve-p_idol-ttmr-refine-006",
-            "name": "月村 手毬のTOPSでPアイテムを合計{threshold}獲得"
+            "name": "츠키무라 테마리의 TOPS에서 P아이템을 총 {threshold}개 획득"
         },
         {
             "id": "achieve-p_idol-ttmr-refine-007",
-            "name": "月村 手毬のTOPSでスキルカードを{threshold}回カスタマイズ"
+            "name": "츠키무라 테마리의 TOPS에서 스킬 카드를 {threshold}회 커스터마이징"
         },
         {
             "id": "achieve-p_idol-ttmr-refine-008",
-            "name": "月村 手毬のTOPSでレッスン・試験中に出現するミッションを{threshold}個達成"
+            "name": "츠키무라 테마리의 TOPS에서 레슨·시험 중 등장하는 미션을 {threshold}개 달성"
         },
         {
             "id": "achievement_char_hume-024",

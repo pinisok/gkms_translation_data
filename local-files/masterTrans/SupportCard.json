@@ -1607,10 +1607,10 @@
                     "produceCardCategory": "ProduceCardCategory_Unknown",
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
-                    "text": "/ 確率中"
+                    "text": " / 확률 중"
                 }
             ],
-            "name": "楽しく悩もう"
+            "name": "즐겁게 고민하자"
         },
         {
             "id": "s_card-3-0000",
@@ -3511,10 +3511,10 @@
                     "produceCardCategory": "ProduceCardCategory_Unknown",
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
-                    "text": "/ 確率大"
+                    "text": " / 확률 대"
                 }
             ],
-            "name": "いらっしゃい、りんちゃん"
+            "name": "어서 와, 린쨩"
         },
         {
             "id": "s_card-3-0122",

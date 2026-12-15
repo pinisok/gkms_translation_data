@@ -2287,11 +2287,11 @@
         },
         {
             "id": "cd_login_bonus_wednesday-26-1216",
-            "description": "学マ水曜日ログボ用（ガシャ）"
+            "description": "학마스 수요일 로그인 보너스용(가챠)"
         },
         {
             "id": "cd_login_bonus_wednesday-26-1223",
-            "description": "学マ水曜日ログボ用（ジュエル）"
+            "description": "학마스 수요일 로그인 보너스용(쥬얼)"
         },
         {
             "id": "cd_main-story-event-001_story-release",
@@ -6655,7 +6655,7 @@
         },
         {
             "id": "cd_time_26_1221-0000",
-            "description": "広誕生日"
+            "description": "히로 생일"
         },
         {
             "id": "cd_time_26_1224_0000",
@@ -6663,7 +6663,7 @@
         },
         {
             "id": "cd_time_26_1224_27_0101",
-            "description": "メリークリスマスログインボーナス"
+            "description": "메리 크리스마스 로그인 보너스"
         },
         {
             "id": "cd_time_26_1231_0000",
@@ -12715,7 +12715,7 @@
         },
         {
             "id": "cd-home_background-birthday-shro-2026",
-            "description": "広誕生日"
+            "description": "히로 생일"
         },
         {
             "id": "cd-home_background-birthday-ssmk-2026",
@@ -12735,11 +12735,11 @@
         },
         {
             "id": "cd-home_background-christmas-2026",
-            "description": "リリースから誕生日まで"
+            "description": "출시부터 생일까지"
         },
         {
             "id": "cd-home_background-christmas-2026-02",
-            "description": "誕生日以降"
+            "description": "생일 이후"
         },
         {
             "id": "cd-home_background-halloween-2026",
@@ -17195,7 +17195,7 @@
         },
         {
             "id": "cd-refine-refine_plan1-001-idol_view",
-            "description": "初星課題60達成で解放"
+            "description": "하츠보시 과제 60 달성으로 해금"
         },
         {
             "id": "cd-refine-refine_plan1-001-is_season_active",
@@ -19875,7 +19875,7 @@
         },
         {
             "id": "cd-startup_notification-tops-season-001-sense",
-            "description": "初星課題60達成で表示"
+            "description": "하츠보시 과제 60 달성으로 표시"
         },
         {
             "id": "cd-story_read_event-001-001",

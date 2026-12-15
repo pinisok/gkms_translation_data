@@ -86,8 +86,8 @@
         {
             "tutorialType": 400,
             "name": "TOPS",
-            "description": "「TOPS」機能解放",
-            "routeDescription": "コンテストのTOPSから確認できます"
+            "description": "「TOPS」기능 해제",
+            "routeDescription": "콘테스트의 TOPS에서 확인할 수 있습니다"
         }
     ]
 }

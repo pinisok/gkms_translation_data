@@ -15,11 +15,11 @@
         },
         {
             "eventType": "EventType_ProduceHighScore",
-            "name": "주오 쿠니오의 아이돌 강화의 달"
+            "name": "주오 쿠니오의 아이돌 강화월간"
         },
         {
             "eventType": "EventType_StoryCampaign",
-            "name": "커뮤니티 무료 개방 중"
+            "name": "커뮤 무료 해방 중"
         },
         {
             "eventType": "EventType_StoryEvent",
@@ -39,7 +39,7 @@
         },
         {
             "eventType": "EventType_GvgRaid",
-            "name": "지방행각"
+            "name": "지방 순회"
         },
         {
             "eventType": "EventType_DearnessBoost",

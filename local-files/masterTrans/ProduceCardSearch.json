@@ -218,7 +218,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ランダムな山札か捨札にある"
+                    "text": "덱이나 버린 패에 있는 무작위 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCardCategory",
@@ -228,7 +228,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ActiveSkillCard",
-                    "text": "アクティブスキルカード"
+                    "text": "액티브 스킬 카드 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -238,7 +238,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "2枚"
+                    "text": "2장"
                 }
             ]
         },
@@ -1108,7 +1108,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_096",
-                    "text": "表現力α"
+                    "text": "표현력α"
                 }
             ]
         },
@@ -1123,7 +1123,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_097",
-                    "text": "判断力α"
+                    "text": "판단력α"
                 }
             ]
         },
@@ -1138,7 +1138,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_098",
-                    "text": "応用力α"
+                    "text": "응용력α"
                 }
             ]
         },
@@ -1153,7 +1153,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 }
             ]
         },
@@ -1168,7 +1168,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-2_121",
-                    "text": "完成度α"
+                    "text": "완성도α"
                 }
             ]
         },
@@ -1183,7 +1183,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-2_122",
-                    "text": "習熟度α"
+                    "text": "숙련도α"
                 }
             ]
         },
@@ -1198,7 +1198,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-2_123",
-                    "text": "洗練度α"
+                    "text": "세련도α"
                 }
             ]
         },
@@ -1378,7 +1378,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "サポートカード固有スキルカード"
+                    "text": "서포트 카드 고유 스킬 카드"
                 }
             ]
         },
@@ -1623,7 +1623,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "山札か捨札にある"
+                    "text": "덱이나 버린 패에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1633,7 +1633,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 }
             ]
         },
@@ -1663,7 +1663,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "山札にある"
+                    "text": "덱에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1673,7 +1673,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 }
             ]
         },
@@ -1718,7 +1718,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "捨札にある"
+                    "text": "버린 패에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1728,7 +1728,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 }
             ]
         },
@@ -1853,7 +1853,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "手札にある"
+                    "text": "손 패에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -1863,7 +1863,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 }
             ]
         },
@@ -2113,7 +2113,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "除外にある"
+                    "text": "제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -2123,7 +2123,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 }
             ]
         },
@@ -2213,7 +2213,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "山札にある"
+                    "text": "덱에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCardCategory",
@@ -2223,7 +2223,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_MentalSkillCard",
-                    "text": "メンタルスキルカード"
+                    "text": "멘탈 스킬 카드"
                 }
             ]
         },
@@ -3258,7 +3258,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_096",
-                    "text": "表現力α"
+                    "text": "표현력α "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3268,7 +3268,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "2枚"
+                    "text": "2장"
                 }
             ]
         },
@@ -3283,7 +3283,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_097",
-                    "text": "判断力α"
+                    "text": "판단력α "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3293,7 +3293,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "2枚"
+                    "text": "2장"
                 }
             ]
         },
@@ -3308,7 +3308,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_098",
-                    "text": "応用力α"
+                    "text": "응용력α "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3318,7 +3318,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "2枚"
+                    "text": "2장"
                 }
             ]
         },
@@ -3333,7 +3333,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-2_121",
-                    "text": "完成度α"
+                    "text": "완성도α "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3343,7 +3343,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "2枚"
+                    "text": "2장"
                 }
             ]
         },
@@ -3358,7 +3358,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-2_122",
-                    "text": "習熟度α"
+                    "text": "숙련도α "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3368,7 +3368,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "2枚"
+                    "text": "2장"
                 }
             ]
         },
@@ -3383,7 +3383,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-2_123",
-                    "text": "洗練度α"
+                    "text": "세련도α "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -3393,7 +3393,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "2枚"
+                    "text": "2장"
                 }
             ]
         },
@@ -4773,7 +4773,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 }
             ]
         },
@@ -6048,7 +6048,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "手札にある"
+                    "text": "손 패에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCardCategory",
@@ -6058,7 +6058,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_TroubleSkillCard",
-                    "text": "トラブルカード"
+                    "text": "트러블 카드"
                 }
             ]
         },
@@ -6098,7 +6098,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_TroubleSkillCard",
-                    "text": "トラブルカード"
+                    "text": "트러블 카드"
                 }
             ]
         }

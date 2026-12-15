@@ -39,7 +39,7 @@
             "categoryType": "ExchangeItemCategoryType_All",
             "resourceType": "ResourceType_Unknown",
             "itemType": "ItemType_Unknown",
-            "name": "全て"
+            "name": "모두"
         },
         {
             "exchangeId": "exchange-refine_global-1",
@@ -47,7 +47,7 @@
             "categoryType": "ExchangeItemCategoryType_ResourceType",
             "resourceType": 27,
             "itemType": "ItemType_Unknown",
-            "name": "スキルカードスキン"
+            "name": "스킬 카드 스킨"
         },
         {
             "exchangeId": "exchange-refine_global-1",
@@ -55,7 +55,7 @@
             "categoryType": "ExchangeItemCategoryType_Other",
             "resourceType": "ResourceType_Unknown",
             "itemType": "ItemType_Unknown",
-            "name": "その他"
+            "name": "기타"
         },
         {
             "exchangeId": "exchange-support-piece-1",

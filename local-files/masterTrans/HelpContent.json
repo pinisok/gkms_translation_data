@@ -623,7 +623,7 @@
             "helpCategoryId": "help-lesson",
             "id": "lesson-cardstatusenchant",
             "order": 22,
-            "name": "成長"
+            "name": "성장"
         },
         {
             "helpCategoryId": "help-lesson",
@@ -635,7 +635,7 @@
             "helpCategoryId": "help-lesson",
             "id": "lesson-examstatusenchant",
             "order": 21,
-            "name": "持続効果"
+            "name": "지속 효과"
         },
         {
             "helpCategoryId": "help-lesson",
@@ -1457,67 +1457,67 @@
             "helpCategoryId": "help-refine",
             "id": "refine",
             "order": 1,
-            "name": "TOPSとは"
+            "name": "TOPS란"
         },
         {
             "helpCategoryId": "help-refine",
             "id": "refine-approach",
             "order": 5,
-            "name": "TOPSの進め方"
+            "name": "TOPS 진행 방법"
         },
         {
             "helpCategoryId": "help-refine",
             "id": "refine-details",
             "order": 2,
-            "name": "開催について"
+            "name": "개최 안내"
         },
         {
             "helpCategoryId": "help-refine",
             "id": "refine-exam",
             "order": 7,
-            "name": "試験（TOPS）"
+            "name": "시험(TOPS)"
         },
         {
             "helpCategoryId": "help-refine",
             "id": "refine-lesson",
             "order": 6,
-            "name": "レッスン（TOPS）"
+            "name": "레슨(TOPS)"
         },
         {
             "helpCategoryId": "help-refine",
             "id": "refine-main-memory",
             "order": 3,
-            "name": "メインメモリー編成"
+            "name": "메인 메모리 편성"
         },
         {
             "helpCategoryId": "help-refine",
             "id": "refine-mission",
             "order": 10,
-            "name": "TOPSミッション"
+            "name": "TOPS 미션"
         },
         {
             "helpCategoryId": "help-refine",
             "id": "refine-others",
             "order": 11,
-            "name": "その他"
+            "name": "기타"
         },
         {
             "helpCategoryId": "help-refine",
             "id": "refine-ranking-class",
             "order": 9,
-            "name": "等級とランキング"
+            "name": "등급과 랭킹"
         },
         {
             "helpCategoryId": "help-refine",
             "id": "refine-retry",
             "order": 8,
-            "name": "再挑戦について"
+            "name": "재도전 안내"
         },
         {
             "helpCategoryId": "help-refine",
             "id": "refine-sub-memory",
             "order": 4,
-            "name": "サブメモリー編成"
+            "name": "서브 메모리 편성"
         },
         {
             "helpCategoryId": "help-research-event",

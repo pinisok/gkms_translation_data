@@ -120857,7 +120857,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "pitem_02-2-139-0",
-                    "text": "じっくり材料調達"
+                    "text": "꼼꼼한 재료 조달"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -120867,7 +120867,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を獲得"
+                    "text": "을 획득"
                 }
             ]
         },
@@ -120882,7 +120882,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ボーカル上昇+"
+                    "text": "보컬 상승 +"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_DiffText",
@@ -129797,7 +129797,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "pitem_02-3-359-0",
-                    "text": "ぴったり手土産"
+                    "text": "딱 맞는 방문 선물"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -129807,7 +129807,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "を獲得"
+                    "text": "을 획득"
                 }
             ]
         },
@@ -129822,7 +129822,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ビジュアル上昇+"
+                    "text": "비주얼 상승 +"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_DiffText",
@@ -129847,7 +129847,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ランダムなスキルカードを"
+                    "text": "무작위 스킬 카드를 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceDescription",
@@ -129857,7 +129857,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardUpgrade",
-                    "text": "強化"
+                    "text": "강화"
                 }
             ]
         },
