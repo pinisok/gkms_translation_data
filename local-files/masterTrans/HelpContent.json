@@ -1463,25 +1463,25 @@
             "helpCategoryId": "help-refine",
             "id": "refine-approach",
             "order": 5,
-            "name": "TOPS 진행 방법"
+            "name": "TOP를 진행하는법"
         },
         {
             "helpCategoryId": "help-refine",
             "id": "refine-details",
             "order": 2,
-            "name": "개최 안내"
+            "name": "개최에 관하여"
         },
         {
             "helpCategoryId": "help-refine",
             "id": "refine-exam",
             "order": 7,
-            "name": "시험(TOPS)"
+            "name": "시험 (TOPS)"
         },
         {
             "helpCategoryId": "help-refine",
             "id": "refine-lesson",
             "order": 6,
-            "name": "레슨(TOPS)"
+            "name": "레슨 (TOPS)"
         },
         {
             "helpCategoryId": "help-refine",
@@ -1493,13 +1493,13 @@
             "helpCategoryId": "help-refine",
             "id": "refine-mission",
             "order": 10,
-            "name": "TOPS 미션"
+            "name": "TOP 미션"
         },
         {
             "helpCategoryId": "help-refine",
             "id": "refine-others",
             "order": 11,
-            "name": "기타"
+            "name": "그 외"
         },
         {
             "helpCategoryId": "help-refine",
@@ -1511,7 +1511,7 @@
             "helpCategoryId": "help-refine",
             "id": "refine-retry",
             "order": 8,
-            "name": "재도전 안내"
+            "name": "재도전에 관하여"
         },
         {
             "helpCategoryId": "help-refine",
@@ -1751,31 +1751,31 @@
             "helpCategoryId": "help-tower",
             "id": "memory-memory-tower",
             "order": 4,
-            "name": "아이돌의 길 메모리 편성"
+            "name": "아이돌로의 길 메모리 편성"
         },
         {
             "helpCategoryId": "help-tower",
             "id": "tower",
             "order": 1,
-            "name": "아이돌의 길"
+            "name": "아이돌로의 길"
         },
         {
             "helpCategoryId": "help-tower",
             "id": "tower-achivement",
             "order": 5,
-            "name": "아이돌의 길 업적"
+            "name": "아이돌로의 길 업적"
         },
         {
             "helpCategoryId": "help-tower",
             "id": "tower-ranking",
             "order": 6,
-            "name": "아이돌의 길 랭킹"
+            "name": "아이돌로의 길 랭킹"
         },
         {
             "helpCategoryId": "help-tower",
             "id": "tower-rule",
             "order": 2,
-            "name": "아이돌의 길 규칙"
+            "name": "아이돌로의 길 규칙"
         },
         {
             "helpCategoryId": "help-trail",
