@@ -61678,7 +61678,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、除外にある"
+                    "text": "턴 종료 시, 제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -61690,7 +61690,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -61702,7 +61702,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>3枚以上</nobr>の場合、"
+                    "text": "가 <nobr>3장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -61795,7 +61795,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、除外にある"
+                    "text": "턴 종료 시, 제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -61807,7 +61807,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -61819,7 +61819,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>7枚以上</nobr>の場合、"
+                    "text": "가 <nobr>7장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -61912,7 +61912,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、除外にある"
+                    "text": "턴 종료 시, 제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -61924,7 +61924,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -61936,7 +61936,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10枚以上</nobr>の場合、"
+                    "text": "가 <nobr>10장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -62029,7 +62029,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、除外にある"
+                    "text": "턴 종료 시, 제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -62041,7 +62041,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62053,7 +62053,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>15枚以上</nobr>の場合、"
+                    "text": "가 <nobr>15장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -62146,7 +62146,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、除外にある"
+                    "text": "턴 종료 시, 제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -62158,7 +62158,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62170,7 +62170,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>7枚以上</nobr>の場合、"
+                    "text": "가 <nobr>7장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
@@ -62263,7 +62263,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "ターン終了時、除外にある"
+                    "text": "턴 종료 시, 제외에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -62275,7 +62275,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "p_card-01-ref-1_099",
-                    "text": "適応力α"
+                    "text": "적응력α"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -62287,7 +62287,7 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "produceStepBusinessType": "ProduceStepBusinessType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10枚以上</nobr>の場合、"
+                    "text": "가 <nobr>10장 이상</nobr>일 때, "
                 }
             ],
             "playProduceDescriptions": [
