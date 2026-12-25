@@ -291,7 +291,7 @@
         },
         {
             "id": "refine.schedule.step.setup.description",
-            "description": "P포인트를 사용해 스킬 카드 강화·삭제·체인지·커스터마이즈, P드링크 교환, 체력 회복 및 최대치 증가를 할 수 있습니다."
+            "description": "P포인트를 사용하여, 스킬 카드의 강화・삭제・체인지・커스터마이즈, P드링크의 교환, 체력의 회복이나 최대치 증가를 할 수 있습니다."
         },
         {
             "id": "research_event.target_idol_sheet.description",

@@ -485,7 +485,7 @@
             "characterId": "hrnm",
             "type": "CharacterDetailType_SpecialSkill",
             "order": 12,
-            "content": "요리, 바느질·수공예"
+            "content": "요리, 바느질・수공예"
         },
         {
             "characterId": "hrnm",
