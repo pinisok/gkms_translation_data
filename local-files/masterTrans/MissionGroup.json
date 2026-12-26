@@ -1130,6 +1130,10 @@
             "name": "스토리 이벤트 미션 014"
         },
         {
+            "id": "mission-group-story-event-032",
+            "name": "스토리 이벤트 미션 015"
+        },
+        {
             "id": "mission-group-tour-event-001",
             "name": "투어 이벤트 미션 001"
         },
@@ -1216,6 +1220,10 @@
         {
             "id": "panel_mission-event-012-group_2",
             "name": "패널 미션 그룹 2"
+        },
+        {
+            "id": "panel_mission-event-014-group_1",
+            "name": "패널 미션 그룹 1"
         },
         {
             "id": "panel_mission-event-niv-group_1",

@@ -3072,6 +3072,21 @@
             "text": "얼른 먹어 봐요.\n차를 우려 올게요."
         },
         {
+            "supportCardId": "s_card-3-0119",
+            "number": 1,
+            "text": "起きないと三つ編みで遊んじゃうぞ～？\nびよ～ん。"
+        },
+        {
+            "supportCardId": "s_card-3-0119",
+            "number": 2,
+            "text": "も、もうやめたほうが……"
+        },
+        {
+            "supportCardId": "s_card-3-0119",
+            "number": 3,
+            "text": "ん゛ん゛～～～……ん゛ぁっ！？\n……ってぇ、なにしてんだぁ～～っ！！"
+        },
+        {
             "supportCardId": "s_card-3-0122",
             "number": 1,
             "text": "보세요, 카나에. 하츠보시 학원 입학식 때,\n저, 무척 긴장하고 있네요."
@@ -3085,6 +3100,21 @@
             "supportCardId": "s_card-3-0122",
             "number": 3,
             "text": "후후, 카나에 덕분이기도 해요."
+        },
+        {
+            "supportCardId": "s_card-3-0137",
+            "number": 1,
+            "text": "バレるとマズい。\n見られないように気をつけろ。"
+        },
+        {
+            "supportCardId": "s_card-3-0137",
+            "number": 2,
+            "text": "初星学園の発展のための、\n極秘ミッションというわけですね。"
+        },
+        {
+            "supportCardId": "s_card-3-0137",
+            "number": 3,
+            "text": "この最高難易度ミッションを\nなんとか成し遂げるぞ。"
         }
     ]
 }

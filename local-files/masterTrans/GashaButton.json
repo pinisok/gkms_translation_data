@@ -55,6 +55,18 @@
             "description": "유료 10회 가챠"
         },
         {
+            "id": "gasha_button_01120-select-pickup-001",
+            "order": 1,
+            "name": "유료 10회 가챠",
+            "description": "유료 10회 가챠"
+        },
+        {
+            "id": "gasha_button_01120-ssr-50-001",
+            "order": 1,
+            "name": "1회 뽑기",
+            "description": "유료 1회 가챠"
+        },
+        {
             "id": "gasha_button_animate-ssr-00630",
             "order": 1,
             "name": "유료 10회 가챠",
@@ -439,6 +451,12 @@
             "description": "티켓으로 뽑기"
         },
         {
+            "id": "gasha_button-01120-wednesday-001-ticket-01",
+            "order": 1,
+            "name": "티켓으로 뽑기",
+            "description": "티켓으로 뽑기"
+        },
+        {
             "id": "gasha_button-640-fes",
             "order": 1,
             "name": "5회 가챠",
@@ -452,6 +470,12 @@
         },
         {
             "id": "gasha_button-continuous-002",
+            "order": 2,
+            "name": "아이템으로 뽑기",
+            "description": "무제한 가챠"
+        },
+        {
+            "id": "gasha_button-continuous-003",
             "order": 2,
             "name": "아이템으로 뽑기",
             "description": "무제한 가챠"
@@ -721,6 +745,12 @@
             "description": "SSR 서포트 확정 1연차"
         },
         {
+            "id": "gasha_ticket_ssr_button-13",
+            "order": 1,
+            "name": "새해 기념 SSR 확정 가챠 티켓으로 뽑기",
+            "description": "SSR 확정 1연차"
+        },
+        {
             "id": "gasha_ticket_ssr_button-5",
             "order": 1,
             "name": "1.5th 주년 기념 SSR 확정 가챠 티켓으로 뽑기",
@@ -751,10 +781,22 @@
             "description": "10회 가챠"
         },
         {
+            "id": "gasha-ticket-ssr-idol-livetour_button-01",
+            "order": 1,
+            "name": "라이브 투어 한정 SSR P아이돌 확정 가챠 티켓으로 뽑기",
+            "description": "라이브 투어 한정 SSR 아이돌 확정 1연"
+        },
+        {
             "id": "gasha-ticket-ssr-idol-seasons_button-01",
             "order": 1,
             "name": "시즌 한정 SSR P아이돌 확정 가챠 티켓으로 뽑기",
             "description": "시즌 한정 SSR P아이돌 확정 1연"
+        },
+        {
+            "id": "gasha-ticket-ssr-support-livetour_button-01",
+            "order": 1,
+            "name": "라이브 투어 한정 SSR 서포트 카드 확정 가챠 티켓으로 뽑기",
+            "description": "라이브 투어 한정 SSR 서포트 카드 확정 1연"
         },
         {
             "id": "gasha-ticket-ssr-support-seasons_button-01",

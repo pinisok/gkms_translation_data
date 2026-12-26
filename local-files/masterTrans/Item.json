@@ -18,6 +18,12 @@
             "acquisitionRouteDescription": ""
         },
         {
+            "id": "item_gacha-coin-continuous-003",
+            "name": "TVCM 방영 기념 무제한 가챠 코인",
+            "description": "TVCM 방영 기념 무제한 가챠에서 사용하는 코인",
+            "acquisitionRouteDescription": "TVCM 방영 기념 로그인 보너스, TVCM 방영 기념 코인 가챠 등"
+        },
+        {
             "id": "item-coin-box-gasha-event-001",
             "name": "고마워",
             "description": "이벤트 가챠에서 사용하는 아이템",
@@ -450,6 +456,12 @@
             "acquisitionRouteDescription": "프로듀스 등"
         },
         {
+            "id": "item-gacha-coin-tvcm-001",
+            "name": "TVCM 방영 기념 코인",
+            "description": "TVCM 방영 기념 코인 가챠에서 사용하는 아이템",
+            "acquisitionRouteDescription": "프로듀스 등"
+        },
+        {
             "id": "item-gacha-selection-ticket-007-stepup-skin",
             "name": "스킬 카드 스킨 포함 SSR P아이돌 확정 가챠 티켓 교환권",
             "description": "티켓 교환소에서 스킬 카드 스킨 포함 프로듀스 아이돌 확정 가챠 티켓으로 교환할 수 있는 교환권",
@@ -490,6 +502,12 @@
             "name": "Story of Re; IRIS 방영 기념 교환권",
             "description": "20장 모으면 아이템 교환소에서 프로듀스 아이돌이나 서포트 카드를 교환할 수 있는 티켓",
             "acquisitionRouteDescription": "Story of Re; IRIS 방영기념 SSR 1.5배 셀렉트픽 업가샤"
+        },
+        {
+            "id": "item-gasha_200limit-exchange-03",
+            "name": "신년 기념 교환권",
+            "description": "20장 모으면 아이템 교환소에서 프로듀스 아이돌이나 서포트 카드를 교환할 수 있는 티켓",
+            "acquisitionRouteDescription": "신년 기념! SSR 1.5배! 유닛 한정 셀렉트 픽업 가챠"
         },
         {
             "id": "item-gasha-ticket-ssr-fix-seasons-2511-001",
@@ -612,6 +630,12 @@
             "acquisitionRouteDescription": ""
         },
         {
+            "id": "item-gashaticket-new-wednesday-26-1230-1",
+            "name": "학원마스 수요일 가챠 티켓",
+            "description": "학원마스 수요일 가챠에서 사용하는 티켓",
+            "acquisitionRouteDescription": ""
+        },
+        {
             "id": "item-gashaticket-ssr-fix_1",
             "name": "SSR 확정 가챠 티켓",
             "description": "SSR 확정 티켓 가챠에서 사용하는 티켓",
@@ -627,6 +651,12 @@
             "id": "item-gashaticket-ssr-fix_10-hoten",
             "name": "SSR 10연 가챠 티켓",
             "description": "입학 기념 48시간 한정 SSR 확정 10연 가챠에서 사용하는 티켓",
+            "acquisitionRouteDescription": ""
+        },
+        {
+            "id": "item-gashaticket-ssr-fix_13",
+            "name": "신년 기념 SSR 확정 가챠 티켓",
+            "description": "신년 기념 SSR 확정 티켓 가챠에서 사용하는 티켓",
             "acquisitionRouteDescription": ""
         },
         {
@@ -678,6 +708,12 @@
             "acquisitionRouteDescription": ""
         },
         {
+            "id": "item-gashaticket-ssr-idol-livetour-fix_1",
+            "name": "라이브 투어 한정 SSR P 아이돌 확정 가챠 티켓",
+            "description": "라이브 투어 한정 SSR P 아이돌 확정 티켓 가챠에서 사용하는 티켓",
+            "acquisitionRouteDescription": ""
+        },
+        {
             "id": "item-gashaticket-ssr-idol-season-fix_4",
             "name": "시즌 한정 SSR P 아이돌 확정 가챠 티켓",
             "description": "시즌 한정 SSR P 아이돌 확정 티켓 가챠에서 사용하는 티켓",
@@ -693,6 +729,12 @@
             "id": "item-gashaticket-ssr-support-fix-nia-1",
             "name": "N.I.A 챌린지 SSR 서포트 카드 확정 가챠 티켓",
             "description": "N.I.A 챌린지 SSR 서포트 카드 확정 가챠에 사용하는 티켓",
+            "acquisitionRouteDescription": ""
+        },
+        {
+            "id": "item-gashaticket-ssr-support-livetour-fix_1",
+            "name": "라이브 투어 한정 SSR 서포트 카드 확정 가챠 티켓",
+            "description": "라이브 투어 한정 SSR 서포트 카드 확정 티켓 가챠에서 사용하는 티켓",
             "acquisitionRouteDescription": ""
         },
         {
@@ -1140,6 +1182,12 @@
             "acquisitionRouteDescription": "프로듀스 등"
         },
         {
+            "id": "item-medal-story-event-032",
+            "name": "초대 행운 추첨권",
+            "description": "이벤트 교환소에서 다양한 보상과 교환할 수 있는 아이템",
+            "acquisitionRouteDescription": "프로듀스 등"
+        },
+        {
             "id": "item-medal-tour-event-001",
             "name": "오사카 투어 메달",
             "description": "이벤트 교환소에서 다양한 보상과 교환할 수 있는 아이템",
@@ -1376,6 +1424,12 @@
         {
             "id": "item-piece-idol_fktn-3-016",
             "name": "[전력을 다해 가자!]후지타 코토네의 조각",
+            "description": "프로듀스 아이돌의 재능 개화나 해방에 사용하는 아이템",
+            "acquisitionRouteDescription": "가챠 등"
+        },
+        {
+            "id": "item-piece-idol_fktn-3-018",
+            "name": "[가라쿠타 로드] 후지타 코토네의 피스",
             "description": "프로듀스 아이돌의 재능 개화나 해방에 사용하는 아이템",
             "acquisitionRouteDescription": "가챠 등"
         },
@@ -1712,6 +1766,12 @@
         {
             "id": "item-piece-idol_hume-3-018",
             "name": "[GO MY WAY!!] 하나미 우메의 피스",
+            "description": "프로듀스 아이돌의 재능 개화나 해방에 사용하는 아이템",
+            "acquisitionRouteDescription": "가챠 등"
+        },
+        {
+            "id": "item-piece-idol_hume-3-020",
+            "name": "[가라쿠타 로드] 하나미 우메의 피스",
             "description": "프로듀스 아이돌의 재능 개화나 해방에 사용하는 아이템",
             "acquisitionRouteDescription": "가챠 등"
         },

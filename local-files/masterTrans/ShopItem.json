@@ -22,6 +22,10 @@
             "name": "최강의 스마일 스커트(아리무라 마오)"
         },
         {
+            "id": "shop_costume_amao-cstm-0196",
+            "name": "포근포근 룸웨어 (아리무라 마오)"
+        },
+        {
             "id": "shop_costume_amao-othr-0002-resale",
             "name": "온천용 수영복(아리무라 마오)"
         },
@@ -40,6 +44,10 @@
         {
             "id": "shop_costume_atbm-cstm-0111",
             "name": "세일러 수영복(아마야 츠바메)"
+        },
+        {
+            "id": "shop_costume_atbm-cstm-0196",
+            "name": "포근포근 룸웨어 (아마야 츠바메)"
         },
         {
             "id": "shop_costume_atbm-othr-0002",
@@ -184,6 +192,10 @@
         {
             "id": "shop_costume_costume_head_hmsz-hair-0008",
             "name": "개 귀(하타야 미스즈)"
+        },
+        {
+            "id": "shop_costume_costume_head_hmsz-hair-0009",
+            "name": "큼직한 리본 (하타야 미스즈)"
         },
         {
             "id": "shop_costume_costume_head_hrnm-hair-0001",
@@ -342,6 +354,10 @@
             "name": "강아지 귀(카츠라기 릴리야)"
         },
         {
+            "id": "shop_costume_costume_head_kllj-hair-0009",
+            "name": "큼직한 리본 (카츠라기 릴리야)"
+        },
+        {
             "id": "shop_costume_costume_head_nasr-hair-0004",
             "name": "고양이귀(네오 아사리)"
         },
@@ -406,6 +422,10 @@
             "name": "강아지 귀(시운 스미카)"
         },
         {
+            "id": "shop_costume_costume_head_ssmk-hair-0009",
+            "name": "큼직한 리본 (시운 스미카)"
+        },
+        {
             "id": "shop_costume_costume_head_ttmr-hair-0001",
             "name": "수국 꽃 머리 장식 (츠키무라 테마리)"
         },
@@ -450,6 +470,10 @@
             "name": "전력 응원(후지타 코토네)"
         },
         {
+            "id": "shop_costume_fktn-cstm-0196",
+            "name": "포근포근 룸웨어 (후지타 코토네)"
+        },
+        {
             "id": "shop_costume_fktn-othr-0002-resale",
             "name": "온천용 수영복(후지타 코토네)"
         },
@@ -470,6 +494,10 @@
             "name": "세일러 수영복(히와타리 카나에)"
         },
         {
+            "id": "shop_costume_hkne-cstm-0196",
+            "name": "포근포근 룸웨어 (히와타리 카나에)"
+        },
+        {
             "id": "shop_costume_hkne-othr-0002",
             "name": "온천용 수영복(히와타리 카나에)"
         },
@@ -484,6 +512,10 @@
         {
             "id": "shop_costume_hmsz-cstm-0111",
             "name": "세일러 수영복 (하타야 미스즈)"
+        },
+        {
+            "id": "shop_costume_hmsz-cstm-0196",
+            "name": "포근포근 룸웨어 (하타야 미스즈)"
         },
         {
             "id": "shop_costume_hmsz-othr-0002",
@@ -518,6 +550,10 @@
             "name": "세일러 수영복 (히메사키 리나미)"
         },
         {
+            "id": "shop_costume_hrnm-cstm-0196",
+            "name": "포근포근 룸웨어 (히메사키 리나미)"
+        },
+        {
             "id": "shop_costume_hrnm-trng-0002",
             "name": "하츠보시 학원 체육복 (히메사키 리나미)"
         },
@@ -536,6 +572,10 @@
         {
             "id": "shop_costume_hski-cstm-0111",
             "name": "세일러 수영복 (하나미 사키)"
+        },
+        {
+            "id": "shop_costume_hski-cstm-0196",
+            "name": "포근포근 룸웨어 (하나미 사키)"
         },
         {
             "id": "shop_costume_hski-othr-0002-resale",
@@ -566,6 +606,10 @@
             "name": "세일러 수영복 (하나미 우메)"
         },
         {
+            "id": "shop_costume_hume-cstm-0196",
+            "name": "포근포근 룸웨어 (하나미 우메)"
+        },
+        {
             "id": "shop_costume_hume-trng-0002",
             "name": "하츠보시 학원 체육복 (하나미 우메)"
         },
@@ -588,6 +632,10 @@
         {
             "id": "shop_costume_jsna-cstm-0111",
             "name": "세일러 수영복 (주오 세나)"
+        },
+        {
+            "id": "shop_costume_jsna-cstm-0196",
+            "name": "포근포근 룸웨어 (주오 세나)"
         },
         {
             "id": "shop_costume_jsna-othr-0002",
@@ -622,6 +670,10 @@
             "name": "외침을 전하는 슈트(쿠라모토 치나)"
         },
         {
+            "id": "shop_costume_kcna-cstm-0196",
+            "name": "포근포근 룸웨어 (쿠라모토 치나)"
+        },
+        {
             "id": "shop_costume_kcna-trng-0002",
             "name": "하츠보시 학원 체육복 (쿠라모토 치나)"
         },
@@ -648,6 +700,10 @@
         {
             "id": "shop_costume_kllj-cstm-0118",
             "name": "외침을 전하는 슈트(카츠라기 릴리야)"
+        },
+        {
+            "id": "shop_costume_kllj-cstm-0196",
+            "name": "포근포근 룸웨어 (카츠라기 릴리야)"
         },
         {
             "id": "shop_costume_kllj-othr-0002-resale",
@@ -702,6 +758,10 @@
             "name": "최강의 스마일 스커트(시노사와 히로)"
         },
         {
+            "id": "shop_costume_shro-cstm-0196",
+            "name": "포근포근 룸웨어 (시노사와 히로)"
+        },
+        {
             "id": "shop_costume_shro-othr-0002-resale",
             "name": "온천용 수영복(시노사와 히로)"
         },
@@ -730,6 +790,10 @@
             "name": "세일러 수영복 (시운 스미카)"
         },
         {
+            "id": "shop_costume_ssmk-cstm-0196",
+            "name": "포근포근 룸웨어 (시운 스미카)"
+        },
+        {
             "id": "shop_costume_ssmk-othr-0002-resale",
             "name": "온천용 수영복 (시운 스미카)"
         },
@@ -756,6 +820,10 @@
         {
             "id": "shop_costume_ttmr-cstm-0125",
             "name": "전력 응원(츠키무라 테마리)"
+        },
+        {
+            "id": "shop_costume_ttmr-cstm-0196",
+            "name": "포근포근 룸웨어 (츠키무라 테마리)"
         },
         {
             "id": "shop_costume_ttmr-othr-0002-resale",
@@ -890,6 +958,14 @@
             "name": "【2회 한정 특가!】쥬얼 6,000개"
         },
         {
+            "id": "shop_jewel_item-0043",
+            "name": "【TVCM 방영 기념 1회 한정 특가!】쥬얼 12,300개"
+        },
+        {
+            "id": "shop_jewel_item-0044",
+            "name": "【TVCM 방영 기념 1회 한정 특가!】쥬얼 6,000개"
+        },
+        {
             "id": "shop_jewel_item-0045",
             "name": "【1회 한정 특가!】주얼 12,300개"
         },
@@ -1022,6 +1098,14 @@
             "name": "2.5th 애니버서리 전야제 팩"
         },
         {
+            "id": "shop_pack_item-0078",
+            "name": "TVCM 방영 기념 육성 실속 팩 A"
+        },
+        {
+            "id": "shop_pack_item-0079",
+            "name": "TVCM 방영 기념 육성 실속 팩 B"
+        },
+        {
             "id": "shop_pack_item-100dl",
             "name": "[100만 DL 기념] 육성 팩 (6/28까지)"
         },
@@ -1098,12 +1182,20 @@
             "name": "복주머니 팩 2026 은"
         },
         {
+            "id": "shop_pack_item-newyear_2500_03",
+            "name": "복주머니 팩 2027 은"
+        },
+        {
             "id": "shop_pack_item-newyear_5000_01",
             "name": "복주머니 팩2025금"
         },
         {
             "id": "shop_pack_item-newyear_5000_02",
             "name": "복주머니 팩 2026 금"
+        },
+        {
+            "id": "shop_pack_item-newyear_5000_03",
+            "name": "복주머니 팩 2027 금"
         },
         {
             "id": "shop_pack_item-onsen-costume-amao",
@@ -1272,6 +1364,10 @@
         {
             "id": "shop_pass_item-0032",
             "name": "프리미엄 미션 패스 2026년 12월"
+        },
+        {
+            "id": "shop_pass_item-0033",
+            "name": "프리미엄 미션 패스 2027년 1월"
         }
     ]
 }

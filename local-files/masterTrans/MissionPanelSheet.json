@@ -287,6 +287,11 @@
             "name": "2번째"
         },
         {
+            "missionPanelSheetGroupId": "panel_mission-event-014",
+            "number": 1,
+            "name": "1번째"
+        },
+        {
             "missionPanelSheetGroupId": "panel_mission-event-niv",
             "number": 1,
             "name": "1번째"

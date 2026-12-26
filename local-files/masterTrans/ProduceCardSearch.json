@@ -2103,6 +2103,31 @@
             ]
         },
         {
+            "id": "p_card_search-lost-p_card-01-ido-3_340",
+            "produceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_PlainText",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "targetId": "",
+                    "text": "제외에 있는 "
+                },
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "targetId": "p_card-01-ido-3_340",
+                    "text": "여러분을 사로잡을게요 (키)"
+                }
+            ]
+        },
+        {
             "id": "p_card_search-lost-p_card-01-ref-1_099",
             "produceDescriptions": [
                 {
@@ -3098,6 +3123,21 @@
             ]
         },
         {
+            "id": "p_card_search-playing-p_card-01-ido-3_340",
+            "produceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "targetId": "p_card-01-ido-3_340",
+                    "text": "여러분을 사로잡을게요 (키)"
+                }
+            ]
+        },
+        {
             "id": "p_card_search-playing-p_card-01-men-2_034",
             "produceDescriptions": [
                 {
@@ -3124,6 +3164,21 @@
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-02-act-1_028",
                     "text": "느긋하게 수다"
+                }
+            ]
+        },
+        {
+            "id": "p_card_search-playing-p_card-02-ido-3_212",
+            "produceDescriptions": [
+                {
+                    "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
+                    "examDescriptionType": "ExamDescriptionType_Unknown",
+                    "examEffectType": "ProduceExamEffectType_Unknown",
+                    "produceCardCategory": "ProduceCardCategory_Unknown",
+                    "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
+                    "produceStepType": "ProduceStepType_Unknown",
+                    "targetId": "p_card-02-ido-3_212",
+                    "text": "전해져라~~~!"
                 }
             ]
         },

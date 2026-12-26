@@ -121,6 +121,11 @@
             "description": "1회 뽑기"
         },
         {
+            "id": "coin_gasha_button-tvcm-001",
+            "name": "1회 뽑기",
+            "description": "1회 뽑기"
+        },
+        {
             "id": "highscorerush-event-001_box_01_button",
             "name": "뽑기",
             "description": "뽑기"

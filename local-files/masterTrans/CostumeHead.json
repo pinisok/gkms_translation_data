@@ -426,6 +426,16 @@
             "description": "【전력을 다해 가자!】후지타 코토네의 재능 개화 4단계 달성"
         },
         {
+            "id": "costume_head_fktn-cstm-0136",
+            "name": "가라쿠타로드",
+            "description": "【가라쿠타로드】후지타 코토네 입수"
+        },
+        {
+            "id": "costume_head_fktn-cstm-0137",
+            "name": "가라쿠타로드",
+            "description": "【가라쿠타로드】후지타 코토네의 재능 개화 4단계 달성"
+        },
+        {
             "id": "costume_head_fktn-cstm-0138",
             "name": "GO MY WAY!!",
             "description": "【GO MY WAY!!】후지타 코토네 입수"
@@ -753,7 +763,7 @@
         {
             "id": "costume_head_hmsz-hair-0009",
             "name": "큼직한 리본",
-            "description": "프리미엄 미션 패스 2026년 1월에서 획득 가능"
+            "description": "프리미엄 미션 패스 2026년 1월에서 획득 가능 등"
         },
         {
             "id": "costume_head_hmsz-hair-0021",
@@ -774,6 +784,11 @@
             "id": "costume_head_hmsz-hair-0038",
             "name": "잠행용 안경",
             "description": "프리미엄 미션 패스 2026년 9월에서 획득"
+        },
+        {
+            "id": "costume_head_hmsz-hair-0039",
+            "name": "쫑긋 리본",
+            "description": "프리미엄 미션 패스 2027년 1월에서 획득 가능"
         },
         {
             "id": "costume_head_hmsz-schl-0000",
@@ -1219,6 +1234,16 @@
             "id": "costume_head_hume-cstm-0127",
             "name": "ENDLESS DANCE",
             "description": "【ENDLESS DANCE】하나미 우메의 재능 개화 4단계 달성"
+        },
+        {
+            "id": "costume_head_hume-cstm-0136",
+            "name": "가라쿠타로드",
+            "description": "【가라쿠타로드】하나미 우메 입수"
+        },
+        {
+            "id": "costume_head_hume-cstm-0137",
+            "name": "가라쿠타로드",
+            "description": "【가라쿠타로드】하나미 우메의 재능 개화 4단계 달성"
         },
         {
             "id": "costume_head_hume-cstm-0138",
@@ -1778,7 +1803,7 @@
         {
             "id": "costume_head_kllj-hair-0009",
             "name": "큼직한 리본",
-            "description": "프리미엄 미션 패스 2026년 1월에서 획득 가능"
+            "description": "프리미엄 미션 패스 2026년 1월에서 획득 가능 등"
         },
         {
             "id": "costume_head_kllj-hair-0018",
@@ -1804,6 +1829,11 @@
             "id": "costume_head_kllj-hair-0038",
             "name": "잠행용 안경",
             "description": "프리미엄 미션 패스 2026년 9월에서 획득"
+        },
+        {
+            "id": "costume_head_kllj-hair-0039",
+            "name": "쫑긋 리본",
+            "description": "프리미엄 미션 패스 2027년 1월에서 획득 가능"
         },
         {
             "id": "costume_head_kllj-schl-0000",
@@ -2103,7 +2133,7 @@
         {
             "id": "costume_head_ssmk-hair-0009",
             "name": "큼직한 리본",
-            "description": "프리미엄 미션 패스 2026년 1월에서 획득 가능"
+            "description": "프리미엄 미션 패스 2026년 1월에서 획득 가능 등"
         },
         {
             "id": "costume_head_ssmk-hair-0010",
@@ -2124,6 +2154,11 @@
             "id": "costume_head_ssmk-hair-0038",
             "name": "잠행용 안경",
             "description": "프리미엄 미션 패스 2026년 9월에서 획득"
+        },
+        {
+            "id": "costume_head_ssmk-hair-0039",
+            "name": "쫑긋 리본",
+            "description": "프리미엄 미션 패스 2027년 1월에서 획득 가능"
         },
         {
             "id": "costume_head_ssmk-schl-0000",

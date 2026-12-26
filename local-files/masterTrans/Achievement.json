@@ -726,6 +726,36 @@
             "description": "【전력을 다해 가자!】후지타 코토네의 특훈 단계 {threshold} 달성"
         },
         {
+            "id": "achieve-i_card-fktn-3-018-01",
+            "name": "꿈만 같은 현실",
+            "description": "【가라쿠타로드】후지타 코토네의 프로듀스로 최종시험에 합격"
+        },
+        {
+            "id": "achieve-i_card-fktn-3-018-02",
+            "name": "가라쿠타로드",
+            "description": "【가라쿠타로드】후지타 코토네의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-fktn-3-018-03",
+            "name": "두 배로 갚아 드릴 테니까요",
+            "description": "【가라쿠타로드】후지타 코토네의 프로듀스로 평가 A+ 이상을 {threshold}회 획득"
+        },
+        {
+            "id": "achieve-i_card-fktn-3-018-04",
+            "name": "가라쿠타로드 +",
+            "description": "【가라쿠타로드】후지타 코토네의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-fktn-3-018-05",
+            "name": "가라쿠타로드 ++",
+            "description": "【가라쿠타로드】후지타 코토네의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-fktn-3-018-06",
+            "name": "가라쿠타로드 +++",
+            "description": "【가라쿠타로드】후지타 코토네의 특훈 단계 {threshold} 달성"
+        },
+        {
             "id": "achieve-i_card-fktn-3-019-01",
             "name": "기죽어 있을 수 없잖아!",
             "description": "【GO MY WAY!!】후지타 코토네의 프로듀스로 최종 시험에 합격"
@@ -2074,6 +2104,36 @@
             "id": "achieve-i_card-hume-3-018-06",
             "name": "GO MY WAY!! +++",
             "description": "【GO MY WAY!!】하나미 우메의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-hume-3-020-01",
+            "name": "이뤄 낸 꿈은, 지금도",
+            "description": "【가라쿠타로드】하나미 우메의 프로듀스로 최종시험에 합격"
+        },
+        {
+            "id": "achieve-i_card-hume-3-020-02",
+            "name": "가라쿠타로드",
+            "description": "【가라쿠타로드】하나미 우메의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-hume-3-020-03",
+            "name": "꼭 저한테 푹 빠지게 할게요!",
+            "description": "【가라쿠타로드】하나미 우메의 프로듀스로 평가 A+ 이상을 {threshold}회 획득"
+        },
+        {
+            "id": "achieve-i_card-hume-3-020-04",
+            "name": "가라쿠타로드 +",
+            "description": "【가라쿠타로드】하나미 우메의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-hume-3-020-05",
+            "name": "가라쿠타로드 ++",
+            "description": "【가라쿠타로드】하나미 우메의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-hume-3-020-06",
+            "name": "가라쿠타로드 +++",
+            "description": "【가라쿠타로드】하나미 우메의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-hume-3-022-01",

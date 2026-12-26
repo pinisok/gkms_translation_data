@@ -170,6 +170,12 @@
             "content": "서예, 역사(일본사), 독서"
         },
         {
+            "characterId": "atbm",
+            "type": "CharacterDetailType_Introduction",
+            "order": 15,
+            "content": "하츠보시 학원의 학생회 부회장이자 학원 No.2의 실력자.\n자존심이 강하고 자신에게도 남에게도 엄격하지만, 주변 사람들을 잘 챙긴다.\n「샛별」 주오 세나의 라이벌을 자처한다."
+        },
+        {
             "characterId": "fktn",
             "type": "CharacterDetailType_Grade",
             "order": 1,

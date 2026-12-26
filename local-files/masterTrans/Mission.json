@@ -1862,12 +1862,20 @@
             "name": "360° 라이브 추가 기념! 최대 100연 무료 가챠를 {threshold}회 뽑자"
         },
         {
+            "id": "hidden_mission-view-gasha-01120-select-pickup-001",
+            "name": "TVCM 방영 기념 STEP3 셀렉트 픽업 확정 가챠를 {threshold}회 뽑자"
+        },
+        {
             "id": "hidden_mission-view-gasha-200limit-select-pickup-001",
             "name": "Story of Re;IRIS 방영 기념 SSR1.5배 셀렉트 픽업 가챠를 {threshold}번 뽑자"
         },
         {
             "id": "hidden_mission-view-gasha-200limit-select-pickup-002",
             "name": "SSR 1.5배! 200연 한정 서포트 카드 셀렉트 픽업 가챠를 {threshold}회 뽑자"
+        },
+        {
+            "id": "hidden_mission-view-gasha-200limit-select-pickup-003",
+            "name": "신년 기념! SSR 1.5배! 유닛 한정 셀렉트 픽업 가챠를 {threshold}회 뽑자"
         },
         {
             "id": "limited-time-mission-001-mission_1",
@@ -7634,6 +7642,30 @@
             "name": "SP 레슨을 {threshold}회 클리어하자"
         },
         {
+            "id": "mission-story-event-032-mission_1",
+            "name": "{threshold}일 로그인하자"
+        },
+        {
+            "id": "mission-story-event-032-mission_2",
+            "name": "최종시험에 {threshold}번 합격하자"
+        },
+        {
+            "id": "mission-story-event-032-mission_3",
+            "name": "프로듀스 등급을 총 {threshold}개 획득하자"
+        },
+        {
+            "id": "mission-story-event-032-mission_4",
+            "name": "프로듀스 상담으로 {threshold}회 교환하자!"
+        },
+        {
+            "id": "mission-story-event-032-mission_5",
+            "name": "P드링크를 {threshold}번 사용하자"
+        },
+        {
+            "id": "mission-story-event-032-mission_6",
+            "name": "SP 레슨을 {threshold}회 클리어하자"
+        },
+        {
             "id": "mission-tour-event-001-mission_1",
             "name": "{threshold}일 로그인하자"
         },
@@ -8426,6 +8458,42 @@
             "name": "시노사와 히로의 프로듀스를 {threshold}회 완료하자"
         },
         {
+            "id": "panel_mission-event-014-mission_1",
+            "name": "최종시험에 {threshold}번 합격하자"
+        },
+        {
+            "id": "panel_mission-event-014-mission_2",
+            "name": "머니를 회수하자"
+        },
+        {
+            "id": "panel_mission-event-014-mission_3",
+            "name": "{threshold}일 로그인하자"
+        },
+        {
+            "id": "panel_mission-event-014-mission_4",
+            "name": "일을 {threshold}번 시작하자"
+        },
+        {
+            "id": "panel_mission-event-014-mission_5",
+            "name": "최종시험에 {threshold}번 합격하자"
+        },
+        {
+            "id": "panel_mission-event-014-mission_6",
+            "name": "머니 교환소에서 {threshold}번 교환하자"
+        },
+        {
+            "id": "panel_mission-event-014-mission_7",
+            "name": "코인 가챠를 {threshold}번 뽑자"
+        },
+        {
+            "id": "panel_mission-event-014-mission_8",
+            "name": "콘테스트에 {threshold}번 도전하자"
+        },
+        {
+            "id": "panel_mission-event-014-mission_9",
+            "name": "최종시험에 {threshold}번 합격하자"
+        },
+        {
             "id": "panel_mission-event-niv-mission_1",
             "name": "최종 시험 점수 B+이상으로 {threshold}회 합격하자"
         },
@@ -9036,6 +9104,30 @@
         {
             "id": "achieve-i_card-fktn-3-016-06",
             "name": "【전력을 다해 가자!】후지타 코토네의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-fktn-3-018-01",
+            "name": "【가라쿠타로드】후지타 코토네의 프로듀스로 최종시험에 합격"
+        },
+        {
+            "id": "achieve-i_card-fktn-3-018-02",
+            "name": "【가라쿠타로드】후지타 코토네의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-fktn-3-018-03",
+            "name": "【가라쿠타로드】후지타 코토네의 프로듀스로 평가 A+ 이상을 {threshold}회 획득"
+        },
+        {
+            "id": "achieve-i_card-fktn-3-018-04",
+            "name": "【가라쿠타로드】후지타 코토네의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-fktn-3-018-05",
+            "name": "【가라쿠타로드】후지타 코토네의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-fktn-3-018-06",
+            "name": "【가라쿠타로드】후지타 코토네의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-fktn-3-019-01",
@@ -10116,6 +10208,30 @@
         {
             "id": "achieve-i_card-hume-3-018-06",
             "name": "【GO MY WAY!!】하나미 우메의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-hume-3-020-01",
+            "name": "【가라쿠타로드】하나미 우메의 프로듀스로 최종시험에 합격"
+        },
+        {
+            "id": "achieve-i_card-hume-3-020-02",
+            "name": "【가라쿠타로드】하나미 우메의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-hume-3-020-03",
+            "name": "【가라쿠타로드】하나미 우메의 프로듀스로 평가 A+ 이상을 {threshold}회 획득"
+        },
+        {
+            "id": "achieve-i_card-hume-3-020-04",
+            "name": "【가라쿠타로드】하나미 우메의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-hume-3-020-05",
+            "name": "【가라쿠타로드】하나미 우메의 특훈 단계 {threshold} 달성"
+        },
+        {
+            "id": "achieve-i_card-hume-3-020-06",
+            "name": "【가라쿠타로드】하나미 우메의 특훈 단계 {threshold} 달성"
         },
         {
             "id": "achieve-i_card-hume-3-022-01",

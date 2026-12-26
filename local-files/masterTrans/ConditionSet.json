@@ -1210,6 +1210,10 @@
             "description": ""
         },
         {
+            "id": "cd_gasha_have_ticket_item-gashaticket-new-wednesday-26-1230-1",
+            "description": ""
+        },
+        {
             "id": "cd_gasha_have_ticket_item-gashaticket-selectloginbonus-26-1106-1",
             "description": "선택형 로그인 보너스: SSR P아이돌 확정"
         },
@@ -1239,6 +1243,10 @@
         },
         {
             "id": "cd_gasha_have_ticket_seasons-2511-001",
+            "description": ""
+        },
+        {
+            "id": "cd_gasha_have_ticket_ssr-13",
             "description": ""
         },
         {
@@ -1358,11 +1366,19 @@
             "description": ""
         },
         {
+            "id": "cd_gasha_have_ticket-ssr-idol-livetour-270101",
+            "description": ""
+        },
+        {
             "id": "cd_gasha_have_ticket-ssr-idol-seasons-260101",
             "description": ""
         },
         {
             "id": "cd_gasha_have_ticket-ssr-support-fix-nia-1",
+            "description": ""
+        },
+        {
+            "id": "cd_gasha_have_ticket-ssr-supportcard-livetour-270101",
             "description": ""
         },
         {
@@ -1530,6 +1546,10 @@
             "description": ""
         },
         {
+            "id": "cd_login_bonus_akeome-27-0101",
+            "description": ""
+        },
+        {
             "id": "cd_login_bonus_campaign_newyear-001-25-0101",
             "description": ""
         },
@@ -1539,6 +1559,10 @@
         },
         {
             "id": "cd_login_bonus_campaign_summer-001-24-0801",
+            "description": ""
+        },
+        {
+            "id": "cd_login_bonus_campaign_tvcm-001-27-0101",
             "description": ""
         },
         {
@@ -2292,6 +2316,10 @@
         {
             "id": "cd_login_bonus_wednesday-26-1223",
             "description": "학마스 수요일 로그인 보너스용(쥬얼)"
+        },
+        {
+            "id": "cd_login_bonus_wednesday-26-1230",
+            "description": ""
         },
         {
             "id": "cd_main-story-event-001_story-release",
@@ -3690,6 +3718,14 @@
             "description": ""
         },
         {
+            "id": "cd_not_purchase_shop_pack_item-newyearpack-03",
+            "description": ""
+        },
+        {
+            "id": "cd_open_coin-gasha-001-26-1226",
+            "description": ""
+        },
+        {
             "id": "cd_period_26_1106-1100-1201-1059",
             "description": ""
         },
@@ -3955,6 +3991,14 @@
         },
         {
             "id": "cd_purchase_shop_pack_item-newyearpack-02",
+            "description": ""
+        },
+        {
+            "id": "cd_purchase_shop_pack_item-newyearpack-03",
+            "description": ""
+        },
+        {
+            "id": "cd_purchase_shop_pack_item-newyearpack-03",
             "description": ""
         },
         {
@@ -5390,6 +5434,74 @@
             "description": ""
         },
         {
+            "id": "cd_story-event-032-exchange_item-limitovermaterial-2",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-limitovermaterial-2-a-1",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-limitovermaterial-2-a-2",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-limitovermaterial-2-a-3",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-limitovermaterial-2-b-1",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-limitovermaterial-2-b-2",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-limitovermaterial-2-b-3",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-limitovermaterial-2-c-1",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-limitovermaterial-2-c-2",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-limitovermaterial-2-c-3",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-limitovermaterial-3",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-memory_exchange-class1",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-memory_exchange-class2",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-memory_exchange-class3",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-money",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-produce_continue-1",
+            "description": ""
+        },
+        {
+            "id": "cd_story-event-032-exchange_item-support_card_enhance_point",
+            "description": ""
+        },
+        {
             "id": "cd_time_24_0301",
             "description": ""
         },
@@ -6666,11 +6778,31 @@
             "description": "메리 크리스마스 로그인 보너스"
         },
         {
+            "id": "cd_time_26_1226_1100-27_0201_1059",
+            "description": ""
+        },
+        {
+            "id": "cd_time_26_1226_1100-27_0201_2359",
+            "description": ""
+        },
+        {
+            "id": "cd_time_26_1226-1100",
+            "description": ""
+        },
+        {
+            "id": "cd_time_26_1226-1100_0125-1100",
+            "description": ""
+        },
+        {
             "id": "cd_time_26_1231_0000",
             "description": ""
         },
         {
             "id": "cd_time_27_0101_0000",
+            "description": ""
+        },
+        {
+            "id": "cd_time_27_0101_0000-27_0201_0459",
             "description": ""
         },
         {
@@ -6823,6 +6955,10 @@
         },
         {
             "id": "cd_time-view_open-i_card-fktn-3-016",
+            "description": ""
+        },
+        {
+            "id": "cd_time-view_open-i_card-fktn-3-018",
             "description": ""
         },
         {
@@ -7003,6 +7139,10 @@
         },
         {
             "id": "cd_time-view_open-i_card-hume-3-018",
+            "description": ""
+        },
+        {
+            "id": "cd_time-view_open-i_card-hume-3-020",
             "description": ""
         },
         {
@@ -9098,11 +9238,19 @@
             "description": ""
         },
         {
+            "id": "cd-clear-hidden_mission-view-gasha-01120-select-pickup-001",
+            "description": ""
+        },
+        {
             "id": "cd-clear-hidden_mission-view-gasha-200limit-select-pickup-001",
             "description": ""
         },
         {
             "id": "cd-clear-hidden_mission-view-gasha-200limit-select-pickup-002",
+            "description": ""
+        },
+        {
+            "id": "cd-clear-hidden_mission-view-gasha-200limit-select-pickup-003",
             "description": ""
         },
         {
@@ -11802,7 +11950,11 @@
             "description": ""
         },
         {
-            "id": "cd-have_costume_cstm-0069-all",
+            "id": "cd-have_costume_amao-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_atbm-cstm-0196",
             "description": ""
         },
         {
@@ -11846,7 +11998,7 @@
             "description": ""
         },
         {
-            "id": "cd-have_costume_cstm-0111-all",
+            "id": "cd-have_costume_cstm-0069-all",
             "description": ""
         },
         {
@@ -11891,6 +12043,66 @@
         },
         {
             "id": "cd-have_costume_cstm-0111-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0111-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0196-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0196-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0196-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0196-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0196-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0196-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0196-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0196-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0196-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0196-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0196-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0196-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0196-all",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_cstm-0196-all",
             "description": ""
         },
         {
@@ -11915,6 +12127,10 @@
         },
         {
             "id": "cd-have_costume_fktn-cstm-0125",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_fktn-cstm-0196",
             "description": ""
         },
         {
@@ -11975,6 +12191,10 @@
         },
         {
             "id": "cd-have_costume_head_hmsz-hair-0008",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_head_hmsz-hair-0009",
             "description": ""
         },
         {
@@ -12122,6 +12342,10 @@
             "description": ""
         },
         {
+            "id": "cd-have_costume_head_kllj-hair-0009",
+            "description": ""
+        },
+        {
             "id": "cd-have_costume_head_nasr-hair-0004",
             "description": ""
         },
@@ -12186,6 +12410,10 @@
             "description": ""
         },
         {
+            "id": "cd-have_costume_head_ssmk-hair-0009",
+            "description": ""
+        },
+        {
             "id": "cd-have_costume_head_ttmr-hair-0001",
             "description": ""
         },
@@ -12214,7 +12442,15 @@
             "description": ""
         },
         {
+            "id": "cd-have_costume_hkne-cstm-0196",
+            "description": ""
+        },
+        {
             "id": "cd-have_costume_hmsz-cstm-0111",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_hmsz-cstm-0196",
             "description": ""
         },
         {
@@ -12250,6 +12486,10 @@
             "description": ""
         },
         {
+            "id": "cd-have_costume_hrnm-cstm-0196",
+            "description": ""
+        },
+        {
             "id": "cd-have_costume_hski-cstm-0069",
             "description": ""
         },
@@ -12259,6 +12499,10 @@
         },
         {
             "id": "cd-have_costume_hski-cstm-0111",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_hski-cstm-0196",
             "description": ""
         },
         {
@@ -12274,6 +12518,10 @@
             "description": ""
         },
         {
+            "id": "cd-have_costume_hume-cstm-0196",
+            "description": ""
+        },
+        {
             "id": "cd-have_costume_jsna-cstm-0069",
             "description": ""
         },
@@ -12283,6 +12531,10 @@
         },
         {
             "id": "cd-have_costume_jsna-cstm-0111",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_jsna-cstm-0196",
             "description": ""
         },
         {
@@ -12318,6 +12570,10 @@
             "description": ""
         },
         {
+            "id": "cd-have_costume_kcna-cstm-0196",
+            "description": ""
+        },
+        {
             "id": "cd-have_costume_kllj-cstm-0063",
             "description": ""
         },
@@ -12343,6 +12599,10 @@
         },
         {
             "id": "cd-have_costume_kllj-cstm-0118",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_kllj-cstm-0196",
             "description": ""
         },
         {
@@ -12438,6 +12698,10 @@
             "description": ""
         },
         {
+            "id": "cd-have_costume_shro-cstm-0196",
+            "description": ""
+        },
+        {
             "id": "cd-have_costume_ssmk-cstm-0051",
             "description": ""
         },
@@ -12459,6 +12723,10 @@
         },
         {
             "id": "cd-have_costume_ssmk-cstm-0111",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_ssmk-cstm-0196",
             "description": ""
         },
         {
@@ -12539,6 +12807,10 @@
         },
         {
             "id": "cd-have_costume_ttmr-cstm-0125-fktn-cstm-0125",
+            "description": ""
+        },
+        {
+            "id": "cd-have_costume_ttmr-cstm-0196",
             "description": ""
         },
         {
@@ -13938,6 +14210,10 @@
             "description": ""
         },
         {
+            "id": "cd-home_object_newyear-01",
+            "description": ""
+        },
+        {
             "id": "cd-home_object_valentine-00",
             "description": ""
         },
@@ -14039,6 +14315,18 @@
         },
         {
             "id": "cd-home_remind-startup_notification-cd-night-02",
+            "description": ""
+        },
+        {
+            "id": "cd-home-banner_shop_costume_item-0078",
+            "description": ""
+        },
+        {
+            "id": "cd-home-banner_shop_costume_item-0078",
+            "description": ""
+        },
+        {
+            "id": "cd-home-banner_shop_costume_item-0078",
             "description": ""
         },
         {
@@ -15526,6 +15814,18 @@
             "description": ""
         },
         {
+            "id": "cd-panel_mission-event-014",
+            "description": ""
+        },
+        {
+            "id": "cd-panel_mission-event-014-re",
+            "description": ""
+        },
+        {
+            "id": "cd-panel_mission-event-014-re",
+            "description": ""
+        },
+        {
             "id": "cd-photo_photobooth-01",
             "description": ""
         },
@@ -16030,6 +16330,10 @@
             "description": ""
         },
         {
+            "id": "cd-purchase_costume_head_hmsz-hair-0009",
+            "description": ""
+        },
+        {
             "id": "cd-purchase_costume_head_hrnm-hair-0004",
             "description": ""
         },
@@ -16138,6 +16442,10 @@
             "description": ""
         },
         {
+            "id": "cd-purchase_costume_head_kllj-hair-0009",
+            "description": ""
+        },
+        {
             "id": "cd-purchase_costume_head_nasr-hair-0004",
             "description": ""
         },
@@ -16195,6 +16503,10 @@
         },
         {
             "id": "cd-purchase_costume_head_ssmk-hair-0008",
+            "description": ""
+        },
+        {
+            "id": "cd-purchase_costume_head_ssmk-hair-0009",
             "description": ""
         },
         {
@@ -16662,6 +16974,14 @@
             "description": ""
         },
         {
+            "id": "cd-purchase_shop_jewel_item-0043",
+            "description": ""
+        },
+        {
+            "id": "cd-purchase_shop_jewel_item-0044",
+            "description": ""
+        },
+        {
             "id": "cd-purchase_shop_jewel_item-0045",
             "description": ""
         },
@@ -16671,6 +16991,14 @@
         },
         {
             "id": "cd-purchase_shop_jewel_item-0063-0064",
+            "description": ""
+        },
+        {
+            "id": "cd-purchase_shop_jewel_item-0078-0079",
+            "description": ""
+        },
+        {
+            "id": "cd-purchase_shop_jewel_item-0078-0079",
             "description": ""
         },
         {
@@ -18514,6 +18842,14 @@
             "description": ""
         },
         {
+            "id": "cd-release-music-inst-all-016",
+            "description": ""
+        },
+        {
+            "id": "cd-release-music-inst-all-016",
+            "description": ""
+        },
+        {
             "id": "cd-release-music-inst-all-017",
             "description": ""
         },
@@ -19198,6 +19534,22 @@
             "description": ""
         },
         {
+            "id": "cd-shop_costume_amao-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_amao-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_atbm-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_atbm-cstm-0196",
+            "description": ""
+        },
+        {
             "id": "cd-shop_costume_fktn-cstm-0063",
             "description": ""
         },
@@ -19230,11 +19582,35 @@
             "description": ""
         },
         {
+            "id": "cd-shop_costume_fktn-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_fktn-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_hkne-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_hkne-cstm-0196",
+            "description": ""
+        },
+        {
             "id": "cd-shop_costume_hmsz-cstm-0111",
             "description": ""
         },
         {
             "id": "cd-shop_costume_hmsz-cstm-0111",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_hmsz-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_hmsz-cstm-0196",
             "description": ""
         },
         {
@@ -19270,6 +19646,14 @@
             "description": ""
         },
         {
+            "id": "cd-shop_costume_hrnm-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_hrnm-cstm-0196",
+            "description": ""
+        },
+        {
             "id": "cd-shop_costume_hski-cstm-0069_revival-1",
             "description": ""
         },
@@ -19291,6 +19675,14 @@
         },
         {
             "id": "cd-shop_costume_hski-cstm-0111",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_hski-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_hski-cstm-0196",
             "description": ""
         },
         {
@@ -19318,6 +19710,14 @@
             "description": ""
         },
         {
+            "id": "cd-shop_costume_hume-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_hume-cstm-0196",
+            "description": ""
+        },
+        {
             "id": "cd-shop_costume_jsna-cstm-0069_revival-1",
             "description": ""
         },
@@ -19339,6 +19739,14 @@
         },
         {
             "id": "cd-shop_costume_jsna-cstm-0111",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_jsna-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_jsna-cstm-0196",
             "description": ""
         },
         {
@@ -19371,6 +19779,14 @@
         },
         {
             "id": "cd-shop_costume_kcna-cstm-0118",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_kcna-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_kcna-cstm-0196",
             "description": ""
         },
         {
@@ -19414,6 +19830,14 @@
             "description": ""
         },
         {
+            "id": "cd-shop_costume_kllj-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_kllj-cstm-0196",
+            "description": ""
+        },
+        {
             "id": "cd-shop_costume_shro-cstm-0065",
             "description": ""
         },
@@ -19443,6 +19867,14 @@
         },
         {
             "id": "cd-shop_costume_shro-cstm-0122",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_shro-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_shro-cstm-0196",
             "description": ""
         },
         {
@@ -19478,6 +19910,14 @@
             "description": ""
         },
         {
+            "id": "cd-shop_costume_ssmk-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_ssmk-cstm-0196",
+            "description": ""
+        },
+        {
             "id": "cd-shop_costume_ttmr-cstm-0065",
             "description": ""
         },
@@ -19507,6 +19947,14 @@
         },
         {
             "id": "cd-shop_costume_ttmr-cstm-0125",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_ttmr-cstm-0196",
+            "description": ""
+        },
+        {
+            "id": "cd-shop_costume_ttmr-cstm-0196",
             "description": ""
         },
         {
@@ -19974,6 +20422,10 @@
             "description": ""
         },
         {
+            "id": "cd-story_unlock_story_event_group-32-01",
+            "description": ""
+        },
+        {
             "id": "cd-story_view_april_event_group-002",
             "description": ""
         },
@@ -20107,6 +20559,10 @@
         },
         {
             "id": "cd-story_view_story_event_group-24-01",
+            "description": ""
+        },
+        {
+            "id": "cd-story_view_story_event_group-32-01",
             "description": ""
         },
         {
@@ -21030,6 +21486,26 @@
             "description": ""
         },
         {
+            "id": "cd-view_home-banner-shop_jewel_item-0043",
+            "description": ""
+        },
+        {
+            "id": "cd-view_home-banner-shop_jewel_item-0043",
+            "description": ""
+        },
+        {
+            "id": "cd-view_home-banner-shop_jewel_item-0044",
+            "description": ""
+        },
+        {
+            "id": "cd-view_home-banner-shop_jewel_item-0044",
+            "description": ""
+        },
+        {
+            "id": "cd-view_home-banner-shop_jewel_item-0044",
+            "description": ""
+        },
+        {
             "id": "cd-view_home-banner-shop_jewel_item-0045",
             "description": ""
         },
@@ -21055,6 +21531,14 @@
         },
         {
             "id": "cd-view_home-banner-shop_jewel_item-0064",
+            "description": ""
+        },
+        {
+            "id": "cd-view_home-banner-shop_jewel_item-0078",
+            "description": ""
+        },
+        {
+            "id": "cd-view_home-banner-shop_jewel_item-0078",
             "description": ""
         },
         {
@@ -21386,6 +21870,26 @@
             "description": ""
         },
         {
+            "id": "cd-view-gasha-01120-select-pickup-001",
+            "description": ""
+        },
+        {
+            "id": "cd-view-gasha-01120-select-pickup-001-01",
+            "description": ""
+        },
+        {
+            "id": "cd-view-gasha-01120-select-pickup-001-01",
+            "description": ""
+        },
+        {
+            "id": "cd-view-gasha-01120-select-pickup-001-01",
+            "description": ""
+        },
+        {
+            "id": "cd-view-gasha-01120-ssr-50-001",
+            "description": ""
+        },
+        {
             "id": "cd-view-gasha-200limit-select-pickup-001",
             "description": ""
         },
@@ -21423,6 +21927,26 @@
         },
         {
             "id": "cd-view-gasha-200limit-select-pickup-002-02",
+            "description": ""
+        },
+        {
+            "id": "cd-view-gasha-200limit-select-pickup-003-01",
+            "description": ""
+        },
+        {
+            "id": "cd-view-gasha-200limit-select-pickup-003-01",
+            "description": ""
+        },
+        {
+            "id": "cd-view-gasha-200limit-select-pickup-003-01",
+            "description": ""
+        },
+        {
+            "id": "cd-view-gasha-200limit-select-pickup-003-02",
+            "description": ""
+        },
+        {
+            "id": "cd-view-gasha-200limit-select-pickup-003-02",
             "description": ""
         },
         {
@@ -21434,6 +21958,10 @@
             "description": ""
         },
         {
+            "id": "cd-view-gasha-200limit-select-pickup-exchenge-03",
+            "description": ""
+        },
+        {
             "id": "cd-view-gasha-200limit-select-pickup-item-001-01",
             "description": ""
         },
@@ -21447,6 +21975,14 @@
         },
         {
             "id": "cd-view-gasha-200limit-select-pickup-item-002-01",
+            "description": ""
+        },
+        {
+            "id": "cd-view-gasha-200limit-select-pickup-item-003-01",
+            "description": ""
+        },
+        {
+            "id": "cd-view-gasha-200limit-select-pickup-item-003-01",
             "description": ""
         },
         {
@@ -21475,6 +22011,14 @@
         },
         {
             "id": "cd-view-home-banner-gasha-01070-ssr-support-001",
+            "description": ""
+        },
+        {
+            "id": "cd-view-home-banner-gasha-01120-select-pickup-001",
+            "description": ""
+        },
+        {
+            "id": "cd-view-home-banner-gasha-01120-ssr-50-001",
             "description": ""
         },
         {
@@ -21671,6 +22215,14 @@
         },
         {
             "id": "cd-view-shop_pass_item-0001",
+            "description": ""
+        },
+        {
+            "id": "cd-view-start-up-notification-gasha-01120-select-pickup-001",
+            "description": ""
+        },
+        {
+            "id": "cd-view-start-up-notification-gasha-01120-select-pickup-001",
             "description": ""
         },
         {
@@ -22059,6 +22611,14 @@
         },
         {
             "id": "pannel-mission-event-012_time",
+            "description": ""
+        },
+        {
+            "id": "pannel-mission-event-014_time",
+            "description": ""
+        },
+        {
+            "id": "pannel-mission-event-014_time",
             "description": ""
         },
         {

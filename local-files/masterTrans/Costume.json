@@ -221,6 +221,11 @@
             "description": "【언밸런스】아리무라 마오의 재능 개화 4단계 달성"
         },
         {
+            "id": "amao-cstm-0196",
+            "name": "포근포근 룸웨어",
+            "description": "포근포근 룸웨어 (아리무라 마오) 구매"
+        },
+        {
             "id": "amao-othr-0002",
             "name": "온천용 수영복",
             "description": "온천용 수영복(아리무라 마오) 구매하기"
@@ -404,6 +409,11 @@
             "id": "atbm-cstm-0185",
             "name": "언밸런스",
             "description": "【언밸런스】아마야 츠바메의 재능 개화 4단계 달성"
+        },
+        {
+            "id": "atbm-cstm-0196",
+            "name": "포근포근 룸웨어",
+            "description": "포근포근 룸웨어 (아마야 츠바메) 구매"
         },
         {
             "id": "atbm-othr-0002",
@@ -601,6 +611,16 @@
             "description": "【세계 제일 귀여운 나】'26ENDLESS DANCE 후지타 코토네 입수"
         },
         {
+            "id": "fktn-cstm-0136",
+            "name": "가라쿠타로드",
+            "description": "【가라쿠타로드】후지타 코토네 획득"
+        },
+        {
+            "id": "fktn-cstm-0137",
+            "name": "가라쿠타로드",
+            "description": "【가라쿠타로드】후지타 코토네의 재능 개화 4단계 달성"
+        },
+        {
             "id": "fktn-cstm-0138",
             "name": "GO MY WAY!!",
             "description": "【GO MY WAY!!】후지타 코토네 입수"
@@ -624,6 +644,11 @@
             "id": "fktn-cstm-0181",
             "name": "Agitato",
             "description": "【세상에서 가장 귀여운 나】'26 소악마 후지타 코토네 입수"
+        },
+        {
+            "id": "fktn-cstm-0196",
+            "name": "포근포근 룸웨어",
+            "description": "포근포근 룸웨어 (후지타 코토네) 구매"
         },
         {
             "id": "fktn-othr-0002",
@@ -684,6 +709,11 @@
             "id": "hkne-cstm-0111",
             "name": "세일러 수영복",
             "description": "세일러 수영복(히와타리 카나에)을 구입"
+        },
+        {
+            "id": "hkne-cstm-0196",
+            "name": "포근포근 룸웨어",
+            "description": "포근포근 룸웨어 (히와타리 카나에) 구매"
         },
         {
             "id": "hkne-othr-0002",
@@ -909,6 +939,11 @@
             "id": "hmsz-cstm-0181",
             "name": "Agitato",
             "description": "【츠키노카메】'26 소악마 하타야 미스즈 입수"
+        },
+        {
+            "id": "hmsz-cstm-0196",
+            "name": "포근포근 룸웨어",
+            "description": "포근포근 룸웨어 (하타야 미스즈) 구매"
         },
         {
             "id": "hmsz-othr-0002",
@@ -1141,6 +1176,11 @@
             "description": "【clumsy trick】'26 소악마 히메사키 리나미 입수"
         },
         {
+            "id": "hrnm-cstm-0196",
+            "name": "포근포근 룸웨어",
+            "description": "포근포근 룸웨어 (히메사키 리나미) 구매"
+        },
+        {
             "id": "hrnm-othr-0000",
             "name": "온천 목욕 타올",
             "description": "입수 불가"
@@ -1371,6 +1411,11 @@
             "description": "【Agitato】하나미 사키의 재능 개화 4단계 달성"
         },
         {
+            "id": "hski-cstm-0196",
+            "name": "포근포근 룸웨어",
+            "description": "포근포근 룸웨어 (하나미 사키) 구매"
+        },
+        {
             "id": "hski-othr-0002",
             "name": "온천용 수영복",
             "description": "온천용 수영복(하나미 사키) 구매하기"
@@ -1556,6 +1601,16 @@
             "description": "【ENDLESS DANCE】하나미 우메의 재능 개화 4단계 달성"
         },
         {
+            "id": "hume-cstm-0136",
+            "name": "가라쿠타로드",
+            "description": "【가라쿠타로드】하나미 우메 획득"
+        },
+        {
+            "id": "hume-cstm-0137",
+            "name": "가라쿠타로드",
+            "description": "【가라쿠타로드】하나미 우메의 재능 개화 4단계 달성"
+        },
+        {
             "id": "hume-cstm-0138",
             "name": "GO MY WAY!!",
             "description": "【GO MY WAY!!】하나미 우메 획득"
@@ -1579,6 +1634,11 @@
             "id": "hume-cstm-0181",
             "name": "Agitato",
             "description": "【Agitato】하나미 우메 입수"
+        },
+        {
+            "id": "hume-cstm-0196",
+            "name": "포근포근 룸웨어",
+            "description": "포근포근 룸웨어 (하나미 우메) 구매"
         },
         {
             "id": "hume-othr-0000",
@@ -1809,6 +1869,11 @@
             "id": "jsna-cstm-0181",
             "name": "Agitato",
             "description": "【작은 야망】'26 소악마 주오 세나 입수"
+        },
+        {
+            "id": "jsna-cstm-0196",
+            "name": "포근포근 룸웨어",
+            "description": "포근포근 룸웨어 (주오 세나) 구매"
         },
         {
             "id": "jsna-othr-0002",
@@ -2046,6 +2111,11 @@
             "description": "【Wonder Scale】'26 소악마 쿠라모토 치나 입수"
         },
         {
+            "id": "kcna-cstm-0196",
+            "name": "포근포근 룸웨어",
+            "description": "포근포근 룸웨어 (쿠라모토 치나) 구매"
+        },
+        {
             "id": "kcna-othr-0002",
             "name": "어서 오세요 하츠보시 온천",
             "description": "【웰컴 투 하츠보시 온천】쿠라모토 치나 입수"
@@ -2279,6 +2349,11 @@
             "id": "kllj-cstm-0180",
             "name": "Agitato",
             "description": "【Agitato】카츠라기 릴리야의 재능 개화 4단계 달성"
+        },
+        {
+            "id": "kllj-cstm-0196",
+            "name": "포근포근 룸웨어",
+            "description": "포근포근 룸웨어 (카츠라기 릴리야) 구매"
         },
         {
             "id": "kllj-othr-0002",
@@ -2546,6 +2621,11 @@
             "description": "【광경】'26 소악마 시노사와 히로 입수"
         },
         {
+            "id": "shro-cstm-0196",
+            "name": "포근포근 룸웨어",
+            "description": "포근포근 룸웨어 (시노사와 히로) 구매"
+        },
+        {
             "id": "shro-othr-0002",
             "name": "온천용 수영복",
             "description": "온천용 수영복(시노사와 히로) 구매하기"
@@ -2759,6 +2839,11 @@
             "id": "ssmk-cstm-0181",
             "name": "Agitato",
             "description": "【Tame-Lie-One-Step】'26 소악마 시운 스미카 입수"
+        },
+        {
+            "id": "ssmk-cstm-0196",
+            "name": "포근포근 룸웨어",
+            "description": "포근포근 룸웨어 (시운 스미카) 구매"
         },
         {
             "id": "ssmk-othr-0002",
@@ -3004,6 +3089,11 @@
             "id": "ttmr-cstm-0181",
             "name": "Agitato",
             "description": "【Luna say maybe】'26 소악마 츠키무라 테마리 입수"
+        },
+        {
+            "id": "ttmr-cstm-0196",
+            "name": "포근포근 룸웨어",
+            "description": "포근포근 룸웨어 (츠키무라 테마리) 구매"
         },
         {
             "id": "ttmr-othr-0002",
