@@ -2048,32 +2048,32 @@
         {
             "id": "achieve-i_card-hume-3-017-01",
             "name": "내가 있어",
-            "description": "【새하얀 페이지와 수채화 주인공】하나미 우메의 프로듀스에서 최종 시험에 합격"
+            "description": "【새하얀 페이지와 수채화의 주인공】하나미 우메의 프로듀스에서 최종 시험에 합격"
         },
         {
             "id": "achieve-i_card-hume-3-017-02",
-            "name": "새하얀 페이지와 수채화 주인공",
-            "description": "【새하얀 페이지와 수채화 주인공】하나미 우메의 특훈 단계를 {threshold}(으)로 만들기"
+            "name": "새하얀 페이지와 수채화의 주인공",
+            "description": "【새하얀 페이지와 수채화의 주인공】하나미 우메의 특훈 단계를 {threshold}(으)로 만들기"
         },
         {
             "id": "achieve-i_card-hume-3-017-03",
             "name": "이것이 지금의 나예요",
-            "description": "【새하얀 페이지와 수채화 주인공】하나미 우메의 프로듀스에서 평가 A+ 이상을 {threshold}회 획득"
+            "description": "【새하얀 페이지와 수채화의 주인공】하나미 우메의 프로듀스에서 평가 A+ 이상을 {threshold}회 획득"
         },
         {
             "id": "achieve-i_card-hume-3-017-04",
-            "name": "새하얀 페이지와 수채화 주인공 +",
-            "description": "【새하얀 페이지와 수채화 주인공】하나미 우메의 특훈 단계를 {threshold}(으)로 만들기"
+            "name": "새하얀 페이지와 수채화의 주인공 +",
+            "description": "【새하얀 페이지와 수채화의 주인공】하나미 우메의 특훈 단계를 {threshold}(으)로 만들기"
         },
         {
             "id": "achieve-i_card-hume-3-017-05",
-            "name": "새하얀 페이지와 수채화 주인공 ++",
-            "description": "【새하얀 페이지와 수채화 주인공】하나미 우메의 특훈 단계를 {threshold}(으)로 만들기"
+            "name": "새하얀 페이지와 수채화의 주인공 ++",
+            "description": "【새하얀 페이지와 수채화의 주인공】하나미 우메의 특훈 단계를 {threshold}(으)로 만들기"
         },
         {
             "id": "achieve-i_card-hume-3-017-06",
-            "name": "새하얀 페이지와 수채화 주인공 +++",
-            "description": "【새하얀 페이지와 수채화 주인공】하나미 우메의 특훈 단계를 {threshold}(으)로 만들기"
+            "name": "새하얀 페이지와 수채화의 주인공 +++",
+            "description": "【새하얀 페이지와 수채화의 주인공】하나미 우메의 특훈 단계를 {threshold}(으)로 만들기"
         },
         {
             "id": "achieve-i_card-hume-3-018-01",
@@ -7057,7 +7057,7 @@
         },
         {
             "id": "achieve-p_idol-kllj-012",
-            "name": "목소리를 크게 내",
+            "name": "큰 목소리를 내서",
             "description": "카츠라기 릴리야의 프로듀스로 총 {threshold} 활력 획득"
         },
         {
