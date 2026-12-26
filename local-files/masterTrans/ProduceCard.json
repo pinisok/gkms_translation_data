@@ -114577,7 +114577,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114587,7 +114587,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>20ターン以上</nobr>の場合、使用可"
+                    "text": "가 <nobr>20턴 이상</nobr>일 때, 사용 가능"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114617,7 +114617,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamBlock",
-                    "text": "元気"
+                    "text": "원기 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114667,7 +114667,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLessonBuff_Produce",
-                    "text": "集中"
+                    "text": "집중 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114727,7 +114727,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuffMultiplePerTurn",
-                    "text": "絶好調"
+                    "text": "절호조 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114757,7 +114757,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ターン</nobr>"
+                    "text": "턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114787,7 +114787,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "除外にある"
+                    "text": "제외 영역에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -114797,7 +114797,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114807,7 +114807,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -114817,7 +114817,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114827,7 +114827,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>1ターン</nobr>"
+                    "text": "<nobr>1턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114857,7 +114857,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamStatusEnchantEncore",
-                    "text": "再演"
+                    "text": "재연"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114867,7 +114867,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "："
+                    "text": ": "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114877,7 +114877,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "残り<nobr>3ターン以内</nobr>のターン開始後、"
+                    "text": "남은 턴이 <nobr>3턴 이내</nobr>일 때 턴 시작 후, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114887,7 +114887,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "自身を再使用"
+                    "text": "자신을 재사용"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114897,7 +114897,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "（"
+                    "text": "("
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -114917,7 +114917,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "回まで・ターン内1回まで）"
+                    "text": "회까지·턴 내 1회까지)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114957,7 +114957,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -114977,7 +114977,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -114990,7 +114990,7 @@
                     "text": ""
                 }
             ],
-            "name": "叶えた夢は、いまも"
+            "name": "이뤄낸 꿈은, 지금도"
         },
         {
             "id": "p_card-01-ido-3_207",
@@ -115014,7 +115014,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115024,7 +115024,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>20ターン以上</nobr>の場合、使用可"
+                    "text": "가 <nobr>20턴 이상</nobr>일 때, 사용 가능"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115054,7 +115054,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamBlock",
-                    "text": "元気"
+                    "text": "원기 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115104,7 +115104,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLessonBuff_Produce",
-                    "text": "集中"
+                    "text": "집중 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115164,7 +115164,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuffMultiplePerTurn",
-                    "text": "絶好調"
+                    "text": "절호조 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115194,7 +115194,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ターン</nobr>"
+                    "text": "턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115224,7 +115224,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "除外にある"
+                    "text": "제외 영역에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -115234,7 +115234,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115244,7 +115244,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -115254,7 +115254,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115264,7 +115264,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>1ターン</nobr>"
+                    "text": "<nobr>1턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115294,7 +115294,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamStatusEnchantEncore",
-                    "text": "再演"
+                    "text": "재연"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115304,7 +115304,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "："
+                    "text": ": "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115314,7 +115314,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "残り<nobr>3ターン以内</nobr>のターン開始後、"
+                    "text": "남은 턴이 <nobr>3턴 이내</nobr>일 때 턴 시작 후, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115324,7 +115324,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "自身を再使用"
+                    "text": "자신을 재사용"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115334,7 +115334,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "（"
+                    "text": "("
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -115354,7 +115354,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "回まで・ターン内1回まで）"
+                    "text": "회까지·턴 내 1회까지)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115394,7 +115394,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115414,7 +115414,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -115427,7 +115427,7 @@
                     "text": ""
                 }
             ],
-            "name": "叶えた夢は、いまも+"
+            "name": "이뤄낸 꿈은, 지금도+"
         },
         {
             "id": "p_card-01-ido-3_207",
@@ -115451,7 +115451,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115461,7 +115461,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>20ターン以上</nobr>の場合、使用可"
+                    "text": "가 <nobr>20턴 이상</nobr>일 때, 사용 가능"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115491,7 +115491,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamBlock",
-                    "text": "元気"
+                    "text": "원기 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115541,7 +115541,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLessonBuff_Produce",
-                    "text": "集中"
+                    "text": "집중 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115601,7 +115601,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuffMultiplePerTurn",
-                    "text": "絶好調"
+                    "text": "절호조 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115631,7 +115631,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ターン</nobr>"
+                    "text": "턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115661,7 +115661,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "除外にある"
+                    "text": "제외 영역에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -115671,7 +115671,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115681,7 +115681,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -115691,7 +115691,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115701,7 +115701,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>1ターン</nobr>"
+                    "text": "<nobr>1턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115731,7 +115731,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamStatusEnchantEncore",
-                    "text": "再演"
+                    "text": "재연"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115741,7 +115741,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "："
+                    "text": ": "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115751,7 +115751,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "残り<nobr>3ターン以内</nobr>のターン開始後、"
+                    "text": "남은 턴이 <nobr>3턴 이내</nobr>일 때 턴 시작 후, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115761,7 +115761,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "自身を再使用"
+                    "text": "자신을 재사용"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115771,7 +115771,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "（"
+                    "text": "("
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -115791,7 +115791,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "回まで・ターン内1回まで）"
+                    "text": "회까지·턴 내 1회까지)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115831,7 +115831,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115851,7 +115851,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -115864,7 +115864,7 @@
                     "text": ""
                 }
             ],
-            "name": "叶えた夢は、いまも++"
+            "name": "이뤄낸 꿈은, 지금도++"
         },
         {
             "id": "p_card-01-ido-3_207",
@@ -115888,7 +115888,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115898,7 +115898,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>20ターン以上</nobr>の場合、使用可"
+                    "text": "가 <nobr>20턴 이상</nobr>일 때, 사용 가능"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115928,7 +115928,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamBlock",
-                    "text": "元気"
+                    "text": "원기 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -115978,7 +115978,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLessonBuff_Produce",
-                    "text": "集中"
+                    "text": "집중 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116038,7 +116038,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuffMultiplePerTurn",
-                    "text": "絶好調"
+                    "text": "절호조 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116068,7 +116068,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ターン</nobr>"
+                    "text": "턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116098,7 +116098,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "除外にある"
+                    "text": "제외 영역에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -116108,7 +116108,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116118,7 +116118,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -116128,7 +116128,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116138,7 +116138,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>1ターン</nobr>"
+                    "text": "<nobr>1턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116168,7 +116168,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamStatusEnchantEncore",
-                    "text": "再演"
+                    "text": "재연"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116178,7 +116178,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "："
+                    "text": ": "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116188,7 +116188,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "残り<nobr>3ターン以内</nobr>のターン開始後、"
+                    "text": "남은 턴이 <nobr>3턴 이내</nobr>일 때 턴 시작 후, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116198,7 +116198,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "自身を再使用"
+                    "text": "자신을 재사용"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116208,7 +116208,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "（"
+                    "text": "("
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -116228,7 +116228,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "回まで・ターン内1回まで）"
+                    "text": "회까지·턴 내 1회까지)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116268,7 +116268,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -116288,7 +116288,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -116301,7 +116301,7 @@
                     "text": ""
                 }
             ],
-            "name": "叶えた夢は、いまも+++"
+            "name": "이뤄낸 꿈은, 지금도+++"
         },
         {
             "id": "p_card-01-ido-3_213",
@@ -119351,7 +119351,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamPlayableValueAdd_Produce",
-                    "text": "スキルカード使用数追加"
+                    "text": "스킬 카드 사용 횟수 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119411,7 +119411,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "以降"
+                    "text": "이후 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -119431,7 +119431,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "回まで、"
+                    "text": "회까지, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -119441,7 +119441,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119451,7 +119451,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "使用時、"
+                    "text": "사용 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -119461,7 +119461,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119491,7 +119491,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ターン</nobr>"
+                    "text": "턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119531,7 +119531,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119551,7 +119551,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -119564,7 +119564,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に"
+            "name": "여러분을 사로잡을게요"
         },
         {
             "id": "p_card-01-ido-3_220",
@@ -119598,7 +119598,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamPlayableValueAdd_Produce",
-                    "text": "スキルカード使用数追加"
+                    "text": "스킬 카드 사용 횟수 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119658,7 +119658,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "以降"
+                    "text": "이후 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -119678,7 +119678,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "回まで、"
+                    "text": "회까지, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -119688,7 +119688,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119698,7 +119698,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "使用時、"
+                    "text": "사용 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -119708,7 +119708,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119738,7 +119738,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ターン</nobr>"
+                    "text": "턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119778,7 +119778,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119798,7 +119798,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -119811,7 +119811,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に+"
+            "name": "여러분을 사로잡을게요+"
         },
         {
             "id": "p_card-01-ido-3_220",
@@ -119845,7 +119845,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamPlayableValueAdd_Produce",
-                    "text": "スキルカード使用数追加"
+                    "text": "스킬 카드 사용 횟수 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119905,7 +119905,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "以降"
+                    "text": "이후 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -119925,7 +119925,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "回まで、"
+                    "text": "회까지, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -119935,7 +119935,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119945,7 +119945,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "使用時、"
+                    "text": "사용 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -119955,7 +119955,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -119985,7 +119985,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ターン</nobr>"
+                    "text": "턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -120015,7 +120015,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamBlock",
-                    "text": "元気"
+                    "text": "원기 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -120085,7 +120085,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -120105,7 +120105,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -120118,7 +120118,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に++"
+            "name": "여러분을 사로잡을게요++"
         },
         {
             "id": "p_card-01-ido-3_220",
@@ -120152,7 +120152,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamPlayableValueAdd_Produce",
-                    "text": "スキルカード使用数追加"
+                    "text": "스킬 카드 사용 횟수 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -120212,7 +120212,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "以降"
+                    "text": "이후 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -120232,7 +120232,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "回まで、"
+                    "text": "회까지, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -120242,7 +120242,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -120252,7 +120252,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "使用時、"
+                    "text": "사용 시, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -120262,7 +120262,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -120292,7 +120292,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "ターン</nobr>"
+                    "text": "턴</nobr>"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -120322,7 +120322,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamBlock",
-                    "text": "元気"
+                    "text": "원기 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -120392,7 +120392,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -120412,7 +120412,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -120425,7 +120425,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に+++"
+            "name": "여러분을 사로잡을게요+++"
         },
         {
             "id": "p_card-01-ido-3_233",
@@ -135285,7 +135285,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLessonBuff_Produce",
-                    "text": "集中"
+                    "text": "집중 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135295,7 +135295,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "消費"
+                    "text": "소비 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -135345,7 +135345,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamBlock",
-                    "text": "元気"
+                    "text": "원기 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135395,7 +135395,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamPlayableValueAdd_Produce",
-                    "text": "スキルカード使用数追加"
+                    "text": "스킬 카드 사용 횟수 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135455,7 +135455,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを引く"
+                    "text": "스킬 카드 뽑기"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135485,7 +135485,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135495,7 +135495,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10ターン以上</nobr>の場合、"
+                    "text": "가 <nobr>10턴 이상</nobr>일 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -135505,7 +135505,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLesson",
-                    "text": "パラメータ"
+                    "text": "파라미터 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135535,7 +135535,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "</nobr>（除外にある"
+                    "text": "</nobr>(제외 영역에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -135545,7 +135545,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135555,7 +135555,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -135565,7 +135565,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLesson",
-                    "text": "パラメータ"
+                    "text": "파라미터 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135575,7 +135575,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>+4</nobr>）"
+                    "text": "<nobr>+4</nobr>)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135615,7 +135615,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135635,7 +135635,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -135648,7 +135648,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に（輝）"
+            "name": "여러분을 사로잡을게요(빛)"
         },
         {
             "id": "p_card-01-ido-3_340",
@@ -135662,7 +135662,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLessonBuff_Produce",
-                    "text": "集中"
+                    "text": "집중 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135672,7 +135672,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "消費"
+                    "text": "소비 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -135722,7 +135722,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamBlock",
-                    "text": "元気"
+                    "text": "원기 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135772,7 +135772,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamPlayableValueAdd_Produce",
-                    "text": "スキルカード使用数追加"
+                    "text": "스킬 카드 사용 횟수 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135832,7 +135832,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを引く"
+                    "text": "스킬 카드 뽑기"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135862,7 +135862,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135872,7 +135872,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10ターン以上</nobr>の場合、"
+                    "text": "가 <nobr>10턴 이상</nobr>일 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -135882,7 +135882,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLesson",
-                    "text": "パラメータ"
+                    "text": "파라미터 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135912,7 +135912,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "</nobr>（除外にある"
+                    "text": "</nobr>(제외 영역에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -135922,7 +135922,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135932,7 +135932,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -135942,7 +135942,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLesson",
-                    "text": "パラメータ"
+                    "text": "파라미터 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135952,7 +135952,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>+8</nobr>）"
+                    "text": "<nobr>+8</nobr>)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -135992,7 +135992,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136012,7 +136012,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -136025,7 +136025,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に（輝）+"
+            "name": "여러분을 사로잡을게요(빛)+"
         },
         {
             "id": "p_card-01-ido-3_340",
@@ -136039,7 +136039,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLessonBuff_Produce",
-                    "text": "集中"
+                    "text": "집중 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136049,7 +136049,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "消費"
+                    "text": "소비 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -136099,7 +136099,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamBlock",
-                    "text": "元気"
+                    "text": "원기 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136149,7 +136149,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamPlayableValueAdd_Produce",
-                    "text": "スキルカード使用数追加"
+                    "text": "스킬 카드 사용 횟수 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136209,7 +136209,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを引く"
+                    "text": "스킬 카드 뽑기"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136239,7 +136239,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136249,7 +136249,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10ターン以上</nobr>の場合、"
+                    "text": "가 <nobr>10턴 이상</nobr>일 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -136259,7 +136259,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLesson",
-                    "text": "パラメータ"
+                    "text": "파라미터 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136289,7 +136289,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "</nobr>（除外にある"
+                    "text": "</nobr>(제외 영역에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -136299,7 +136299,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136309,7 +136309,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -136319,7 +136319,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLesson",
-                    "text": "パラメータ"
+                    "text": "파라미터 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136329,7 +136329,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>+10</nobr>）"
+                    "text": "<nobr>+10</nobr>)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136369,7 +136369,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136389,7 +136389,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -136402,7 +136402,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に（輝）++"
+            "name": "여러분을 사로잡을게요(빛)++"
         },
         {
             "id": "p_card-01-ido-3_340",
@@ -136416,7 +136416,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLessonBuff_Produce",
-                    "text": "集中"
+                    "text": "집중 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136426,7 +136426,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "消費"
+                    "text": "소비 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -136476,7 +136476,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamBlock",
-                    "text": "元気"
+                    "text": "원기 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136526,7 +136526,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamPlayableValueAdd_Produce",
-                    "text": "スキルカード使用数追加"
+                    "text": "스킬 카드 사용 횟수 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136586,7 +136586,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを引く"
+                    "text": "스킬 카드 뽑기"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136616,7 +136616,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamParameterBuff",
-                    "text": "好調"
+                    "text": "호조"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136626,7 +136626,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>10ターン以上</nobr>の場合、"
+                    "text": "가 <nobr>10턴 이상</nobr>일 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -136636,7 +136636,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLesson",
-                    "text": "パラメータ"
+                    "text": "파라미터 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136666,7 +136666,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "</nobr>（除外にある"
+                    "text": "</nobr>(제외 영역에 있는 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceCard",
@@ -136676,7 +136676,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "p_card-01-ido-3_340",
-                    "text": "皆さんを夢中に（輝）"
+                    "text": "여러분을 사로잡을게요(빛) "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136686,7 +136686,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "1枚につき、"
+                    "text": "1장당, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -136696,7 +136696,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamLesson",
-                    "text": "パラメータ"
+                    "text": "파라미터 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136706,7 +136706,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "<nobr>+12</nobr>）"
+                    "text": "<nobr>+12</nobr>)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136746,7 +136746,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -136766,7 +136766,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -136779,7 +136779,7 @@
                     "text": ""
                 }
             ],
-            "name": "皆さんを夢中に（輝）+++"
+            "name": "여러분을 사로잡을게요(빛)+++"
         },
         {
             "id": "p_card-01-men-0_007",
@@ -275435,7 +275435,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamBlock",
-                    "text": "元気"
+                    "text": "원기 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275465,7 +275465,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "</nobr>（"
+                    "text": "</nobr>("
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -275475,7 +275475,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamCardPlayAggressive_Produce",
-                    "text": "やる気"
+                    "text": "의욕 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275485,7 +275485,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "効果を<nobr>1.4倍</nobr>適用）"
+                    "text": "효과를 <nobr>1.4배</nobr> 적용)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275515,7 +275515,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamStaminaRecoverFix",
-                    "text": "体力回復"
+                    "text": "체력 회복 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275575,7 +275575,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamStatusEnchantEncore",
-                    "text": "再演"
+                    "text": "재연"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275585,7 +275585,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "："
+                    "text": ": "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275595,7 +275595,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "2ターンごとに、"
+                    "text": "2턴마다, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -275605,7 +275605,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamCardPlayAggressive_Produce",
-                    "text": "やる気"
+                    "text": "의욕"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275615,7 +275615,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>12以上</nobr>の場合、"
+                    "text": "이 <nobr>12 이상</nobr>일 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275625,7 +275625,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "自身を再使用"
+                    "text": "자신을 재사용"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275635,7 +275635,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "（"
+                    "text": "("
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -275655,7 +275655,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "回まで・ターン内1回まで）"
+                    "text": "회까지·턴 내 1회까지)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275695,7 +275695,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275715,7 +275715,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -275728,7 +275728,7 @@
                     "text": ""
                 }
             ],
-            "name": "夢みたいな現実"
+            "name": "꿈같은 현실"
         },
         {
             "id": "p_card-02-ido-3_199",
@@ -275762,7 +275762,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamBlock",
-                    "text": "元気"
+                    "text": "원기 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275792,7 +275792,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "</nobr>（"
+                    "text": "</nobr>("
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -275802,7 +275802,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamCardPlayAggressive_Produce",
-                    "text": "やる気"
+                    "text": "의욕 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275812,7 +275812,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "効果を<nobr>1.6倍</nobr>適用）"
+                    "text": "효과를 <nobr>1.6배</nobr> 적용)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275842,7 +275842,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamStaminaRecoverFix",
-                    "text": "体力回復"
+                    "text": "체력 회복 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275902,7 +275902,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamStatusEnchantEncore",
-                    "text": "再演"
+                    "text": "재연"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275912,7 +275912,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "："
+                    "text": ": "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275922,7 +275922,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "2ターンごとに、"
+                    "text": "2턴마다, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -275932,7 +275932,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamCardPlayAggressive_Produce",
-                    "text": "やる気"
+                    "text": "의욕"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275942,7 +275942,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>12以上</nobr>の場合、"
+                    "text": "이 <nobr>12 이상</nobr>일 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275952,7 +275952,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "自身を再使用"
+                    "text": "자신을 재사용"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -275962,7 +275962,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "（"
+                    "text": "("
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -275982,7 +275982,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "回まで・ターン内1回まで）"
+                    "text": "회까지·턴 내 1회까지)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276022,7 +276022,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276042,7 +276042,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -276055,7 +276055,7 @@
                     "text": ""
                 }
             ],
-            "name": "夢みたいな現実+"
+            "name": "꿈같은 현실+"
         },
         {
             "id": "p_card-02-ido-3_199",
@@ -276089,7 +276089,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamBlock",
-                    "text": "元気"
+                    "text": "원기 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276119,7 +276119,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "</nobr>（"
+                    "text": "</nobr>("
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -276129,7 +276129,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamCardPlayAggressive_Produce",
-                    "text": "やる気"
+                    "text": "의욕 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276139,7 +276139,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "効果を<nobr>1.6倍</nobr>適用）"
+                    "text": "효과를 <nobr>1.6배</nobr> 적용)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276169,7 +276169,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamStaminaRecoverFix",
-                    "text": "体力回復"
+                    "text": "체력 회복 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276229,7 +276229,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamStatusEnchantEncore",
-                    "text": "再演"
+                    "text": "재연"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276239,7 +276239,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "："
+                    "text": ": "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276249,7 +276249,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "2ターンごとに、"
+                    "text": "2턴마다, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -276259,7 +276259,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamCardPlayAggressive_Produce",
-                    "text": "やる気"
+                    "text": "의욕"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276269,7 +276269,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>12以上</nobr>の場合、"
+                    "text": "이 <nobr>12 이상</nobr>일 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276279,7 +276279,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "自身を再使用"
+                    "text": "자신을 재사용"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276289,7 +276289,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "（"
+                    "text": "("
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -276309,7 +276309,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "回まで・ターン内1回まで）"
+                    "text": "회까지·턴 내 1회까지)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276349,7 +276349,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276369,7 +276369,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -276382,7 +276382,7 @@
                     "text": ""
                 }
             ],
-            "name": "夢みたいな現実++"
+            "name": "꿈같은 현실++"
         },
         {
             "id": "p_card-02-ido-3_199",
@@ -276416,7 +276416,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamBlock",
-                    "text": "元気"
+                    "text": "원기 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276446,7 +276446,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "</nobr>（"
+                    "text": "</nobr>("
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -276456,7 +276456,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamCardPlayAggressive_Produce",
-                    "text": "やる気"
+                    "text": "의욕 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276466,7 +276466,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "効果を<nobr>1.6倍</nobr>適用）"
+                    "text": "효과를 <nobr>1.6배</nobr> 적용)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276496,7 +276496,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamStaminaRecoverFix",
-                    "text": "体力回復"
+                    "text": "체력 회복 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276556,7 +276556,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamStatusEnchantEncore",
-                    "text": "再演"
+                    "text": "재연"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276566,7 +276566,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "："
+                    "text": ": "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276576,7 +276576,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "2ターンごとに、"
+                    "text": "2턴마다, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_ProduceExamEffectType",
@@ -276586,7 +276586,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamCardPlayAggressive_Produce",
-                    "text": "やる気"
+                    "text": "의욕"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276596,7 +276596,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "が<nobr>12以上</nobr>の場合、"
+                    "text": "이 <nobr>12 이상</nobr>일 때, "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276606,7 +276606,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "自身を再使用"
+                    "text": "자신을 재사용"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276616,7 +276616,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "（"
+                    "text": "("
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -276636,7 +276636,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "回まで・ターン内1回まで）"
+                    "text": "회까지·턴 내 1회까지)"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276676,7 +276676,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -276696,7 +276696,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -276709,7 +276709,7 @@
                     "text": ""
                 }
             ],
-            "name": "夢みたいな現実+++"
+            "name": "꿈같은 현실+++"
         },
         {
             "id": "p_card-02-ido-3_201",
@@ -282415,7 +282415,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamCardPlayAggressive_Produce",
-                    "text": "やる気"
+                    "text": "의욕 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -282475,7 +282475,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamExtraTurn",
-                    "text": "ターン追加"
+                    "text": "턴 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -282515,7 +282515,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamPlayableValueAdd_Produce",
-                    "text": "スキルカード使用数追加"
+                    "text": "스킬 카드 사용 횟수 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -282575,7 +282575,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを引く"
+                    "text": "스킬 카드 뽑기"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -282615,7 +282615,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -282635,7 +282635,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -282648,7 +282648,7 @@
                     "text": ""
                 }
             ],
-            "name": "伝われ～～～っ！"
+            "name": "전해져라~~~!"
         },
         {
             "id": "p_card-02-ido-3_212",
@@ -282682,7 +282682,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamCardPlayAggressive_Produce",
-                    "text": "やる気"
+                    "text": "의욕 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -282742,7 +282742,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamExtraTurn",
-                    "text": "ターン追加"
+                    "text": "턴 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -282782,7 +282782,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamPlayableValueAdd_Produce",
-                    "text": "スキルカード使用数追加"
+                    "text": "스킬 카드 사용 횟수 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -282842,7 +282842,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを引く"
+                    "text": "스킬 카드 뽑기"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -282882,7 +282882,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -282902,7 +282902,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -282915,7 +282915,7 @@
                     "text": ""
                 }
             ],
-            "name": "伝われ～～～っ！+"
+            "name": "전해져라~~~!+"
         },
         {
             "id": "p_card-02-ido-3_212",
@@ -282949,7 +282949,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamCardPlayAggressive_Produce",
-                    "text": "やる気"
+                    "text": "의욕 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -283009,7 +283009,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamExtraTurn",
-                    "text": "ターン追加"
+                    "text": "턴 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -283049,7 +283049,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamPlayableValueAdd_Produce",
-                    "text": "スキルカード使用数追加"
+                    "text": "스킬 카드 사용 횟수 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -283109,7 +283109,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを引く"
+                    "text": "스킬 카드 뽑기"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -283149,7 +283149,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -283169,7 +283169,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -283182,7 +283182,7 @@
                     "text": ""
                 }
             ],
-            "name": "伝われ～～～っ！++"
+            "name": "전해져라~~~!++"
         },
         {
             "id": "p_card-02-ido-3_212",
@@ -283216,7 +283216,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamCardPlayAggressive_Produce",
-                    "text": "やる気"
+                    "text": "의욕 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -283276,7 +283276,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamExtraTurn",
-                    "text": "ターン追加"
+                    "text": "턴 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -283316,7 +283316,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ExamPlayableValueAdd_Produce",
-                    "text": "スキルカード使用数追加"
+                    "text": "스킬 카드 사용 횟수 추가 "
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -283376,7 +283376,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "",
-                    "text": "スキルカードを引く"
+                    "text": "스킬 카드 뽑기"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -283416,7 +283416,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Unknown",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_NoDeckDuplication",
-                    "text": "重複不可"
+                    "text": "중복 불가"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_PlainText",
@@ -283436,7 +283436,7 @@
                     "produceCardMovePositionType": "ProduceCardMovePositionType_Lost",
                     "produceStepType": "ProduceStepType_Unknown",
                     "targetId": "Label_ProduceCardMovePositionType_Lost",
-                    "text": "レッスン中1回"
+                    "text": "레슨 중 1회"
                 },
                 {
                     "produceDescriptionType": "ProduceDescriptionType_Exam",
@@ -283449,7 +283449,7 @@
                     "text": ""
                 }
             ],
-            "name": "伝われ～～～っ！+++"
+            "name": "전해져라~~~!+++"
         },
         {
             "id": "p_card-02-ido-3_214",
